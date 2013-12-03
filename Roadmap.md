@@ -21,7 +21,7 @@ The following features and work packages resemble the planning for the above men
 | cli       | Command line client (CLI) with commands `up`, `down`, `status`, `ls-remote` | x | x | x
 | core      | File sytem watching | (x) | x | x
 | core      | Push notification via pub/sub server | (x) | x | x
-| core      | Database and repository cleanup (no endless versioning and ever-growing storage space) | | x | x
+| core      | Database and repository cleanup (no endless versioning and ever-growing storage space) | (x) | x | x
 | core      | SQL-based local database backend (instead of in-memory database with RAM limit) | | x | x
 | gui       | Graphical user interface (GUI) | | (x) | (x)
 | service   | REST API for GUIs | | (x) | (x)
