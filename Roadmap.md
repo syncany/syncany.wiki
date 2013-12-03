@@ -31,7 +31,7 @@ The following features and work packages resemble the planning for the above men
 ### Version 0.1
 The first release will target only developers and alpha testers. We’re focussing on a stable core with a minimal command line interface (CLI). Automated folder watching, file manager integration and a GUI are out of scope for this release and will follow in subsequent releases.
 
-**High-Level Scope**
+**In Scope**
 - Focus on developers and alpha testers
 - Working Syncany core library, including:
   - Deduplication-based versioning (fixed offset based)
@@ -45,7 +45,7 @@ The first release will target only developers and alpha testers. We’re focussi
 - Push notification via pub/sub server (implemented, but not in focus)
 - Graphical user interface (GUI)
 - Other storage/connection plugins (WebDAV, Samba/NetBIOS, SFTP, etc.)
-- Database and repository cleanup (endless versioning, ever-growing remote storage space)
+- Database and repository cleanup (no endless versioning, ever-growing remote storage space)
 - SQL-based local database backend (instead of in-memory database with RAM limit)
 
 **Important Constraints**
@@ -55,11 +55,11 @@ This release is a developer release, i.e. we **do not commit** on any file forma
 ### Version 0.2
 The second release will mainly focus on stability and code simplification. This includes a SQL-based database backend and support for database and storage cleanup ( a and the ability to run longlong-term 
 
-**High-Level Scope**
+**In Scope**
 - Focus on beta testers
 - Stability and bug fixing
 - Database and data model revamp 
-  - Database and repository cleanup (endless versioning, ever-growing remote storage space)
+  - Database and repository cleanup (no endless versioning, ever-growing remote storage space)
   - SQL-based local database backend (instead of in-memory database with RAM limit)
 - Optimization of reconciliation strategy in down operation
 
@@ -68,8 +68,6 @@ The second release will mainly focus on stability and code simplification. This 
 - Push notification via pub/sub server (implemented, but not in focus)
 - Graphical user interface (GUI)
 - Other storage/connection plugins (WebDAV, Samba/NetBIOS, SFTP, etc.)
-- Database and repository cleanup (endless versioning, ever-growing remote storage space)
-- SQL-based local database backend (instead of in-memory database with RAM limit)
 
 ### Version 0.3
 Tbd.
