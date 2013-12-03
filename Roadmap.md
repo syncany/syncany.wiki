@@ -1,7 +1,7 @@
 For a long time, we have been developing Syncany without a clear roadmap or project plan. We finally arrived at a point where a release does not seem far away anymore. Here is our plan for Syncany. 
 
-#### Roadmap
-We’re planning the following releases in the near future:
+#### Releases
+We're planning the following releases in the near future:
 
 | Version | Target Date | Target Audience              | Scope 
 |---------|:------------|:-----------------------------|:---------------
