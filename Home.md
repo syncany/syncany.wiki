@@ -1,1 +1,2 @@
-Welcome to the syncany wiki!
+Welcome to the Syncany Wiki!  
+There's not much here yet, except a link to the [Roadmap](Roadmap)
