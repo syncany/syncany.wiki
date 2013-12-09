@@ -33,8 +33,23 @@ Entities:
   or changed content. The file versions checksum attribute implicitly links to a file content
   which represents the content of a file. Multiple file versions can link to the same file content.
 
+- **Multi Chunk Entry:** The multichunk entry represents the chunk container in which a set of 
+  chunk entries is stored. On a file, level, a multichunk is represented
+  by a file (container format) and chunks are added to this file. A multichunk is identified by
+  a unique identifier (random, not a checksum), and contains references to chunk entries.
+
+- **Partial file history:** A partial file history represents a single file in a repository over a 
+  certain period of time/versions. Whenever a file is updated or deleted, a new file version
+  is added to the file history. A file history is identified by a unique random identifier and
+  holds a sorted list of file versions. 
+ 
+  Due to cleanup mechanisms and the delta database concept, the list of file
+  versions is not always complete. The class hence represents a part of the file
+  history.
+
 
 ### Use cases / scenarios
+**DRAFTING**: This section describes the views required on the database, namely which `get*()` methods and/or `SELECT` statements must be implemented in a DAO class.
 
 #### Up operation
 - Deduplication: chunk lookup by chunk checksum (purpose: only store chunks once)  
@@ -59,7 +74,6 @@ Entities:
 
 #### Restore operation
 - Get all "current" files at date/time X
-
 
 ### Cleanup operation  
 - outdated = older than expiry date, and not used in any "active" object
