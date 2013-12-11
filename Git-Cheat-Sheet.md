@@ -15,7 +15,7 @@ Only once:
 Whenever you merge:
 
     git fetch <username>
-    git merge <username>/longer-file-id
+    git merge <username>/<username's branch name>
 
 
 ### Push new local branch to remote branch
