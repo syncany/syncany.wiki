@@ -1,0 +1,22 @@
+Git is awesome, but at times not so intuitive. This is my personal little cheat sheet for some commands I think are important when working together.
+
+### Checkout branch from other person
+
+    git clone https://github.com/fabrice-rossi/syncany
+    git checkout <branchname>
+
+
+### Merge branch from other person into local branch
+
+Only once:
+
+    git remote add <username> https://github.com/<username>/syncany
+
+Whenever you merge:
+
+    git fetch <username>
+
+### Push new local branch to remote branch
+
+    git push origin <new branch name>
+    git merge <username>/longer-file-id
