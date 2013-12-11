@@ -2,8 +2,8 @@ Git is awesome, but at times not so intuitive. This is my personal little cheat 
 
 ### Checkout branch from other person
 
-    git clone https://github.com/fabrice-rossi/syncany
-    git checkout <branchname>
+    git clone https://github.com/<username>/syncany
+    git checkout <username's branch name>
 
 
 ### Merge branch from other person into local branch
