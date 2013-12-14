@@ -15,7 +15,14 @@ If you work in a group, it's important to follow a few shared concept and rules 
 - Avoid `?:`-syntax unless the statement is really easy
 - Avoid dependencies to other packages
 - Avoid using Singletons
-- Use understandable method/variable names, long method names are okay:, e.g. `findFirstConflictingDatabaseVersionHeader()`
+- Use understandable method/variable names, long method names are okay:
+  ```
+  public void go() { ... // Bad!
+  public void findFirstConflictingDatabaseVersionHeader() { ... // Good!
+
+  int dbvidx = ...; // Bad
+  int databaseVersionHeaderIndex = ...; // Good
+  ```
 - Avoid long `boolean` expressions in `if`-statements; use understandable variables instead:  
   ```
   boolean existingAndWritableDirectory = ...;  
