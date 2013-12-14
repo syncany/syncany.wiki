@@ -6,7 +6,12 @@ If you work in a group, it's important to follow a few shared concept and rules 
 - Better more new lines than fewer new lines
 - Long lines are okay (150 chars)
 - Methods should be <= 20 lines 
-- All `if`/`for`/`while`-statements need curly brackets (no one-liners)
+- All `if`/`for`/`while`-statements need curly brackets (no one-liners), so  instead of `if (hasConflict) return;`, write
+  ```
+  if (hasConflict) { 
+    return;  
+  }
+  ```
 - Avoid `?:`-syntax unless the statement is really easy
 - Avoid dependencies to other packages
 - Avoid using Singletons
@@ -17,10 +22,14 @@ If you work in a group, it's important to follow a few shared concept and rules 
   if (existingAndWritableDirectory) { ...
   ```
 
-#### JavaDoc
+#### JavaDoc and usage of `TODO`/`FIXME` markers
 - JavaDoc should exist for all classes and important methods
 - JavaDoc can contain HTML tags, lists should use `<ul>`/`<ol>`
 - JavaDoc `{@link SomeClass}` references should be used, but only if they do not need new `import`s
+- `TODO`/`FIXME` markers should be used with a relevance marker: `TODO [low|medium|high]`
+  ```
+  return "syncany://storage/1/" + ...; // TODO [low] Move syncany://-link to to constant
+  ```
 
 #### Example code
 This code is taken from the [InitOperation](https://github.com/binwiederhier/syncany/blob/4b77c66973ff160eaaf323779da4a0ecc7fb4f7b/src/org/syncany/operations/InitOperation.java).
