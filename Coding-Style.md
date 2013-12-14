@@ -17,7 +17,10 @@ If you work in a group, it's important to follow a few shared concept and rules 
   boolean existingAndWritableDirectory = ...;  
   if (existingAndWritableDirectory) { ...
   ```
+
+### JavaDoc
 - JavaDoc should exist for all classes and important methods
+- JavaDoc can contain HTML tags, lists should use `<ul>`/`<ol>`
 - JavaDoc `{@link SomeClass}` references should be used, but only if they do not need new `import`s
 
 ### Example code
