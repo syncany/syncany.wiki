@@ -1,7 +1,6 @@
-### A few rules
 If you work in a group, it's important to follow a few shared concept and rules when it comes to coding style. We tried to assemble a few here. If in doubt, use the **Eclipse auto format** functionality using **Ctrl+Shift+F**.
 
-**Formatting and coding principles / guidelines:**
+#### Code conventions and formatting guidelines
 - Use tabs, not spaces
 - `else`/`else if`/`catch`/`finally` in a new line
 - Better more new lines than fewer new lines
@@ -18,12 +17,12 @@ If you work in a group, it's important to follow a few shared concept and rules 
   if (existingAndWritableDirectory) { ...
   ```
 
-### JavaDoc
+#### JavaDoc
 - JavaDoc should exist for all classes and important methods
 - JavaDoc can contain HTML tags, lists should use `<ul>`/`<ol>`
 - JavaDoc `{@link SomeClass}` references should be used, but only if they do not need new `import`s
 
-### Example code
+#### Example code
 This code is taken from the [InitOperation](https://github.com/binwiederhier/syncany/blob/4b77c66973ff160eaaf323779da4a0ecc7fb4f7b/src/org/syncany/operations/InitOperation.java).
 
 	/*
