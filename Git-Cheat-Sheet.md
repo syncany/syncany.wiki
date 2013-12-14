@@ -5,7 +5,6 @@ Git is awesome, but at times not so intuitive. This is my personal little cheat 
     git clone https://github.com/<username>/syncany
     git checkout <username's branch name>
 
-
 ### Merge branch from other person into local branch
 
 Only once:
@@ -21,3 +20,11 @@ Whenever you merge:
 ### Push new local branch to remote branch
 
     git push origin <new branch name>
+
+Where `origin` is the name of the remote repository.
+
+### Delete remote branch
+
+    git push origin :<branchname>
+
+Where `origin` is the name of the remote repository.
