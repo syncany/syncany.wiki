@@ -28,3 +28,6 @@ Where `origin` is the name of the remote repository.
     git push origin :<branchname>
 
 Where `origin` is the name of the remote repository.
+
+### Set proxy for git (global)
+     git config --global http.proxy <proxyhost>:8080
