@@ -29,5 +29,17 @@ Where `origin` is the name of the remote repository.
 
 Where `origin` is the name of the remote repository.
 
+### Delete last commit entirely
+
+    git reset --hard HEAD~1
+
+This deletes the commit in your repo and resets your working directory to the last commit:
+
+    git branch -v
+    * sqlplayground    d2920df [ahead 1] Increase chunk size
+    git reset --hard HEAD~1
+    git branch -v
+    * sqlplayground    abcdefa [ahead 1] Some commit before
+
 ### Set proxy for git (global)
      git config --global http.proxy <proxyhost>:8080
