@@ -3,6 +3,7 @@ There's not much here yet, except maybe this:
 
 - [Roadmap](wiki/Roadmap): Timelines and scoping of Syncany releases (goals, at least :-))
 - [Coding style](wiki/Coding-Style): Code conventions and formatting 
+- [Frequently asked questions (FAQs)](wiki/FAQs): People tend to ask the same questions
 
 Random stuff:
 - [Data model](wiki/Data-model) (drafting!)
