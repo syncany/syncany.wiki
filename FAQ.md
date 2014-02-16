@@ -1,26 +1,35 @@
 I generally talk a lot about Syncany, and whenever I explain the idea, people tend to ask the same questions. Here are a few of them -- hopefully with satisfying answers.
 
-#### Why make something new? Why not use Dropbox/rsync/etc.? How is it different from X?
+**Directly jump to ...**
+  1. [Why make something new? Why not use Dropbox/rsync/etc.?](#q1)
+  2. [Is there an App/Web-App/GUI for it?](#q2)
+  3. [When will it be available? When is the release date?](#q3)
+  4. [How can I help?](#q4)
+  5. [Does it support multiple users?](#q5)
+  6. [Does it work on Windows/Linux/Mac?](#q6)
+  7. [Why is it written in Java?](#q7)
+
+##### 1. Why make something new? Why not use Dropbox/rsync/etc.? How is it different from X? <a name="q1"></a>
 If there were something like Syncany, I wouldn't be developing it. There are a few alternatives, but they all have a different focus, are not open source, have no versioning, cannot use arbitrary storage or don't encrypt locally. As far as I know, no tool has this exact feature set.
 
 Let's pick the normal contenders: Dropbox, Wuala, SparkleShare, BitTorrent Sync, ownCloud, Ubuntu One, rsync, Unison
 
 And here's how to filter them out: Dropbox, Wuala, and BitTorrent Sync are not open source, ownCloud, rsync and Ubuntu One don't support encryption and don't even get me started about versioning or the need for a central server ...
 
-#### Is there an App for it?
-No. Of course there will be one in the future, but I have no plans to start development any time soon.
+##### 2. Is there an App/Web-App/GUI for it? <a name="q2"></a>
+No. Of course there will be one in the future, but I have no plans to start development any time soon. Right now, we're focusing on the command line interface (CLI). The rest will follow later.
 
-#### When will it be available? When is the release date?
-I don't promise anything, but we want to have a developer preview ready by the end of the year.
+##### 3. When will it be available? When is the release date? <a name="q3"></a>
+I don't promise anything, because this is a spare time project. However, we try to follow this [roadmap in the Wiki](https://github.com/binwiederhier/syncany/wiki/Roadmap).
 
-#### How can I help?
-If you're a developer, try out the code, review it and contact us on GitHub if you want to help. Check out the [issues](https://github.com/binwiederhier/syncany/issues?state=open)
+##### 4. How can I help? <a name="q4"></a>
+If you're a developer, try out the code, review it and contact us on GitHub if you want to help. Check out the [issues](https://github.com/binwiederhier/syncany/issues?state=open) to find out more.
 
-#### Does it support multiple users?
+##### 5. Does it support multiple users? <a name="q5"></a>
 You can connect to a single repo from many different machines, but there is no role concept or access control for users. All users have the same rights, meaning there is no administrator and once a user is connected he or she can easily delete all repo data if they want to.
 
-#### Does it work on Windows/Linux/Mac?
+##### 6. Does it work on Windows/Linux/Mac? <a name="q6"></a>
 I am mainly developing Syncany on Linux, but we are also testing it on Windows. We've done short cross-platform tests and it seems to work okay. We'll test that even more in the future.
 
-#### Why is it written in Java?
+##### 7. Why is it written in Java? <a name="q7"></a>
 That's easy: Because I speak Java!
