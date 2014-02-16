@@ -8,6 +8,7 @@ I generally talk a lot about Syncany, and whenever I explain the idea, people te
   5. [Does it support multiple users?](#q5)
   6. [Does it work on Windows/Linux/Mac?](#q6)
   7. [Why is it written in Java?](#q7)
+  8. [Can you write a plugin for X?](#q8)
 
 ##### 1. Why make something new? Why not use Dropbox/rsync/etc.? How is it different from X? <a name="q1"></a>
 If there were something like Syncany, I wouldn't be developing it. There are a few alternatives, but they all have a different focus, are not open source, have no versioning, cannot use arbitrary storage or don't encrypt locally. As far as I know, no tool has this exact feature set.
@@ -33,3 +34,10 @@ I am mainly developing Syncany on Linux, but we are also testing it on Windows. 
 
 ##### 7. Why is it written in Java? <a name="q7"></a>
 That's easy: Because I speak Java!
+
+##### 8. Can you write a plugin for X? <a name="q8"></a>
+People often ask about plugins for other storage backend -- examples include Hazelcast, OpenStack Swift, Box.net, etc. 
+
+We're currently concentrating on the core functionality -- so plugins are not very high on the list. However, plugins are very easy to develop; just 200 lines of code or so... :-)﻿ If you want, you can of course develop the plugin yourself. 
+
+As soon as the plugins can be easily packaged and installed ([see related issue](https://github.com/binwiederhier/syncany/issues/26)), they can be independently developed and deployed in other repos.
