@@ -20,6 +20,8 @@ And here's how to filter them out: Dropbox, Wuala, and BitTorrent Sync are not o
 ##### 2. Is there an App/Web-App/GUI for it? <a name="q2"></a>
 No. Of course there will be one in the future, but I have no plans to start development any time soon. Right now, we're focusing on the command line interface (CLI). The rest will follow later.
 
+People often ask about the GUI. [Vincent](https://github.com/vwiencek) is developing a GUI, which already looks pretty neat. You [can check out the code yourself](https://github.com/vwiencek/syncany/tree/gui) or [look at some screenshots](http://imgur.com/a/47idl#5). However, our focus in on the core and the CLI for now -- and it will be for a bit. Please contact Vincent if you'd like to help him!
+
 ##### 3. When will it be available? When is the release date? <a name="q3"></a>
 I don't promise anything, because this is a spare time project. However, we try to follow this [roadmap in the Wiki](https://github.com/binwiederhier/syncany/wiki/Roadmap).
 
