@@ -67,9 +67,10 @@ Now let's first create the local test folders: **clientA** and **clientB** are t
 
 ```
 pheckel@pbox:~$ mkdir clientA clientB repoDir
-```` 
+``` 
 
-After that, Client A initializes 
+After that, Client A initializes the remote repository and his/her local directory using the `sy init` command:
+```
 pheckel@pbox:~$ cd clientA
 pheckel@pbox:~/clientA$ sy init
 Choose a storage plugin. Available plugins are: ftp, local, webdav
@@ -96,7 +97,7 @@ with others, you can share this link:
 
 This link is encrypted with the given password, so you can safely share it.
 using unsecure communication (chat, e-mail, etc.)
-
+```
 WARNING: The link contains the details of your repo connection which typically
          consist of usernames/password of the connection (e.g. FTP user/pass).
 
