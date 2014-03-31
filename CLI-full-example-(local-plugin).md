@@ -1,4 +1,4 @@
-This is a quick example of the basic Syncany CLI usage -- including installation on Ubuntu/Debian. The example 
+This is a quick example of the basic Syncany CLI usage -- including installation on Ubuntu/Debian; the installation on other systems is also very easy. Just make sure the `bin/` folder is in the `PATH` variable.
 
 #### 1. Download and install the CLI
 ```
@@ -60,7 +60,7 @@ Commands:
     will watch the file system.
 ```
 
-#### 3. Setting up a repo
+#### 3. Setting up a repository and connecting to it
 Lets set up a repository locally. That means Syncany will take a local folder as repository. It works exactly the same for other plugins (FTP, WebDAV, etc.), but the **local** plugin is the easiest to test. For FTP, the repository would be placed in a specific folder; for Amazon S3, it would be a specific bucket, and so on.
 
 Now let's first create the local test folders: **clientA** and **clientB** are the folder of two Syncany users. These folders will be synced. **repoDir** is the local repository; if we use FTP or other plugins, this folder will obviously not be there.
@@ -84,8 +84,8 @@ Connection details for Local connection:
 The password is used to encrypt data on the remote storage.
 Choose wisely!
 
-Password (min. 10 chars):
-Confirm:
+Password (min. 10 chars): (user enters repo password)
+Confirm: (user repeats repo password)
 
 WARNING: The password is a bit short. Less than 12 chars are not future-proof!
 Are you sure you want to use it (y/n)? y
@@ -109,30 +109,48 @@ WARNING: The link contains the details of your repo connection which typically
 Now that Client A is connected to the repository, he/she can sync files with the repository by using `sy up` and `sy down`. Obviously this doesn't make much sense without another user.
 
 ##### 3.2. Client B connects to the repository (using a syncany:// link)
+To connect a client to an existing repository, the `sy connect` command can be used. If a `syncany://` link exists, it can be passed to the command (like in this example). The link contains all the connection data (here: the local folder; for FTP: host/user/pass/etc.). If no link is present, the command will ask for the connection details.
+```
+pheckel@pbox:~/clientB$ sy connect syncany://storage/1/csbxyS6AA+bSK7OxbOxYQXyeouMeoUHLbUbyQPc
+HEJEusWMIgI75V7Kas6qU8Hn7nP9PFyh5ARH7Yz84wR4V9A==-U3kCBQEkETMCsy0W7yqMP68CAYJMbDxqSlXoQxMwxmOc
+L+sgJEaSzyfyXWYQoAsCs10jrpNhYA73aToIoxSBS7JVsPUTO09Y8nNuLLoTixtiA6sjyeSi+Sxr5deIccl8ywiCTGRZyI
+LgqcocCkL/mJ0ZMc4giQ1Ft6YwE4HrYv8cWy7cldkeMFMqOFxqL36U92wJkhvB0vZqiQFdv00OONSdZMZ5lx2HS5UN4Jtk
+oAe45ePy0FsBaH5CK4Z2L1d4W/aJtQPAR+5nB1z5t/SHwMq9nsBsFjO8SPMaotaO1w0ju7onMjwjUdWyy+RxiFpuFw==
 
-pheckel@pbox:~/clientB$ sy connect syncany://storage/1/csbxyS6AA+bSK7OxbOxYQXyeouMeoUHLbUbyQPcHEJEusWMIgI75V7Kas6qU8Hn7nP9PFyh5ARH7Yz84wR4V9A==-U3kCBQEkETMCsy0W7yqMP68CAYJMbDxqSlXoQxMwxmOcL+sgJEaSzyfyXWYQoAsCs10jrpNhYA73aToIoxSBS7JVsPUTO09Y8nNuLLoTixtiA6sjyeSi+Sxr5deIccl8ywiCTGRZyILgqcocCkL/mJ0ZMc4giQ1Ft6YwE4HrYv8cWy7cldkeMFMqOFxqL36U92wJkhvB0vZqiQFdv00OONSdZMZ5lx2HS5UN4JtkoAe45ePy0FsBaH5CK4Z2L1d4W/aJtQPAR+5nB1z5t/SHwMq9nsBsFjO8SPMaotaO1w0ju7onMjwjUdWyy+RxiFpuFw==
-
-Password:
+Password: (user enters repo password)
 
 Creating master key from password (this might take a while) ...
 
 Repository connected, and local folder initialized.
 You can now use the 'syncany' command to sync your files.
+```
 
+#### 4. Synchronizing files
+##### 4.1. Manually synchronizing files
+One the two clients are connected, files can be synced between them using the commands `sy up` and `sy down`. Let's assume Client B creates a file *firstfile.txt* and wants to upload his/her changes.
+```
 pheckel@pbox:~/clientB$ echo "First synced file" > firstfile.txt
 pheckel@pbox:~/clientB$ sy up
 A firstfile.txt
 Sync up finished.
+```
 
+These changes can now be detected by Client A using the `sy ls-remote` command. This command displays the newly uploaded client databases. In short: If it displays something, we are not up-to-date and should download the newest changes. 
+```
+pheckel@pbox:~/clientB$ cd ../clientA
 pheckel@pbox:~/clientA$ sy ls-remote
 ? db-pboxpheckel1292114506-0000000001
+```
 
+To download and apply the new changes, the `sy down` command can be used. It first downloads the metadata, then the required file data and then applies the changes locally. As you can see. The file content is identical.
+```
 pheckel@pbox:~/clientA$ sy down
 A firstfile.txt
 Sync down finished.
-
 pheckel@pbox:~/clientA$ cat firstfile.txt
 First synced file
+```
+
 pheckel@pbox:~/clientA$ echo "Added a line" >> firstfile.txt
 pheckel@pbox:~/clientA$ cat firstfile.txt
 First synced file
