@@ -7,6 +7,9 @@ If you're too lazy, here are the **most important parts**:
 - The `master` branch is only used for releases, it is always production-ready
 - Feature branches are prefixed with `feature/` (e.g. `feature/ignoreoperation`) and will be merged into `develop` eventually
 
-Also, there's a bit of **tool support** for this model: [git-flow](https://github.com/nvie/gitflow) implements this model. On Debian/Ubuntu, it can be installed with `sudo apt-get install git-flow`
+Also, there's a bit of **tool support** for this model: 
+
+- **[git-flow](https://github.com/nvie/gitflow)** implements this model. 
+- On Debian/Ubuntu, it can be installed with `sudo apt-get install git-flow`
 
 
