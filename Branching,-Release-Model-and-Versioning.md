@@ -1,4 +1,5 @@
-We follow the [nvie.com branching and release model](http://nvie.com/posts/a-successful-git-branching-model/). If you'd like to develop with us, please read and understand what that means exactly. 
+We follow the [nvie.com branching and release model](http://nvie.com/posts/a-successful-git-branching-model/).  
+If you'd like to develop with us, please read and understand what that means exactly. 
 
 If you're too lazy, here are the **most important parts**:
 
