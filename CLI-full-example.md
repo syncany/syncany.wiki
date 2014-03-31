@@ -206,10 +206,10 @@ Using these three functions, clients are synced constantly without any delay -- 
 Let's start run this command for both clients (in two console windows):
 ```
 [console 1] pheckel@pbox:~/clientB$ sy watch
-  (does nothing)
+  (no output)
   
 [console 2] pheckel@pbox:~/clientA$ sy watch
-  (does nothing)
+  (no output)
 ```
 
 If we follow our example from above, here's what will happen to the two clients:
