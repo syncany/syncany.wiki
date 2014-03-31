@@ -1,5 +1,16 @@
 This is a quick example of the basic Syncany CLI usage -- including installation on Ubuntu/Debian; the installation on other systems is also very easy. Just make sure the `bin/` folder is in the `PATH` variable.
 
+**Directly jump to ...**
+
+1. [Download and install the CLI](#1-download-and-install-the-cli)
+2. [Run CLI (help page)](#2-run-cli-help-page)
+3. [Setting up a repository and connecting to it](#3-setting-up-a-repository-and-connecting-to-it)
+   1. [Client A creates a repository (and connects to it)](#31-client-a-creates-a-repository-and-connects-to-it)
+   2. [Client B connects to the repository (using a syncany:// link)](#32-client-b-connects-to-the-repository-using-a-syncany-link)
+4. [Synchronizing files](#4-synchronizing-files)
+   1. [Manually synchronizing files](#41-manually-synchronizing-files)
+   2. [Automatically synchronizing files](#42-automatically-synchronizing-files)
+
 #### 1. Download and install the CLI
 ```
 pheckel@pbox:~$ wget http://syncany.org/dist/syncany_0.1.0-alpha_all.deb
@@ -68,7 +79,7 @@ Now let's first create the local test folders: **clientA** and **clientB** are t
 ```
 pheckel@pbox:~$ mkdir clientA clientB repoDir
 ``` 
-##### 3.1. Client A create a repository (and connects to it)
+##### 3.1. Client A creates a repository (and connects to it)
 After that, Client A initializes the remote repository and his/her local directory using the `sy init` command. This command creates the repository structure in repoDir (repoDir/multichunks, repoDir/databases, etc.) and the local configuration for Client A (clientA/.syncany).
 
 The user is interactively asked to enter the plugin settings (here: only the repo folder; for FTP: host/user/pass/etc.); as well as to give a repository password. This password is used as a basis to encrypt the files on the remote storage (here: in repoDir).
@@ -183,7 +194,7 @@ pheckel@pbox:~/clientB$ sy status
 ? firstfile (pheckel's conflicted copy, 31 Mar 14, 11-26 AM).txt
 ```
 
-##### 4.2. Automatic syncing
+##### 4.2. Automatically synchronizing files
 In order to sync the two clients automatically, Syncany supports the `sy watch` command. This command does three things:
 
 1. It performs the `sy down` and `sy up` commands in a loop, repeating in a fixed interval (default is 2 minutes)
