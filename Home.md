@@ -4,7 +4,8 @@ There's not much here yet, except maybe this ...
 **General information:**
 - [Roadmap](wiki/Roadmap): Timelines and scoping of Syncany releases (goals, at least :-))
 - [Coding style](wiki/Coding-Style): Code conventions and formatting 
-- [FAQ](wiki/FAQ): People tend to ask the same questions
+- [Branching and release model](wiki/Branching-and-Release-Model]
+- [Frequently Asked Questions](wiki/FAQ): People tend to ask the same questions
 
 **Command line interface (CLI):**
 - [CLI quick howto](wiki/CLI-quick-howto): The very short howto; install/run/use the Syncany CLI
