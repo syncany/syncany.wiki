@@ -61,10 +61,15 @@ Commands:
 ```
 
 #### 3. Setting up a repo
-Lets set up a repository locally. That means Syncany will take a local folder as repository. It works exactly the same for other plugins (FTP, WebDAV, etc.), but the **local** plugin is the easiest to test.
+Lets set up a repository locally. That means Syncany will take a local folder as repository. It works exactly the same for other plugins (FTP, WebDAV, etc.), but the **local** plugin is the easiest to test. For FTP, the repository would be placed in a specific folder; for Amazon S3, it would be a specific bucket, and so on.
+
+Now let's first create the local test folders: **clientA** and **clientB** are the folder of two Syncany users. These folders will be synced. **repoDir** is the local repository; if we use FTP or other plugins, this folder will obviously not be there.
 
 ```
 pheckel@pbox:~$ mkdir clientA clientB repoDir
+```` 
+
+After that, Client A initializes 
 pheckel@pbox:~$ cd clientA
 pheckel@pbox:~/clientA$ sy init
 Choose a storage plugin. Available plugins are: ftp, local, webdav
