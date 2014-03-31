@@ -4,7 +4,7 @@ There's not much here yet, except maybe this ...
 **General information:**
 - [Roadmap](wiki/Roadmap): Timelines and scoping of Syncany releases (goals, at least :-))
 - [Coding style](wiki/Coding-Style): Code conventions and formatting 
-- [Branching and release model](wiki/Branching-and-Release-Model): Git conventions, and build-ready master branch
+- [Branching Model and Semantic Versioning](wiki/Branching-Model-and-Semantic-Versioning): Git conventions for branches, version number conventions
 - [Frequently Asked Questions](wiki/FAQ): People tend to ask the same questions
 
 **Command line interface (CLI):**
