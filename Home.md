@@ -7,7 +7,7 @@ There's not much here yet, except maybe this ...
 - [FAQ](wiki/FAQ): People tend to ask the same questions
 
 **Command line interface (CLI):**
-- [CLI quick howto](wiki/CLI-quick-howto): Install, run and use the Syncany command line interface (CLI)
+- [CLI quick howto](wiki/CLI-quick-howto): The very short howto; install/run/use the Syncany CLI
 - [CLI full example](wiki/CLI-full-example): Install, run and use the Syncany command line interface (CLI)
 - [CLI help page](wiki/CLI-help-page): Output of `sy --help`, showing all of the currently implemented commands
 
