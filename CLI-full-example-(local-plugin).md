@@ -68,8 +68,10 @@ Now let's first create the local test folders: **clientA** and **clientB** are t
 ```
 pheckel@pbox:~$ mkdir clientA clientB repoDir
 ``` 
+##### 3.1. Client A create a repository (and connects to it)
+After that, Client A initializes the remote repository and his/her local directory using the `sy init` command. This command creates the repository structure in repoDir (repoDir/multichunks, repoDir/databases, etc.) and the local configuration for Client A (clientA/.syncany).
 
-After that, Client A initializes the remote repository and his/her local directory using the `sy init` command:
+The user is interactively asked to enter the plugin settings (here: only the repo folder; for FTP: host/user/pass/etc.); as well as to give a repository password. This password is used as a basis to encrypt the files on the remote storage (here: in repoDir).
 ```
 pheckel@pbox:~$ cd clientA
 pheckel@pbox:~/clientA$ sy init
@@ -104,7 +106,9 @@ using unsecure communication (chat, e-mail, etc.)
 WARNING: The link contains the details of your repo connection which typically
          consist of usernames/password of the connection (e.g. FTP user/pass).
 ```
+Now that Client A is connected to the repository, he/she can sync files with the repository by using `sy up` and `sy down`. Obviously this doesn't make much sense without another user.
 
+##### 3.2. Client B connects to the repository (using a syncany:// link)
 
 pheckel@pbox:~/clientB$ sy connect syncany://storage/1/csbxyS6AA+bSK7OxbOxYQXyeouMeoUHLbUbyQPcHEJEusWMIgI75V7Kas6qU8Hn7nP9PFyh5ARH7Yz84wR4V9A==-U3kCBQEkETMCsy0W7yqMP68CAYJMbDxqSlXoQxMwxmOcL+sgJEaSzyfyXWYQoAsCs10jrpNhYA73aToIoxSBS7JVsPUTO09Y8nNuLLoTixtiA6sjyeSi+Sxr5deIccl8ywiCTGRZyILgqcocCkL/mJ0ZMc4giQ1Ft6YwE4HrYv8cWy7cldkeMFMqOFxqL36U92wJkhvB0vZqiQFdv00OONSdZMZ5lx2HS5UN4JtkoAe45ePy0FsBaH5CK4Z2L1d4W/aJtQPAR+5nB1z5t/SHwMq9nsBsFjO8SPMaotaO1w0ju7onMjwjUdWyy+RxiFpuFw==
 
