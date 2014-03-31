@@ -6,7 +6,7 @@ There's not much here yet, except maybe this:
 - [FAQ](wiki/FAQ): People tend to ask the same questions
 
 Command line client:
-- [CLI help page](wiki/CLI-help-page): Output of `sy --help`
+- [CLI help page](wiki/CLI-help-page): Output of `sy --help`, showing all of the currently implemented commands
 
 Random stuff:
 - [Data model](wiki/Data-model) (drafting!)
