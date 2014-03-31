@@ -5,7 +5,7 @@ There's not much here yet, except maybe this ...
 - [Roadmap](wiki/Roadmap): Timelines and scoping of Syncany releases (goals, at least :-))
 - [Coding style](wiki/Coding-Style): Code conventions and formatting 
 - [Branching Model and Semantic Versioning](wiki/Branching-Model-and-Semantic-Versioning): Git conventions for branches, version number conventions
-- [Frequently Asked Questions](wiki/FAQ): People tend to ask the same questions
+- [Frequently Asked Questions](wiki/FAQ): People tend to ask the same questions, find some answers here
 
 **Command line interface (CLI):**
 - [CLI quick howto](wiki/CLI-quick-howto): The very short howto; install/run/use the Syncany CLI
