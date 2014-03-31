@@ -1,8 +1,10 @@
-This is a **very short** howto. Check out the **[full example](wiki/CLI-full-example)** if you'd like more details or explanations.
+This is a **very short** howto. Check out the **[full example](wiki/CLI-full-example)** if you'd like more details or explanations. Command line outputs are shorted to make it easier to read.
+
 #### 1. Download and install the CLI
 ```
 $ wget http://syncany.org/dist/syncany_0.1.0-alpha_all.deb
 $ sudo dpkg -i syncany_0.1.0-alpha_all.deb
+$ sy --help
 ``` 
 
 #### 2. Create new repository (and connect to it)
@@ -19,13 +21,8 @@ Connection details for FTP connection:
 - Path: /repo-folder
 - Port (optional, default is 21): 
 
-The password is used to encrypt data on the remote storage.
-Choose wisely!
-
 Password (min. 10 chars): (user enters repo password)
 Confirm: (user repeats repo password)
-
-Generating master key from password (this might take a while) ...
 
 Repository created, and local folder initialized. To share the same repository
 with others, you can share this link:
@@ -34,12 +31,6 @@ syncany://storage/1/csbxyS6AA+bSK7OxbOxYQXyeouMeoUHLbUbyQPcHEJEusWMIgI75V7Kas6qU
 U3kCBQEkETMCsy0W7yqMP68CAYJMbDxqSlXoQxMwxmOcL+sgJEaSzyfyXWYQoAsCs10jrpNhYA73aToIoxSBS7JVsPUTO09Y8nNuLLoTixtiA
 6sjyeSi+Sxr5deIccl8ywiCTGRZyILgqcocCkL/mJ0ZMc4giQ1Ft6YwE4HrYv8cWy7cldkeMFMqOFxqL36U92wJkhvB0vZqiQFdv00OONSdZM
 Z5lx2HS5UN4JtkoAe45ePy0FsBaH5CK4Z2L1d4W/aJtQPAR+5nB1z5t/SHwMq9nsBsFjO8SPMaotaO1w0ju7onMjwjUdWyy+RxiFpuFw==
-
-This link is encrypted with the given password, so you can safely share it.
-using unsecure communication (chat, e-mail, etc.)
-
-WARNING: The link contains the details of your repo connection which typically
-         consist of usernames/password of the connection (e.g. FTP user/pass).
 ```
 
 
