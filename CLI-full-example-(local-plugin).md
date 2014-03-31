@@ -127,7 +127,7 @@ You can now use the 'syncany' command to sync your files.
 
 #### 4. Synchronizing files
 ##### 4.1. Manually synchronizing files
-One the two clients are connected, files can be synced between them using the commands `sy up` and `sy down`. Let's assume Client B creates a file *firstfile.txt* and wants to upload his/her changes.
+Once the two clients are connected, files can be synced between them using the commands `sy up` and `sy down`. Let's assume Client B creates a file *firstfile.txt* and wants to upload his/her changes.
 ```
 pheckel@pbox:~/clientB$ echo "First synced file" > firstfile.txt
 pheckel@pbox:~/clientB$ sy up
@@ -142,7 +142,7 @@ pheckel@pbox:~/clientA$ sy ls-remote
 ? db-pboxpheckel1292114506-0000000001
 ```
 
-To download and apply the new changes, the `sy down` command can be used. It first downloads the metadata, then the required file data and then applies the changes locally. As you can see. The file content is identical.
+To download and apply the new changes, the `sy down` command can be used. It first downloads the metadata, the required file data and then applies the changes locally. As you can see, the file content of *firstfile.txt* is identical.
 ```
 pheckel@pbox:~/clientA$ sy down
 A firstfile.txt
@@ -151,6 +151,8 @@ pheckel@pbox:~/clientA$ cat firstfile.txt
 First synced file
 ```
 
+Now let's change the file on Client A and upload the changes again with `sy up`. To see what has changed locally, `sy status` can be used.
+```
 pheckel@pbox:~/clientA$ echo "Added a line" >> firstfile.txt
 pheckel@pbox:~/clientA$ cat firstfile.txt
 First synced file
@@ -160,6 +162,10 @@ M firstfile.txt
 pheckel@pbox:~/clientA$ sy up
 M firstfile.txt
 Sync up finished.
+```
+
+If we now change the file on Client B and then use `sync down`, Syncany will create a **conflict file** for the locally conflicting file. In this case, Client B lost, so his/her file will be renamed to the conflicting file.
+```
 pheckel@pbox:~/clientA$ cd ../clientB
 pheckel@pbox:~/clientB$ sy status
 No local changes.
@@ -175,46 +181,36 @@ total 8
 -rw-rw-r-- 1 pheckel pheckel 31 Mar 31 11:25 firstfile.txt
 pheckel@pbox:~/clientB$ sy status
 ? firstfile (pheckel's conflicted copy, 31 Mar 14, 11-26 AM).txt
-
-pheckel@pbox:~$ find clientA clientB repoDir/
-clientA
-clientA/firstfile.txt
-clientA/.syncany
-clientA/.syncany/db
-clientA/.syncany/db/local.db.script
-clientA/.syncany/db/local.db.data
-clientA/.syncany/db/local.db.properties
-clientA/.syncany/db/local.db.tmp
-clientA/.syncany/db/local.db.log
-clientA/.syncany/syncany
-clientA/.syncany/cache
-clientA/.syncany/master
-clientA/.syncany/logs
-clientA/.syncany/logs/140331.log
-clientA/.syncany/config.xml
-clientB
-clientB/firstfile.txt
-clientB/.syncany
-clientB/.syncany/db
-clientB/.syncany/db/local.db.script
-clientB/.syncany/db/local.db.data
-clientB/.syncany/db/local.db.properties
-clientB/.syncany/db/local.db.tmp
-clientB/.syncany/db/local.db.log
-clientB/.syncany/syncany
-clientB/.syncany/cache
-clientB/.syncany/master
-clientB/.syncany/logs
-clientB/.syncany/logs/140331.log
-clientB/.syncany/config.xml
-clientB/firstfile (pheckel's conflicted copy, 31 Mar 14, 11-26 AM).txt
-repoDir/
-repoDir/syncany
-repoDir/master
-repoDir/multichunks
-repoDir/multichunks/multichunk-29d8cf1a88ff61fb7335e4905c98af076c37d0ec
-repoDir/multichunks/multichunk-eee3092c8ebeb88833d2bc1052657f2deecdfaee
-repoDir/databases
-repoDir/databases/db-pboxpheckel1292114506-0000000001
-repoDir/databases/db-pboxpheckel255949496-0000000001
 ```
+
+##### 4.2. Automatic syncing
+In order to sync the two clients automatically, Syncany supports the `sy watch` command. This command does three things:
+
+1. It performs the `sy down` and `sy up` commands in a loop, repeating in a fixed interval (default is 2 minutes)
+2. It subscribes to a simply pub/sub server at notify.syncany.org (no private data is shared, can be turned off, own instance can be used)
+3. It watches the local folder for any changes
+
+Using these three functions, clients are synced constantly without any delay -- without constantly having to poll for changes.
+
+Let's start run this command for both clients (in two console windows):
+```
+[console 1] pheckel@pbox:~/clientB$ sy watch
+  (does nothing)
+  
+[console 2] pheckel@pbox:~/clientA$ sy watch
+  (does nothing)
+```
+
+If we follow our example from above, here's what will happen to the two clients:
+
+- First, both clients will register a watcher to the local folders (clientA/ and clientB/), and subscribe to the repository's channel of the pub/sub server.
+- Then, they will both run `sync down`. Client A will not detect any changes, neither will Client B, because there are no unknown remote changes to any of them.
+- Then, both will run `sync up`. Client A has no local changes so nothing will happen. Client B has a new file, namely the conflict file from the last download. This file will be indexed and uploaded.
+- After the upload, Client B will publish a message to the pub/sub server. This message will be received by Client A and a `sync down` will be triggered and *firstfile (pheckel's conflicted copy, 31 Mar 14, 11-26 AM).txt* will be created at Client A.
+- After that, both clients are in sync.
+
+Now let's assume that Client B deletes the file *firstfile (pheckel's conflicted copy, 31 Mar 14, 11-26 AM).txt*:
+
+- The local watcher in Client B will register the change and immediately call `sy up`, and subsequently publish a message to the pub/sub server.
+- Client A received the message, triggers a `sync down` and deletes the conflict file locally. 
+- After that, both clients are in sync.
