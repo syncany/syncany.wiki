@@ -14,23 +14,7 @@ This is a quick example of the basic Syncany CLI usage -- including installation
 #### 1. Download and install the CLI
 ```
 pheckel@pbox:~$ wget http://syncany.org/dist/syncany_0.1.0-alpha_all.deb
---2014-03-31 11:35:48--  http://syncany.org/dist/syncany_0.1.0-alpha_all.deb
-Resolving syncany.org (syncany.org)... 87.230.14.116
-Connecting to syncany.org (syncany.org)|87.230.14.116|:80... connected.
-HTTP request sent, awaiting response... 200 OK
-Length: 9219342 (8.8M) [application/x-debian-package]
-Saving to: `syncany_0.1.0-alpha_all.deb'
-
-100%[=============================================================>] 9,219,342   5.67M/s   in 1.5s
-
-2014-03-31 11:35:50 (5.67 MB/s) - `syncany_0.1.0-alpha_all.deb' saved [9219342/9219342]
-
 pheckel@pbox:~$ sudo dpkg -i syncany_0.1.0-alpha_all.deb
-[sudo] password for pheckel:
-(Reading database ... 231402 files and directories currently installed.)
-Preparing to replace syncany 0.1.0-alpha (using syncany_0.1.0-alpha_all.deb) ...
-Unpacking replacement syncany ...
-Setting up syncany (0.1.0-alpha) ...
 ``` 
 
 #### 2. Run CLI (help page)
