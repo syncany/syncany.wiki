@@ -60,3 +60,128 @@ Commands:
     will watch the file system.
 ```
 
+#### 3. Setting up a repo
+Lets set up a repository locally. That means Syncany will take a local folder as repository. It works exactly the same for other plugins (FTP, WebDAV, etc.), but the **local** plugin is the easiest to test.
+
+```
+pheckel@pbox:~$ mkdir clientA clientB repoDir
+pheckel@pbox:~$ cd clientA
+pheckel@pbox:~/clientA$ sy init
+Choose a storage plugin. Available plugins are: ftp, local, webdav
+Plugin: local
+
+Connection details for Local connection:
+- Local Folder: /home/pheckel/repoDir
+
+The password is used to encrypt data on the remote storage.
+Choose wisely!
+
+Password (min. 10 chars):
+Confirm:
+
+WARNING: The password is a bit short. Less than 12 chars are not future-proof!
+Are you sure you want to use it (y/n)? y
+
+Generating master key from password (this might take a while) ...
+
+Repository created, and local folder initialized. To share the same repository
+with others, you can share this link:
+
+   syncany://storage/1/csbxyS6AA+bSK7OxbOxYQXyeouMeoUHLbUbyQPcHEJEusWMIgI75V7Kas6qU8Hn7nP9PFyh5ARH7Yz84wR4V9A==-U3kCBQEkETMCsy0W7yqMP68CAYJMbDxqSlXoQxMwxmOcL+sgJEaSzyfyXWYQoAsCs10jrpNhYA73aToIoxSBS7JVsPUTO09Y8nNuLLoTixtiA6sjyeSi+Sxr5deIccl8ywiCTGRZyILgqcocCkL/mJ0ZMc4giQ1Ft6YwE4HrYv8cWy7cldkeMFMqOFxqL36U92wJkhvB0vZqiQFdv00OONSdZMZ5lx2HS5UN4JtkoAe45ePy0FsBaH5CK4Z2L1d4W/aJtQPAR+5nB1z5t/SHwMq9nsBsFjO8SPMaotaO1w0ju7onMjwjUdWyy+RxiFpuFw==
+
+This link is encrypted with the given password, so you can safely share it.
+using unsecure communication (chat, e-mail, etc.)
+
+WARNING: The link contains the details of your repo connection which typically
+         consist of usernames/password of the connection (e.g. FTP user/pass).
+
+pheckel@pbox:~/clientB$ sy connect syncany://storage/1/csbxyS6AA+bSK7OxbOxYQXyeouMeoUHLbUbyQPcHEJEusWMIgI75V7Kas6qU8Hn7nP9PFyh5ARH7Yz84wR4V9A==-U3kCBQEkETMCsy0W7yqMP68CAYJMbDxqSlXoQxMwxmOcL+sgJEaSzyfyXWYQoAsCs10jrpNhYA73aToIoxSBS7JVsPUTO09Y8nNuLLoTixtiA6sjyeSi+Sxr5deIccl8ywiCTGRZyILgqcocCkL/mJ0ZMc4giQ1Ft6YwE4HrYv8cWy7cldkeMFMqOFxqL36U92wJkhvB0vZqiQFdv00OONSdZMZ5lx2HS5UN4JtkoAe45ePy0FsBaH5CK4Z2L1d4W/aJtQPAR+5nB1z5t/SHwMq9nsBsFjO8SPMaotaO1w0ju7onMjwjUdWyy+RxiFpuFw==
+
+Password:
+
+Creating master key from password (this might take a while) ...
+
+Repository connected, and local folder initialized.
+You can now use the 'syncany' command to sync your files.
+
+pheckel@pbox:~/clientB$ echo "First synced file" > firstfile.txt
+pheckel@pbox:~/clientB$ sy up
+A firstfile.txt
+Sync up finished.
+
+pheckel@pbox:~/clientA$ sy ls-remote
+? db-pboxpheckel1292114506-0000000001
+
+pheckel@pbox:~/clientA$ sy down
+A firstfile.txt
+Sync down finished.
+
+pheckel@pbox:~/clientA$ cat firstfile.txt
+First synced file
+pheckel@pbox:~/clientA$ echo "Added a line" >> firstfile.txt
+pheckel@pbox:~/clientA$ cat firstfile.txt
+First synced file
+Added a line
+pheckel@pbox:~/clientA$ sy status
+M firstfile.txt
+pheckel@pbox:~/clientA$ sy up
+M firstfile.txt
+Sync up finished.
+pheckel@pbox:~/clientA$ cd ../clientB
+pheckel@pbox:~/clientB$ sy status
+No local changes.
+pheckel@pbox:~/clientB$ sy ls-remote
+? db-pboxpheckel255949496-0000000001
+pheckel@pbox:~/clientB$ echo "Some conflicting change" >> firstfile.txt
+pheckel@pbox:~/clientB$ sy down
+M firstfile.txt
+Sync down finished.
+pheckel@pbox:~/clientB$ ls -l
+total 8
+-rw-rw-r-- 1 pheckel pheckel 42 Mar 31 11:26 firstfile (pheckel's conflicted copy, 31 Mar 14, 11-26 AM).txt
+-rw-rw-r-- 1 pheckel pheckel 31 Mar 31 11:25 firstfile.txt
+pheckel@pbox:~/clientB$ sy status
+? firstfile (pheckel's conflicted copy, 31 Mar 14, 11-26 AM).txt
+
+pheckel@pbox:~$ find clientA clientB repoDir/
+clientA
+clientA/firstfile.txt
+clientA/.syncany
+clientA/.syncany/db
+clientA/.syncany/db/local.db.script
+clientA/.syncany/db/local.db.data
+clientA/.syncany/db/local.db.properties
+clientA/.syncany/db/local.db.tmp
+clientA/.syncany/db/local.db.log
+clientA/.syncany/syncany
+clientA/.syncany/cache
+clientA/.syncany/master
+clientA/.syncany/logs
+clientA/.syncany/logs/140331.log
+clientA/.syncany/config.xml
+clientB
+clientB/firstfile.txt
+clientB/.syncany
+clientB/.syncany/db
+clientB/.syncany/db/local.db.script
+clientB/.syncany/db/local.db.data
+clientB/.syncany/db/local.db.properties
+clientB/.syncany/db/local.db.tmp
+clientB/.syncany/db/local.db.log
+clientB/.syncany/syncany
+clientB/.syncany/cache
+clientB/.syncany/master
+clientB/.syncany/logs
+clientB/.syncany/logs/140331.log
+clientB/.syncany/config.xml
+clientB/firstfile (pheckel's conflicted copy, 31 Mar 14, 11-26 AM).txt
+repoDir/
+repoDir/syncany
+repoDir/master
+repoDir/multichunks
+repoDir/multichunks/multichunk-29d8cf1a88ff61fb7335e4905c98af076c37d0ec
+repoDir/multichunks/multichunk-eee3092c8ebeb88833d2bc1052657f2deecdfaee
+repoDir/databases
+repoDir/databases/db-pboxpheckel1292114506-0000000001
+repoDir/databases/db-pboxpheckel255949496-0000000001
+```
