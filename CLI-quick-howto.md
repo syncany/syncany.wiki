@@ -1,4 +1,11 @@
-This is a **very short** howto. Check out the **[full example](wiki/CLI-full-example)** if you'd like more details or explanations. Command line outputs are shorted to make it easier to read.
+This is a **very short** howto. Check out the **[full example](wiki/CLI-full-example)** if you'd like more details or explanations. 
+*Command line outputs are shorted to make it easier to read.*
+
+**Directly jump to ...**
+
+1. [Download and install the CLI](#1-download-and-install-the-cli)
+2. [Create new repository and automatically sync a local folder](#2-create-new-repository-and-automatically-sync-a-local-folder)
+3. [Connect to an existing repository and automatically sync a local folder](#3-connect-to-an-existing-repository-and-automatically-sync-a-local-folder)
 
 #### 1. Download and install the CLI
 ```
@@ -37,7 +44,7 @@ $ sy watch
    (no output)
 ```
 
-#### 2. Connect to an existing repository and automatically sync a local folder
+#### 3. Connect to an existing repository and automatically sync a local folder
 If you want to connect to an existing repository, use the `sy connect` command. This command will initialize your local folder.
 ```
 $ mkdir Syncany2
