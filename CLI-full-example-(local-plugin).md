@@ -1,6 +1,6 @@
 This is a quick example of the basic Syncany CLI usage -- including installation on Ubuntu/Debian; the installation on other systems is also very easy. Just make sure the `bin/` folder is in the `PATH` variable.
 
-**Directly jump to ...**
+#### Directly jump to ...
 
 1. [Download and install the CLI](#1-download-and-install-the-cli)
 2. [Run CLI (help page)](#2-run-cli-help-page)
@@ -8,8 +8,8 @@ This is a quick example of the basic Syncany CLI usage -- including installation
    1. [Client A creates a repository (and connects to it)](#31-client-a-creates-a-repository-and-connects-to-it)
    2. [Client B connects to the repository (using a syncany:// link)](#32-client-b-connects-to-the-repository-using-a-syncany-link)
 4. [Synchronizing files](#4-synchronizing-files)
-   1. [Manually synchronizing files](#41-manually-synchronizing-files)
-   2. [Automatically synchronizing files](#42-automatically-synchronizing-files)
+   1. [Manually synchronizing files](#41-manually-synchronizing-files) (`sy up`, `sy down`, `sy status` and `sy ls-remote`)
+   2. [Automatically synchronizing files](#42-automatically-synchronizing-files) (`sy watch`)
 
 #### 1. Download and install the CLI
 ```
