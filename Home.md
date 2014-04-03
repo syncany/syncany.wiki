@@ -7,10 +7,13 @@ There's not much here yet, except maybe this ...
 - [Branching Model and Semantic Versioning](wiki/Branching-Model-and-Semantic-Versioning): Git conventions for branches, version number conventions
 - [Frequently Asked Questions](wiki/FAQ): People tend to ask the same questions, find some answers here
 
-**Command line interface (CLI):**
+**How to: Using the command line interface (CLI):**
 - [CLI quick howto](wiki/CLI-quick-howto): The very short howto; install/run/use the Syncany CLI
 - [CLI full example](wiki/CLI-full-example): Install, run and use the Syncany command line interface (CLI)
 - [CLI help page](wiki/CLI-help-page): Output of `sy --help`, showing all of the currently implemented commands
+
+**Development and Building**
+- [Building]: Checkout and build the code
 
 **Random stuff:**
 - [Data model](wiki/Data-model) (drafting!)
