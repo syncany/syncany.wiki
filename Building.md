@@ -1,7 +1,6 @@
-**Directly jump to ...**
-
 - [Build and test Syncany](#build-and-test-syncany)
 - [Setup Eclipse IDE for development](#setup-eclipse-ide-for-development)
+- [Continuous integration, code coverage and tests](#continuous-integration-code-coverage-and-tests)
 
 Build and test Syncany
 ----------------------
@@ -76,3 +75,20 @@ Setup Eclipse IDE for development
    - [x] Tick the *Search nested projects* checkbox (only available in *Eclipse Kepler*)
    
 5. Click "Finish"
+
+
+Continuous integration, code coverage and tests
+-----------------------------------------------
+We're building snapshots of the latest master-branch commit as soon as they are committed (older snapshots
+are removed). At the moment, the build process outputs a \*.tar.gz and a \*.zip archive, as well as
+an executable for Windows (\*.exe installer) and a Debian/Ubuntu package (\*.deb).
+
+**To download it, check out the [latest builds](http://syncany.org/dist/)!**  
+The corresponding [JavaDoc](http://syncany.org/docs/javadoc/), the
+[JUnit test reports](http://syncany.org/reports/tests/) and 
+the [Cobertura coverage reports](http://syncany.org/reports/coverage/) are also available.
+
+**Please note**: These builds are created from *unstable*, sometimes *erroneous* code. 
+Things might change very often and newer versions might not support older repositories.
+Please **do NOT** use these builds for important files.
+
