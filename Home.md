@@ -13,6 +13,7 @@ There's not much here yet, except maybe this ...
 **Development and building**
 - [Building](wiki/Building): Checkout and build the code
 - [Documentation](wiki/Documentation): Diagrams, videos, data models, and so on ...
+- [Daily snapshots](wiki/Daily-snapshots): Download and try daily snapshots
 - [Coding style](wiki/Coding-Style): Code conventions and formatting 
 - [Branching and versioning concepts](wiki/Branching-Model-and-Semantic-Versioning): Git conventions for branches, version number conventions
 - [How can I help?](wiki/How-can-I-help%3F): You are a developer and want to help? Check out what you can do!
