@@ -14,6 +14,7 @@ There's not much here yet, except maybe this ...
 
 **Development and Building**
 - [Building](wiki/Building): Checkout and build the code
+- [Documentation](wiki/Documentation): Diagrams, videos, data models, and so on ...
 
 **Random stuff:**
 - [Data model](wiki/Data-model) (drafting!)
