@@ -14,7 +14,7 @@ There's not much here yet, except maybe this ...
 - [Building](wiki/Building): Checkout and build the code
 - [Documentation](wiki/Documentation): Diagrams, videos, data models, and so on ...
 - [Coding style](wiki/Coding-Style): Code conventions and formatting 
-- [Branching Model and Semantic Versioning](wiki/Branching-Model-and-Semantic-Versioning): Git conventions for branches, version number conventions
+- [Branching and versioning concepts](wiki/Branching-Model-and-Semantic-Versioning): Git conventions for branches, version number conventions
 
 **Random stuff:**
 - [Data model](wiki/Data-model) (drafting!)
