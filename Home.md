@@ -15,6 +15,7 @@ There's not much here yet, except maybe this ...
 - [Documentation](wiki/Documentation): Diagrams, videos, data models, and so on ...
 - [Coding style](wiki/Coding-Style): Code conventions and formatting 
 - [Branching and versioning concepts](wiki/Branching-Model-and-Semantic-Versioning): Git conventions for branches, version number conventions
+- [How can I help?](wiki/How-can-I-help%3F): You are a developer and want to help? Check out what you can do!
 
 **Random stuff:**
 - [Data model](wiki/Data-model) (drafting!)
