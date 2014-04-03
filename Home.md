@@ -13,7 +13,7 @@ There's not much here yet, except maybe this ...
 - [CLI help page](wiki/CLI-help-page): Output of `sy --help`, showing all of the currently implemented commands
 
 **Development and Building**
-- [Building]: Checkout and build the code
+- [Building](wiki/Building): Checkout and build the code
 
 **Random stuff:**
 - [Data model](wiki/Data-model) (drafting!)
