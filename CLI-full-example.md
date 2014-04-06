@@ -18,7 +18,7 @@ pheckel@pbox:~$ sudo dpkg -i syncany_0.1.0-alpha_all.deb
 ``` 
 
 #### 2. Run CLI (help page)
-To see what Syncany has to offer, run the command `sy` (or `syncany`). It will show you the currently implemented commands. Here's an excerpt -- check out the **[see the full output here](wiki/CLI-help-page)**.
+To see what Syncany has to offer, run the command `sy` (or `syncany`). It will show you the currently implemented commands. Here's an excerpt -- check out the **[see the full output here](CLI-help-page)**.
 
 ```
 Syncany, 0.1.0-alpha, copyright (c) 2011-2014 Philipp C. Heckel
