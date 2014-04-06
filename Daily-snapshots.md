@@ -1,4 +1,4 @@
-We're using the [Travis CI service](https://travis-ci.org/binwiederhier/syncany) to build snapshots of the latest [develop-branch](wiki/Coding-style) commit as soon as they are committed (older snapshots
+We're using the [Travis CI service](https://travis-ci.org/binwiederhier/syncany) to build snapshots of the latest [develop-branch](Branching-Model-and-Semantic-Versioning) commit as soon as they are committed (older snapshots
 are removed). At the moment, the build process outputs
 
 - a \*.tar.gz
