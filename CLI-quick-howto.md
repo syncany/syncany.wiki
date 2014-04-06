@@ -1,4 +1,4 @@
-This is a **very short** howto. Check out the **[full example](wiki/CLI-full-example)** if you'd like more details or explanations.   
+This is a **very short** howto. Check out the **[full example](CLI-full-example)** if you'd like more details or explanations.   
 *Command line outputs are shortened to make it easier to read.*
 
 **Directly jump to ...**
