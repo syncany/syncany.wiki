@@ -16,9 +16,9 @@ We generally talk a lot about Syncany, and whenever we explain the idea, people 
 Syncany is open source Dropbox-like file sync tool. It syncs files between computers either manually or automatically. Users can define certain folders of their computers and keep this folder in sync with friends. 
 
 So what make Syncany **awesome**?
-- Any dumb storage can be used (FTP, S3, WebDAV, NFS, Samba/Windows file share, ...)
-- Files are encrypted before upload (no provider trust necessary)
-- Files are [deduplicated](http://en.wikipedia.org/wiki/Data_deduplication) (massive space savings on remote storage)
+- Use-your-own storage (FTP, S3, WebDAV, NFS, Samba/Windows file share, ...)
+- Files are encrypted before upload (don't trust anybody but yourself)
+- Files are [deduplicated](http://en.wikipedia.org/wiki/Data_deduplication) locally (massive space savings on remote storage)
 
 What Syncany is **not**:
 - A service. You don't pay for it. You don't get storage from us. 
