@@ -2,6 +2,7 @@ Welcome to the Syncany Wiki!
 There's not much here yet, except maybe this ...
 
 **General information:**
+- [News](wiki/News): Project news and news archive
 - [Roadmap](wiki/Roadmap): Timelines and scoping of Syncany releases (goals, at least :-))
 - [Frequently Asked Questions](wiki/FAQ): People tend to ask the same questions, find some answers here
 
