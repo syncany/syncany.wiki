@@ -43,3 +43,12 @@ People often ask about plugins for other storage backend -- examples include Haz
 We're currently concentrating on the core functionality -- so plugins are not very high on the list. However, plugins are very easy to develop; just 200 lines of code or so... :-)﻿ If you want, you can of course develop the plugin yourself. 
 
 As soon as the plugins can be easily packaged and installed ([see related issue](https://github.com/binwiederhier/syncany/issues/26)), they can be independently developed and deployed in other repos.
+
+##### 9. Why should I use Syncany? <a name="q9"></a>
+TODO
+
+##### 10. What shouldn't I use Syncany for? <a name="q10"></a>
+Here are some things Syncany isn't good at, and things you shouldn't use Syncany for:
+
+- **Critical files**: At the moment, **do not use Syncany for critical files**. The software is still alpha software! 
+- **Low CPU environments**: Syncany uses up quite a bit of CPU power when it is indexing files. So in general, any situation where the client has little computation power.
