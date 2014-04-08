@@ -3,7 +3,7 @@ We generally talk a lot about Syncany, and whenever we explain the idea, people 
 **Directly jump to ...**
   1. [What is Syncany?](#q1)
   2. [Why make something new? Why not use Dropbox/rsync/etc.?](#q2)
-  3. [Is there an App/Web-App/GUI for it?](#q3)
+  3. [Is there an App / Web interface / desktop GUI for it?](#q3)
   4. [When will it be available? When is the release date?](#q4)
   5. [How can I help?](#q5)
   6. [Does it support multiple users?](#q6)
