@@ -10,7 +10,7 @@ We generally talk a lot about Syncany, and whenever we explain the idea, people 
   7. [Does it work on Windows/Linux/Mac?](#q7)
   8. [Why is it written in Java?](#q8)
   9. [Can you write a plugin for X?](#q9)
- 10. [What shouldn't I use Syncany for?](#q10)
+  10. [What shouldn't I use Syncany for?](#q10)
 
 ##### 1. What is Syncany? <a name="q1"></a>
 Syncany is open source Dropbox-like file sync tool. It syncs files between computers either manually or automatically. Users can define certain folders of their computers and keep this folder in sync with friends. 
