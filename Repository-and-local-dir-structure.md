@@ -10,7 +10,7 @@ Once a local directory is initialized via `sy init` or `sy connect`, the Syncany
   The master files stores the salt of the master key. It only exists if the repository is encrypted. Since the salt is a public value, this file is never encrypted.
 
 - **/config.xml** (main config file)   
-  Stores the local machine and display name as well as connection details to the remote storage / plugin. 
+  Stores the local machine and display name, the connection details to the remote storage / plugin as well as the master key.
 
 - **/cache/&lt;cache files&gt;** (local cache)   
   Temporarily stores files before upload or after download. With every start of Syncany, this directory is wiped.
