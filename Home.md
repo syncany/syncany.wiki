@@ -19,6 +19,7 @@ There's not much here yet, except maybe this ...
 - [Developer Documentation](wiki/Documentation): Diagrams, videos, data models, and so on ...
   - [Application structure](wiki/Application-structure) (To do)
   - [Repository and local dir structure](wiki/Repository-and-local-directory-structure)
+  - [Plugin development](wiki/Plugin-development)
 - [Coding style](wiki/Coding-Style): Code conventions and formatting 
 - [Branching and versioning concepts](wiki/Branching-Model-and-Semantic-Versioning): Git conventions for branches, version number conventions
 - [How can I help?](wiki/How-can-I-help%3F): You are a developer and want to help? Check out what you can do!
