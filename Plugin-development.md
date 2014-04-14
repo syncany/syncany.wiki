@@ -21,10 +21,11 @@ The plugins include the main project tree in the `core/` folder. This folder is 
 
 Initially (for new plugins only), you need to create an empty `core/` folder and add the subtree for the core:
 ```
-xxxxxxx
+git remote add coreorigin -f git@github.com:binwiederhier/syncany.git    (note the -f)
+git subtree add --prefix=core/ coreorigin/develop --squash               (note the --squash)
 ```
 
-Update subtree:
-git subtree pull --prefix=core core feature/easyplugin
-
-BUILD JAR:
+Once this is done, the `core/` folder contains the entire main project. It won't update/pull anything automatically. This has to be done manually (whenever needed) using the following command:
+```
+git subtree pull --prefix=core/ coreorigin coreorigin/develop
+```
