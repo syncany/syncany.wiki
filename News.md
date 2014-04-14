@@ -1,6 +1,8 @@
 This is the news archive of the [Syncany website](http://www.syncany.org/). 
 
 ## 2014
+<b>14 Apr 2014</b>: <a href="https://plus.google.com/u/0/116322433395948356002/posts">Mathieu Velten</a>  is talking about Syncany <b>at EclipseCon</b> in France. The title of the talk is <a href="https://www.eclipsecon.org/france2014/session/syncany-secure-open-source-file-sync-tool-concepts-architecture-and-work-progress">Syncany, a secure open-source file sync tool: concepts, architecture and work in progress</a> . If you're interested, go spread the word about the talk to get it selected. <a href="https://twitter.com/eclipsecon/status/455738635401187328">Retweet it</a> or <a href="https://plus.google.com/117151669220976773787/posts/efyJasBHeuv">share a post on Google+</a>! And of course, if you live nearby, you are very welcome to drop by.
+
 <b>30 Mar 2014</b>: We finally <b>released a first alpha version of Syncany!</b> Checkout the <a href="https://github.com/binwiederhier/syncany/releases">releases page on GitHub</a> to download it, and the <a href="https://github.com/binwiederhier/syncany/wiki/CLI-quick-howto">install instructions</a> for more details.
 
 ## 2013
