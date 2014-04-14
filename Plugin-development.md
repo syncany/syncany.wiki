@@ -1,5 +1,3 @@
-## This page is work in progress
-
 #### Developing plugins
 Plugins managed by the Syncany team are hosted on the [Syncany organziation space](https://github.com/syncany). To create a new plugin, I'd suggest you copy an existing plugin and start from there. If you want to improve an existing plugin, simply check out the plugin like this:
 
