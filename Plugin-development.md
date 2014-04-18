@@ -25,5 +25,6 @@ git subtree add --prefix=core coreorigin/develop --squash               (note th
 
 Once this is done, the `core/` folder contains the entire main project. It won't update/pull anything automatically. This has to be done manually (whenever needed) using the following command:
 ```
-git subtree pull --prefix=core coreorigin feature/easyplugin --squash
+git fetch coreorigin
+git subtree pull --prefix=core coreorigin develop --squash
 ```
