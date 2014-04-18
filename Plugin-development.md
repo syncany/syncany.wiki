@@ -1,4 +1,3 @@
-#### Developing plugins
 Plugins managed by the Syncany team are hosted on the [Syncany organziation space](https://github.com/syncany). To create a new plugin, I'd suggest you copy an existing plugin and start from there. If you want to improve an existing plugin, simply check out the plugin like this:
 
 ```
@@ -35,7 +34,7 @@ To automatically build a plugin, upload it to the Syncany server and register it
 ##### a. Autobuild with Travis
 Copy .travis.yml from another plugin
 
-#### Adjust the credentials for the FTP server upload
+##### b. Adjust the credentials for the FTP server upload
 To automatically upload your plugin to the Syncany server, please contact [binwiederhier](https://github.com/binwiederhier) to give you FTP credentials. If you have them, do that:
 
 1. Update the environment variables (`- secure: ...` in .travis.yml):
