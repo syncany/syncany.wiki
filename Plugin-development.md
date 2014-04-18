@@ -29,9 +29,16 @@ git fetch coreorigin
 git subtree pull --prefix=core coreorigin develop --squash
 ```
 
-#### One-time actions for new plugins
+#### Integrating the plugin in the Syncany plugin API
+To automatically build a plugin, upload it to the Syncany server and register it in the plugin API (`sy plugin list`). A few steps are necessary:
 
-1. Create a .travis.yml file: copy from other plugin and update environment variables:
+##### a. Autobuild with Travis
+Copy .travis.yml from another plugin
+
+#### Adjust the credentials for the FTP server upload
+To automatically upload your plugin to the Syncany server, please contact [binwiederhier](https://github.com/binwiederhier) to give you FTP credentials. If you have them, do that:
+
+1. Update the environment variables (`- secure: ...` in .travis.yml):
 ```
 travis encrypt "SYNCANY_FTP_HOST=..."
 travis encrypt "SYNCANY_FTP_USER=..."
