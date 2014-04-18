@@ -28,3 +28,15 @@ Once this is done, the `core/` folder contains the entire main project. It won't
 git fetch coreorigin
 git subtree pull --prefix=core coreorigin develop --squash
 ```
+
+#### One-time actions for new plugins
+
+1. Create a .travis.yml file: copy from other plugin and update environment variables:
+```
+travis encrypt "SYNCANY_FTP_HOST=..."
+travis encrypt "SYNCANY_FTP_USER=..."
+travis encrypt "SYNCANY_FTP_PASS=..."
+```
+
+2. Create `src/main/resources/org/syncany/connection/plugins/<plugin>/plugin.properties`
+3. Update `build.gradle` settings, esp. dependencies to include in JAR (`pluginjar`)
