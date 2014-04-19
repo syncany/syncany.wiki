@@ -46,3 +46,8 @@ travis encrypt "SYNCANY_FTP_PASS=..."
 
 2. Create `src/main/resources/org/syncany/connection/plugins/<plugin>/plugin.properties`
 3. Update `build.gradle` settings, esp. dependencies to include in JAR (`pluginjar`)
+
+#### Testing plugin changes
+If you alter a plugin many times and want to test your changes, you can run the following command to install your plugin:
+
+`gradle clean pluginJar; sy plugin remove sftp; sy plugin install build/libs/*.jar` 
