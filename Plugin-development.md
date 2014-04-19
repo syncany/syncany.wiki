@@ -50,4 +50,6 @@ travis encrypt "SYNCANY_FTP_PASS=..."
 #### Testing plugin changes
 If you alter a plugin many times and want to test your changes, you can run the following command to install your plugin:
 
-`gradle clean pluginJar; sy plugin remove sftp; sy plugin install build/libs/*.jar` 
+```
+gradle clean pluginJar; sy plugin remove sftp; sy plugin install build/libs/*.jar
+```
