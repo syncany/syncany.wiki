@@ -31,8 +31,6 @@ Plugin successfully removed.
 Original local was /home/pheckel/.config/syncany/plugins/syncany-plugin-sftp-0.1.0-alpha+SNAPSHOT.1404191549.git10ae8b7.jar
 ```
 
-#### Create new remote repository & connect to it
-
 #### Create new repository (interactive mode)
 ```
 $ sy init -t
@@ -71,7 +69,7 @@ $ sy init -P s3 -o accessKey=AKIAJL7... -o secretKey=... -o bucket=syncanytest3 
 (...)
 ```
 
-#### Connecting to an existing repository (with prefilled settings)
+#### Connect to an existing repository (with prefilled settings)
 ```
 sy connect --plugin=webdav --plugin-option=url=http://dav.example.com/repo1 --plugin-option=username=pheckel --plugin-option=password=<somepass>
 
