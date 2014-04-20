@@ -10,6 +10,7 @@ There's not much here yet, except maybe this ...
 - [CLI quick howto](wiki/CLI-quick-howto): The very short howto; install/run/use the Syncany CLI
 - [CLI full example](wiki/CLI-full-example): Install, run and use the Syncany command line interface (CLI)
 - [CLI help page](wiki/CLI-help-page): Output of `sy --help`, showing all of the currently implemented commands
+- [Example commands](wiki/Example-commands)
 
 **Building**
 - [Building](wiki/Building): Checkout and build the code
