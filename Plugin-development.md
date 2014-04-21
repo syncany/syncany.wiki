@@ -8,6 +8,19 @@ gradle eclipse
 
 This sets Eclipse and lets you import the plugin as an Eclipse project. See the [building wiki page](Building) for more details.
 
+#### Creating a new plugin
+As of now, you need to create the following classes/files to create a new plugin. Note that this might change in future versions, but we try to keep it as stable as possible. **&lt;plugin-id&gt;** is a lower case identifier of your plugin, e.g. *sftp*, *s3*, *ftp*. **&lt;camel-plugin-id&gt;** is the same plugin identifier, but written as camel case with a starting upper case letter, e.g. *Sftp*, *S3* or *Ftp*.
+
+Java Code:
+- Package `org.syncany.connection.plugins.<plugin-id>` 
+- Class `org.syncany.connection.plugins.<plugin-id>.<camel-plugin-id>Plugin` extending `org.syncany.connection.plugins.Plugin`
+- Class `org.syncany.connection.plugins.<plugin-id>.<camel-plugin-id>Connection` extending `org.syncany.connection.plugins.Connection`
+- Class `org.syncany.connection.plugins.<plugin-id>.<camel-plugin-id>TransferManager` extending `org.syncany.connection.plugins.TransferManager`
+
+Resources:
+- Properties file at `org/syncany/connection/plugins/<plugin-id>/plugin.properties` containing `pluginId`, `pluginName`, `pluginVersion`, `pluginDate`, `pluginAppMinVersion` and `pluginRelease`
+- JAR Manifest (MANIFEST.MF) containing the same information: `Plugin-Id`, `Plugin-Name`, `Plugin-Version`, `Plugin-Date`, `Plugin-App-Min-Version` and `Plugin-Release`.
+
 #### Building plugin JARs
 ```
 ./gradlew pluginJar
