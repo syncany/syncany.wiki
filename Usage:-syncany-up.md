@@ -31,7 +31,7 @@ A testfile2.txt
 Sync up finished.
 ```
 
-##ä# Help page <a name="help"></a>
+#### Help page <a name="help"></a>
 ```
 $ sy up --help
 Syncany, 0.1.2-alpha, rev. c6c816b, copyright (c) 2011-2014 Philipp C. Heckel
