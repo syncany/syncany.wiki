@@ -11,6 +11,8 @@ There's not much here yet, except maybe this ...
 - [CLI full example](wiki/CLI-full-example): Install, run and use the Syncany command line interface (CLI)
 - [CLI help page](wiki/CLI-help-page): Output of `sy --help`, showing all of the currently implemented commands
 - [Example commands](wiki/Example-commands)
+- Command usage and examples:
+  + [sy up](https://github.com/binwiederhier/syncany/wiki/Usage:-sy-up)
 
 **Building**
 - [Building](wiki/Building): Checkout and build the code
