@@ -1,7 +1,7 @@
 This command performs three different actions:
  
-1. It lists the locally installed and remotely available plugins, including version information and whether plugins can be upgraded. 
-2. It installs new plugins from either a given URL or a local file. 
+1. It lists the locally installed and remotely available plugins, including version information and whether plugins can be upgraded.
+2. It installs new plugins from either a given URL or a local file.
 3. It removes locally installed plugins from the user's local plugin directory. 
 
 - [Example 1: List all available plugins](#example1)
@@ -17,7 +17,7 @@ Id     | Name      | Local Version                              | Remote Version
 ftp    | FTP       |                                            | 0.1.0+SNAPSHOT.1404181428.git1a14769       |       | yes  
 local  | Local     | 0.1.2-alpha+SNAPSHOT.1404200229.gitadd2848 |                                            | yes   |      
 rest   | Amazon S3 |                                            | 0.1.0+SNAPSHOT.1404182149.gitb7b2918       |       | yes  
-s3     | Amazon S3 | 0.1.0+SNAPSHOT.1404182252.git78f0f1a       |                                            | yes   |      
+s3     | Amazon S3 | 0.1.0+SNAPSHOT.1404182252.git78f0f1a       | 0.1.0+SNAPSHOT.1404182149.gitb7b2918       | yes   |      
 sftp   | SFTP      |                                            | 0.1.0-alpha+SNAPSHOT.1404191549.git10ae8b7 |       | yes  
 webdav | WebDAV    | 0.1.0-alpha+SNAPSHOT.1404200235.git79d610f | 0.1.0-alpha+SNAPSHOT.1404192343.git93fdc0b | yes   | yes  
 ```
