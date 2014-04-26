@@ -1,8 +1,4 @@
-This command performs three different actions:
- 
-1. It lists the locally installed and remotely available plugins, including version information and whether plugins can be upgraded.
-2. It installs new plugins from either a given URL or a local file.
-3. It removes locally installed plugins from the user's local plugin directory. 
+This command performs three different actions: It lists the locally installed and remotely available plugins, including version information and whether plugins can be upgraded. It installs new plugins from either a given URL or a local file. It removes locally installed plugins from the user's local plugin directory. 
 
 - [Example 1: List all available plugins](#example1)
 - [Example 2: Install an available plugin](#example2)
