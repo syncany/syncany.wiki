@@ -7,9 +7,11 @@ folder can be synced with the newly created repository. The commands
 'up', 'down', 'watch', etc. can be used. Other clients can then be connected
 using the 'connect' command.
 
-- [Example: Create new repository (interactive mode)](#e1)
+- [Example 1: Create new repository (interactive mode)](#example1)
+- [Example 2: Create new repository (with prefilled settings)](#example2)
+- [Help page (--help)](#help)
 
-#### Example: Create new repository (interactive mode) <a name="e1">
+#### Example 1: Create new repository (interactive mode) <a name="example1"></a>
 ```
 $ sy init --create-target
 Choose a storage plugin. Available plugins are: local, s3, webdav
@@ -41,13 +43,13 @@ WARNING: The link contains the details of your repo connection which typically
          consist of usernames/password of the connection (e.g. FTP user/pass).
 ```
 
-#### Example: Create new repository (with prefilled settings)
+#### Example 2: Create new repository (with prefilled settings) <a name="example2"></a>
 ```
 $ sy init --plugin=s3 -o accessKey=AKIAJL7... -o secretKey=... -o bucket=syncanytest3 -o location=EU
 (...)
 ```
 
-#### Help page
+#### Help page  <a name="help"></a>
 ```
 $ sy init --help
 Syncany, 0.1.2-alpha, rev. c6c816b, copyright (c) 2011-2014 Philipp C. Heckel
