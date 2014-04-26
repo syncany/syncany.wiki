@@ -12,8 +12,10 @@ There's not much here yet, except maybe this ...
 - [CLI help page](wiki/CLI-help-page): Output of `sy --help`, showing all of the currently implemented commands
 - [Example commands](wiki/Example-commands)
 - Command usage and examples:
+  + [syncany init](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-init)
+  + [syncany connect](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-connect)
   + [syncany up](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-up)
-  + [syncany down](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-down)
+  + [syncany plugin](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-plugin)
   + To be continued ...
 
 **Building**
