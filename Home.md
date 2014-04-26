@@ -12,7 +12,9 @@ There's not much here yet, except maybe this ...
 - [CLI help page](wiki/CLI-help-page): Output of `sy --help`, showing all of the currently implemented commands
 - [Example commands](wiki/Example-commands)
 - Command usage and examples:
-  + [sy up](https://github.com/binwiederhier/syncany/wiki/Usage:-sy-up)
+  + [syncany up](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-up)
+  + [syncany down](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-down)
+  + To be continued ...
 
 **Building**
 - [Building](wiki/Building): Checkout and build the code
