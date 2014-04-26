@@ -1,3 +1,15 @@
+This command creates a new remote repository using the specified plugin, and
+initializes the local directory. Unless -I is set, the command is
+interactive and queries the user for input.
+
+Depending on the chosen plugin chosen (with -P or interactively), different
+plugin-specific options are required or optional.
+
+Once the 'init' command was successfully executed, the initialized local
+folder can be synced with the newly created repository. The commands
+'up', 'down', 'watch', etc. can be used. Other clients can then be connected
+using the 'connect' command.
+
 #### Example: Create new repository (interactive mode)
 ```
 $ sy init --create-target
