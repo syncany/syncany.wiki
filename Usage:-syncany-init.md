@@ -7,7 +7,9 @@ folder can be synced with the newly created repository. The commands
 'up', 'down', 'watch', etc. can be used. Other clients can then be connected
 using the 'connect' command.
 
-#### Example: Create new repository (interactive mode)
+- [Example: Create new repository (interactive mode)](#e1)
+
+#### Example: Create new repository (interactive mode) <a name="e1">
 ```
 $ sy init --create-target
 Choose a storage plugin. Available plugins are: local, s3, webdav
