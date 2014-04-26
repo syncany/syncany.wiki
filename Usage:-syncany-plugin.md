@@ -6,7 +6,7 @@ This command performs three different actions:
 
 - [Example 1: List all available plugins](#example1)
 - [Example 2: Install an available plugin](#example2)
-- [Example 3: Remove installed plugin](#example2)
+- [Example 3: Remove installed plugin](#example3)
 - [Help page (--help)](#help)
 
 #### Example 1: List all available plugins <a name="example1"></a>
@@ -16,7 +16,6 @@ Id     | Name      | Local Version                              | Remote Version
 -------+-----------+--------------------------------------------+--------------------------------------------+-------+------
 ftp    | FTP       |                                            | 0.1.0+SNAPSHOT.1404181428.git1a14769       |       | yes  
 local  | Local     | 0.1.2-alpha+SNAPSHOT.1404200229.gitadd2848 |                                            | yes   |      
-rest   | Amazon S3 |                                            | 0.1.0+SNAPSHOT.1404182149.gitb7b2918       |       | yes  
 s3     | Amazon S3 | 0.1.0+SNAPSHOT.1404182252.git78f0f1a       | 0.1.0+SNAPSHOT.1404182149.gitb7b2918       | yes   |      
 sftp   | SFTP      |                                            | 0.1.0-alpha+SNAPSHOT.1404191549.git10ae8b7 |       | yes  
 webdav | WebDAV    | 0.1.0-alpha+SNAPSHOT.1404200235.git79d610f | 0.1.0-alpha+SNAPSHOT.1404192343.git93fdc0b | yes   | yes  
@@ -33,7 +32,7 @@ Plugin details:
 - Version: 0.1.0-alpha+SNAPSHOT.1404191549.git10ae8b7
 ```
 
-#### Example 3: Remove installed plugin <a name="example4"></a>
+#### Example 3: Remove installed plugin <a name="example3"></a>
 ```
 $ sy plugin remove sftp
 Plugin successfully removed.
