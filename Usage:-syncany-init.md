@@ -1,9 +1,6 @@
 This command creates a new remote repository using the specified plugin, and
 initializes the local directory. Unless -I is set, the command is
-interactive and queries the user for input.
-
-Depending on the chosen plugin chosen (with -P or interactively), different
-plugin-specific options are required or optional.
+interactive and queries the user for input. Depending on the chosen plugin chosen (with -P or interactively), different plugin-specific options are required or optional.
 
 Once the 'init' command was successfully executed, the initialized local
 folder can be synced with the newly created repository. The commands
@@ -33,7 +30,7 @@ Generating master key from password (this might take a while) ...
 Repository created, and local folder initialized. To share the same repository
 with others, you can share this link:
 
-   syncany://storage/1/y8aqJUCsXqPtH9Ku+aoAKAKO0vccIUH32k/tPRCineNLLcCUDGHuGRBklmvhciUCe7WbTNw9M7sHN1z8V0HZ+A==-U3kCBQE6vaVzgXOJ0LJ1IdcCAaje3G5GTYV+4EMtSz/1bl9gDlWYu5CD8fjlOmUCdGAenEVvXjCiOZ3bL7ELZXIsshZPP2xJnQHguaf3WeL/mmVOjeSRT53fvBVonsTVzpJpvrFFceAXMnUb9PwOJOqOtljX00sUWSNMV/BMy4mUR5M0drTKLNzI9xX5rRtUWZufVtu7u0JZLUdI1b+IoMYOzCGwMC7xp3LwdlLw6l5dmQ9ngJAynM9qPxvuWiaN/4iPsto3rBxkBKGPf+bFTHFoqXv1ZmHoGDg0IhuXkzOxLw==
+   syncany://storage/1/y8aqJUCsXqPtH9Ku+aoAKAKO0vccIUH32k/tPRCineNLLcCUDGHuGRBklmvhciUCe7WbTNw9M7sHN1z8V0HZ+A==-U3kCBQE6vaV...
 
 This link is encrypted with the given password, so you can safely share it.
 using unsecure communication (chat, e-mail, etc.)
