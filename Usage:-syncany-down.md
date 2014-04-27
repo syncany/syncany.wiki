@@ -9,8 +9,8 @@ expected file. If that happens, this command can either automatically rename
 conflicting files and append a filename suffix, or it can ask the user what
 to do.
 
-- [Example 1: Basic usage (index and upload locally changed files)](#example1)
-- [Example 2: Force checksum calculation per file](#example2)
+- [Example 1: Download and apply remote changes (no conflicts)](#example1)
+- [Example 2: Download and apply remote changes (with conflicts) ](#example2)
 - [Help page (--help)](#help)
 
 #### Example 1: Download and apply remote changes (no conflicts) <a name="example1"></a>
