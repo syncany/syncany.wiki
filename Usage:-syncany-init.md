@@ -49,7 +49,7 @@ $ sy init --plugin=s3 -o accessKey=AKIAJL7... -o secretKey=... -o bucket=syncany
 (...)
 ```
 
-#### Help page  <a name="help"></a>
+#### Help page <a name="help"></a>
 ```
 $ sy init --help
 Syncany, 0.1.2-alpha, rev. c6c816b, copyright (c) 2011-2014 Philipp C. Heckel
