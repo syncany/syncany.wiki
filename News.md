@@ -1,4 +1,4 @@
-This is the news archive of the [Syncany website](http://www.syncany.org/). 
+This is the news archive of the [Syncany website](https://www.syncany.org/). 
 
 ## 2014
 <b>27 Apr 2014</b>: We decided to release bi-weekly and make development a little bit more agile. So here's the new version:	<b><a href="https://github.com/syncany/syncany/releases/tag/v0.1.2-alpha">Syncany v0.1.2-alpha</a></b> brings lots of bug fixes, behind-the-firewall support through proxy, and most importantly very dynamic storage plugin installation/removal. Supported plugins in this release are: <a href="https://github.com/syncany/syncany-plugin-ftp">FTP</a>, <a href="https://github.com/syncany/syncany-plugin-sftp">SFTP</a> (no host checking), <a href="https://github.com/syncany/syncany-plugin-webdav">WebDAV</a> (HTTP only), <a href="https://github.com/syncany/syncany-plugin-s3">Amazon S3</a>. Also check out the <a href="https://github.com/syncany/syncany/wiki/CLI-quick-howto">install instructions</a>.
