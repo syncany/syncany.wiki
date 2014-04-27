@@ -22,7 +22,7 @@ There's not much here yet, except maybe this ...
   + [syncany genlink](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-genlink) -- Create a syncany://-link from an existing local folder (tbd.)
   + [syncany restore](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-restore) -- Restore older versions of files from the repository (tbd.)
   + [syncany log](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-log) -- List current and older versions in the repository (tbd.)
-- [Other configuration options](wiki/Other-configuration-options)
+- [Other configuration options](wiki/Other-configuration-options) -- Proxy configuration, etc.
 
 **Building**
 - [Building](wiki/Building): Checkout and build the code
