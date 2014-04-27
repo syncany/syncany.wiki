@@ -1,5 +1,7 @@
 This is a page to remind us how to do a release. 
 
+## Core Release
+
 1. Run all tests on `develop`
 2. Update the CHANGELOG: 
 - References to issues
@@ -11,6 +13,24 @@ git checkout develop
 git flow release start 0.1.1-alpha
 // Do some last minute changes
 git flow release finish 0.1.1-alpha
+git push --tags
+git push
+```
+
+## Plugin Release
+```
+git flow release start plugin-sftp/v0.1.0-alpha
+git flow release finish plugin-sftp/v0.1.0-alpha
+```
+
+Because of the subtree, this creates a tag `vplugin-sftp/v0.1.0-alpha`. This needs to be manually corrected:
+```
+$ git tag
+...
+vplugin-sftp/v0.1.0-alpha
+
+git tag -d vplugin-sftp/v0.1.0-alpha
+git tag plugin-sftp/v0.1.0-alpha
 git push --tags
 git push
 ```
