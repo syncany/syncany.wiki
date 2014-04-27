@@ -7,7 +7,7 @@ This command performs three different actions: It lists the locally installed an
 
 #### Example 1: List all available plugins <a name="example1"></a>
 
-##### List only released plugins (no snapshots)
+List only released plugins (no snapshots):
 ```
 $ sy plugin list
 Id     | Name      | Local Version | Remote Version | Inst. | Upgr.
@@ -19,7 +19,7 @@ sftp   | SFTP      |               | 0.1.0-alpha    |       | yes
 webdav | WebDAV    |               | 0.1.0-alpha    |       | yes  
 ```
 
-##### List released plugins and snapshots 
+List released plugins and snapshots:
 ```
 $ sy plugin list --snapshots
 Id     | Name      | Local Version                              | Remote Version                             | Inst. | Upgr.
