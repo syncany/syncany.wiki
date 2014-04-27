@@ -12,10 +12,14 @@ There's not much here yet, except maybe this ...
 - [CLI help page](wiki/CLI-help-page): Output of `sy --help`, showing all of the currently implemented commands
 - [Example commands](wiki/Example-commands)
 - Command usage and examples:
-  + [syncany init](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-init)
-  + [syncany connect](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-connect)
-  + [syncany up](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-up)
-  + [syncany plugin](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-plugin)
+  + [syncany init](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-init) -- Create new remote repo and initialize local directory
+  + [syncany connect](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-connect) -- Connect to existing repository and initialize local directory
+  + [syncany up](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-up) -- Index and upload local changes
+  + [syncany down](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-down) -- Download and apply remote change
+  + [syncany status](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-status) -- Detect and display local changes
+  + [syncany ls-remote](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-ls-remote) -- Detect and display remote changes 
+  + [syncany watch](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-watch) -- Automatically synchronize local and remote changes (up/down) 
+  + [syncany plugin](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-plugin) -- Manage storage backend plugins
   + To be continued ...
 
 **Building**
