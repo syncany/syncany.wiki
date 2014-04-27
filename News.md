@@ -5,13 +5,13 @@ This is the news archive of the [Syncany website](http://www.syncany.org/).
 
 <b>14 Apr 2014</b>: <a href="https://plus.google.com/u/0/116322433395948356002/posts">Mathieu Velten</a>  is talking about Syncany <b>at EclipseCon</b> in France. The title of the talk is <a href="https://www.eclipsecon.org/france2014/session/syncany-secure-open-source-file-sync-tool-concepts-architecture-and-work-progress">Syncany, a secure open-source file sync tool: concepts, architecture and work in progress</a> . If you're interested, go spread the word about the talk to get it selected. <a href="https://twitter.com/eclipsecon/status/455738635401187328">Retweet it</a> or <a href="https://plus.google.com/117151669220976773787/posts/efyJasBHeuv">share a post on Google+</a>! And of course, if you live nearby, you are very welcome to drop by.
 
-<b>30 Mar 2014</b>: We finally <b>released a first alpha version of Syncany!</b> Checkout the <a href="https://github.com/binwiederhier/syncany/releases">releases page on GitHub</a> to download it, and the <a href="https://github.com/binwiederhier/syncany/wiki/CLI-quick-howto">install instructions</a> for more details.
+<b>30 Mar 2014</b>: We finally <b>released a first alpha version of Syncany!</b> Checkout the <a href="https://github.com/syncany/syncany/releases">releases page on GitHub</a> to download it, and the <a href="https://github.com/syncany/syncany/wiki/CLI-quick-howto">install instructions</a> for more details.
 
 ## 2013
 
 <b>28 Oct 2013</b>: I uploaded a couple of small screencasts on YouTube demonstrating the current code base, for those of you who don't like to read: (a) <a href="https://www.youtube.com/watch?v=xE8nGL8U4Gg">developer demo, FTP plugin, with detailed explanations</a>, (b) <a href="https://www.youtube.com/watch?v=tvsZcuhVH8c">2-minute conflict handling demo, local plugin</a>, and (c) <a href="https://www.youtube.com/watch?v=skKzqID_Zrc">Amazon S3 demo</a>
 
-<b>19 Oct 2013</b>: Believe it or not, we are stiiilll working on Syncany. We recently <a href="https://github.com/binwiederhier/syncany">moved to Github</a> for the main development. If you're interested, I wrote a detailed <a href="http://blog.philippheckel.com/2013/10/18/syncany-explained-idea-progress-development-future/">blog post about where we are and where we're going</a>.
+<b>19 Oct 2013</b>: Believe it or not, we are stiiilll working on Syncany. We recently <a href="https://github.com/syncany/syncany">moved to Github</a> for the main development. If you're interested, I wrote a detailed <a href="http://blog.philippheckel.com/2013/10/18/syncany-explained-idea-progress-development-future/">blog post about where we are and where we're going</a>.
 
 <b>7 Mar 2013</b>: We're still hanging in there. Even though the direction is now a different one. We're first trying to integrate Syncany with <a href="http://sparkleshare.org/">SparkleShare</a> as a backend. Check out a detailed status <a href="https://lists.launchpad.net/syncany-team/msg00531.html">in my recent mailing list post</a>.
 
