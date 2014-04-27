@@ -39,10 +39,10 @@ No. Of course there will be one in the future, but I have no plans to start deve
 People often ask about the GUI. [Vincent](https://github.com/vwiencek) is developing a GUI, which already looks pretty neat. You [can check out the code yourself](https://github.com/vwiencek/syncany/tree/gui) or [look at some screenshots](http://imgur.com/a/47idl#5). However, our focus in on the core and the CLI for now -- and it will be for a bit. Please contact Vincent if you'd like to help him!
 
 ##### 4. When will it be available? When is the release date? <a name="q4"></a>
-I don't promise anything, because this is a spare time project. However, we try to follow this [roadmap in the Wiki](https://github.com/binwiederhier/syncany/wiki/Roadmap).
+I don't promise anything, because this is a spare time project. However, we try to follow this [roadmap in the Wiki](https://github.com/syncany/syncany/wiki/Roadmap).
 
 ##### 5. How can I help? <a name="q5"></a>
-If you're a developer, try out the code, review it and contact us on GitHub if you want to help. Check out the [issues](https://github.com/binwiederhier/syncany/issues?state=open) to find out more.
+If you're a developer, try out the code, review it and contact us on GitHub if you want to help. Check out the [issues](https://github.com/syncany/syncany/issues?state=open) to find out more.
 
 ##### 6. Does it support multiple users? <a name="q6"></a>
 You can connect to a single repo from many different machines, but there is no role concept or access control for users. All users have the same rights, meaning there is no administrator and once a user is connected he or she can easily delete all repo data if they want to.
@@ -58,7 +58,7 @@ People often ask about plugins for other storage backend -- examples include Haz
 
 We're currently concentrating on the core functionality -- so plugins are not very high on the list. However, plugins are very easy to develop; just 200 lines of code or so... :-)﻿ If you want, you can of course develop the plugin yourself. 
 
-As soon as the plugins can be easily packaged and installed ([see related issue](https://github.com/binwiederhier/syncany/issues/26)), they can be independently developed and deployed in other repos.
+As soon as the plugins can be easily packaged and installed ([see related issue](https://github.com/syncany/syncany/issues/26)), they can be independently developed and deployed in other repos.
 
 ##### 10. What shouldn't I use Syncany for? <a name="q10"></a>
 Here are some things Syncany isn't good at, and things you shouldn't use Syncany for:
