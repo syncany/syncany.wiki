@@ -1,4 +1,4 @@
-> This article NEEDS to be updated.
+> This article NEEDS to be updated. @binwiederhier 27 Apr 2014
 
 For a long time, we have been developing Syncany without a clear roadmap or project plan. We finally arrived at a point where a release does not seem far away anymore. Here is our plan for Syncany. 
 
