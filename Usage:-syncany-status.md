@@ -9,8 +9,8 @@ checksum is additionally compared.
 
 This command is used by the 'up' command to detect local changes. 
 
-- [Example 1: Basic usage (index and upload locally changed files)](#example1)
-- [Example 2: Force checksum calculation per file](#example2)
+- [Example 1: Basic usage (display new/changed file content)](#example1)
+- [Example 2: Force checksum calculation per in 'status'](#example2)
 - [Help page (--help)](#help)
 
 #### Example 1: Basic usage (display new/changed file content) <a name="example1"></a>
