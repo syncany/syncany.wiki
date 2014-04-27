@@ -19,7 +19,7 @@ There's not much here yet, except maybe this ...
   + [syncany ls-remote](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-ls-remote) -- Detect and display remote changes (tbd.)
   + [syncany watch](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-watch) -- Automatically synchronize local and remote changes (up/down) (tbd.)
   + [syncany plugin](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-plugin) -- Manage storage backend plugins
-  + [syncany genlink](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-genlink) -- Create a syncany://-link from an existing local folder (tbd.)
+  + [syncany genlink](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-genlink) -- Create a syncany://-link from an existing local folder
   + [syncany restore](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-restore) -- Restore older versions of files from the repository (tbd.)
   + [syncany log](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-log) -- List current and older versions in the repository (tbd.)
 - [Other configuration options](wiki/Other-configuration-options) -- Proxy configuration, etc.
