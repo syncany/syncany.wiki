@@ -31,6 +31,20 @@ sftp   | SFTP      |                                            | 0.1.0-alpha+SN
 webdav | WebDAV    | 0.1.0-alpha+SNAPSHOT.1404200235.git79d610f | 0.1.0-alpha+SNAPSHOT.1404192343.git93fdc0b | yes   | yes  
 ```
 #### Example 2: Install an available plugin <a name="example2"></a>
+
+Install plugin (release version):
+```
+$ sy plugin install webdav
+Plugin successfully installed from https://www.syncany.org/dist/plugins/releases/webdav/syncany-plugin-webdav-0.1.0-alpha.jar
+Install location: /home/pheckel/.config/syncany/plugins/syncany-plugin-webdav-0.1.0-alpha.jar
+
+Plugin details:
+- ID: webdav
+- Name: WebDAV
+- Version: 0.1.0-alpha
+```
+
+Install latest snapshot of a plugin:
 ```
 $ sy plugin install sftp --snapshot
 Plugin successfully installed from https://www.syncany.org/dist/plugins/snapshots/sftp/syncany-plugin-sftp-0.1.0-alpha+SNAPSHOT.1404191549.git10ae8b7.jar
