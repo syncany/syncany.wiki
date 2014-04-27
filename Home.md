@@ -10,7 +10,6 @@ There's not much here yet, except maybe this ...
 - [CLI quick howto](wiki/CLI-quick-howto): The very short howto; install/run/use the Syncany CLI
 - [CLI full example](wiki/CLI-full-example): Install, run and use the Syncany command line interface (CLI)
 - [CLI help page](wiki/CLI-help-page): Output of `sy --help`, showing all of the currently implemented commands
-- [Example commands](wiki/Example-commands)
 - Command usage and examples:
   + [syncany init](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-init) -- Create new remote repo and initialize local directory
   + [syncany connect](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-connect) -- Connect to existing repository and initialize local directory
@@ -23,6 +22,7 @@ There's not much here yet, except maybe this ...
   + [syncany genlink](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-genlink) -- Create a syncany://-link from an existing local folder (tbd.)
   + [syncany restore](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-restore) -- Restore older versions of files from the repository (tbd.)
   + [syncany log](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-log) -- List current and older versions in the repository (tbd.)
+- [Other configuration options](wiki/Other-configuration-options)
 
 **Building**
 - [Building](wiki/Building): Checkout and build the code
