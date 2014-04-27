@@ -15,12 +15,14 @@ There's not much here yet, except maybe this ...
   + [syncany init](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-init) -- Create new remote repo and initialize local directory
   + [syncany connect](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-connect) -- Connect to existing repository and initialize local directory
   + [syncany up](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-up) -- Index and upload local changes
-  + [syncany down](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-down) -- Download and apply remote change
-  + [syncany status](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-status) -- Detect and display local changes
-  + [syncany ls-remote](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-ls-remote) -- Detect and display remote changes 
-  + [syncany watch](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-watch) -- Automatically synchronize local and remote changes (up/down) 
+  + [syncany down](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-down) -- Download and apply remote change (tbd.)
+  + [syncany status](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-status) -- Detect and display local changes (tbd.)
+  + [syncany ls-remote](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-ls-remote) -- Detect and display remote changes (tbd.)
+  + [syncany watch](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-watch) -- Automatically synchronize local and remote changes (up/down) (tbd.)
   + [syncany plugin](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-plugin) -- Manage storage backend plugins
-  + To be continued ...
+  + [syncany genlink](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-genlink) -- Create a syncany://-link from an existing local folder (tbd.)
+  + [syncany restore](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-restore) -- Restore older versions of files from the repository (tbd.)
+  + [syncany log](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-log) -- List current and older versions in the repository (tbd.)
 
 **Building**
 - [Building](wiki/Building): Checkout and build the code
