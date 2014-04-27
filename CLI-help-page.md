@@ -1,10 +1,34 @@
 ```
-Syncany, 0.1.0-alpha, copyright (c) 2011-2014 Philipp C. Heckel
-Usage: sy [-l|--localdir=<path>] [--log=<path>]
-          [--loglevel=OFF|SEVERE|..] [--print]
-          [-d|--debug] [-h|--help] <command> [<args>]
+$ sy --help
+Syncany, 0.1.2-alpha, rev. 98bc55f, copyright (c) 2011-2014 Philipp C. Heckel
 
-Global options:
+SYNOPSIS
+  sy [-l|--localdir=<path>] [--log=<path>]
+     [--loglevel=OFF|SEVERE|..] [--print]
+     [-d|--debug] [-h|--help] <command> [<args>]
+ 
+DESCRIPTION
+  Syncany is an open-source cloud storage and filesharing application. It
+  allows users to backup and share certain folders of their workstations
+  using any kind of storage.
+ 
+  Command overview:
+    init       Initialize the current folder as a Syncany folder.
+    connect    Connect the current folder to an existing Syncany repository.
+    status     Detect local changes and print to STDOUT.
+    up         Detect local changes and upload to repository.
+    ls-remote  Detect remote changes and print to STDOUT.
+    down       Detect remote changes and apply locally.
+    watch      Automatically synchronizes the local folder with the repo.
+    cleanup    Remove old versions from the local database and the repo.
+    restore    Restore the given file paths from the remote repository.
+    genlink    Create a syncany://-link from an existing local folder.
+    log        Print parts of the local database to STDOUT.
+
+  Short command descriptions and options can be found below. Detailed
+  explanations can be queried with `sy <command> --help`.
+
+GLOBAL OPTIONS
   -l, --localdir=<path>
       Use <path> instead of the current directory as local sync folder.
       Syncany searches for a '.syncany' folder in the given and all parent
@@ -28,10 +52,10 @@ Global options:
   --print
       Print the log to the console (in addition to the log file).
 
-Commands:
+COMMANDS
   init [<args>]
     Initialize the current folder as a Syncany folder (interactive).
-    Currently loaded plugins: ftp, local, webdav
+    Currently loaded plugins: local, webdav
 
     Arguments:
     -P, --plugin=<plugin>            Specify a plugin to use for storage
@@ -40,7 +64,7 @@ Commands:
     -G, --no-compression             Don't use gzip-compression in new repo
     -t, --create-target              Create target path (if not existent)
     -a, --advanced                   Asks more questions about encryption
-    -I, --no-interaction             Non-interactive mode
+    -I, --no-interaction             Non-interactive mode   
 
   connect [<args>] [<syncany link>]
     Connect the current folder to an existing Syncany repository. To
@@ -52,7 +76,7 @@ Commands:
     -I, --no-interaction             Non-interactive mode
 
   up [<args>]
-    Detect local changes and upload to repo (commit)
+    Detect local changes and upload to repository.
 
     Arguments:
     -c, --no-cleanup                 Do not merge own databases in repo
@@ -74,8 +98,9 @@ Commands:
     Detect remote changes and print to STDOUT.
 
   watch [<args>]
-    Performs the sync-command in a loop. In future releases, this command
-    will watch the file system.
+    Automatically synchronizes the local folder with the repository. The
+    command performs the up and down command in an interval, watches the
+    file system for changes and subscribes to the Syncany pub/sub server.
 
     Arguments:
     -i, --interval=<sec>             Sync every <sec> seconds (default is 120)
@@ -90,11 +115,11 @@ Commands:
 
     In addition to these arguments, all arguments of the up, down, status,
     ls-remote commands can be used.
-
+	
   restore [<args>] <paths>
     Restore the given file paths from the remote repository.
     This command is EXPERIMENTAL!
-
+     
     Arguments:
     -D, --date=<unit(smhDMWY)>       Restore versions prior a relative date
     -D, --date=<dd-mm-yy>            Restore versions prior an absolute date
@@ -108,20 +133,48 @@ Commands:
     Arguments:
     -f, --format=<format>            Specifies format to use for printing log.
                                      Recognized formats: full, last
-
+                                    
   genlink [<args>]
     Create a Syncany link (syncany://..) from an existing local folder. This
     link can then be sent to someone else to connect to the repository.
-
+   
     Arguments:
     -s, --short                      Don't display help text
-
+                                  
   cleanup [<args>]
     Remove old versions from the local database and the remote repository.
     This command frees up remote storage space.
-
+   
     Arguments:
     -M, --no-database-merge          Don't merge databases (default: yes)
     -V, --no-version-remove          Don't remove old versions (default: yes)
     -k, --keep-versions=<count>      Number of versions to keep (if not -V)
+   
+  plugin (list | install | remove) [<args>]
+     Lists and manages available plugins. The following actions are
+     available:
+    
+     list [<args>] [<plugin-id>]
+       Lists locally installed plugins and/or remotely available plugins
+       on api.syncany.org. If <plugin-id> is given, the result list will
+       be shortened to the selected plugin.
+      
+       Arguments:
+       -R, --remote-only             List remotely available plugins
+       -L, --local-only              List locally available plugins
+       -s, --snapshots               List daily snapshots, not releases
+
+     install [<args>] (<URL> | <file> | <plugin-id>)
+       Installs a plugin from an arbitrary URL, local file or from the
+       available plugins on api.syncany.org (with a plugin identifier)
+      
+       Arguments:
+       -s, --snapshot                Installs the daily snapshot instead of
+                                     the release version. Only if <plugin-id>
+                                     is given. Not for <URL> or <file>.
+
+     remove <plugin-id>
+       Uninstalls a plugin entirely (removes the JAR file). This action can
+       only be used for plugins that were installed by the user, and not for
+       system-wide plugins.
 ```
