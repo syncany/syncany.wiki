@@ -13,8 +13,8 @@ This is a quick example of the basic Syncany CLI usage -- including installation
 
 #### 1. Download and install the CLI
 ```
-pheckel@pbox:~$ wget http://syncany.org/dist/syncany_0.1.0-alpha_all.deb
-pheckel@pbox:~$ sudo dpkg -i syncany_0.1.0-alpha_all.deb
+pheckel@pbox:~$ wget https://www.syncany.org/dist/releases/syncany_0.1.2-alpha_all.deb
+pheckel@pbox:~$ sudo dpkg -i syncany_0.1.2-alpha_all.deb
 ``` 
 
 #### 2. Run CLI (help page)
