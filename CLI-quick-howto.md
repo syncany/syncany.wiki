@@ -9,8 +9,8 @@ This is a **very short** howto. Check out the **[full example](CLI-full-example)
 
 #### 1. Download and install the CLI
 ```
-$ wget http://syncany.org/dist/syncany_0.1.0-alpha_all.deb
-$ sudo dpkg -i syncany_0.1.0-alpha_all.deb
+$ wget https://syncany.org/dist/releases/syncany_0.1.2-alpha_all.deb
+$ sudo dpkg -i syncany_0.1.2-alpha_all.deb
 $ sy --help
 ``` 
 
@@ -19,6 +19,7 @@ The `sy init` command creates a remote repository and initializes the local fold
 ```
 $ mkdir Syncany
 $ cd Syncany
+$ sy plugin install ftp
 $ sy init
 Choose a storage plugin. Available plugins are: ftp, local, webdav
 Plugin: ftp
