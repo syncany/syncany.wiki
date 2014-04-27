@@ -6,6 +6,20 @@ This command performs three different actions: It lists the locally installed an
 - [Help page (--help)](#help)
 
 #### Example 1: List all available plugins <a name="example1"></a>
+
+##### List only released plugins (no snapshots)
+```
+$ sy plugin list
+Id     | Name      | Local Version | Remote Version | Inst. | Upgr.
+-------+-----------+---------------+----------------+-------+------
+ftp    | FTP       |               | 0.1.0-alpha    |       | yes  
+local  | Local     | 0.1.2-alpha   |                | yes   |      
+s3     | Amazon S3 |               | 0.1.0-alpha    |       | yes  
+sftp   | SFTP      |               | 0.1.0-alpha    |       | yes  
+webdav | WebDAV    |               | 0.1.0-alpha    |       | yes  
+```
+
+##### List released plugins and snapshots 
 ```
 $ sy plugin list --snapshots
 Id     | Name      | Local Version                              | Remote Version                             | Inst. | Upgr.
