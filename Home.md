@@ -7,11 +7,11 @@ There's not much here yet, except maybe this ...
 - [Frequently Asked Questions](wiki/FAQ): People tend to ask the same questions, find some answers here
 
 **User Guide: Using the command line interface (CLI):**
-- [CLI quick howto](wiki/CLI-quick-howto): The very short howto; install/run/use the Syncany CLI
-- [CLI full example](wiki/CLI-full-example): Install, run and use the Syncany command line interface (CLI)
+- [Quick How To](wiki/CLI-quick-howto): The very short howto; install/run/use the Syncany CLI
+- [Full example](wiki/CLI-full-example): Install, run and use the Syncany command line interface (CLI)
 - [Videos and Screencasts](wiki/Videos): Quick introduction videos to show the usage of the CLI
 - Command usage and examples:
-  + [syncany --help](wiki/CLI-help-page): Output of `sy --help`, showing all of the currently implemented commands
+  + [syncany --help](wiki/CLI-help-page) -- Showing all of the currently implemented commands
   + [syncany init](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-init) -- Create new remote repo and initialize local directory
   + [syncany connect](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-connect) -- Connect to existing repository and initialize local directory
   + [syncany up](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-up) -- Index and upload local changes
