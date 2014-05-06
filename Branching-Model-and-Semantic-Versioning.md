@@ -16,7 +16,7 @@ Also, there's a bit of **tool support** for this model:
 
 ### Semantic versioning
 Syncany uses semantic versioning as described by [semver.org](http://semver.org).  
-Basically, that means that our version numbers follow a certain semantic -- namely Y.X.Z, Y being the major version, X being the minor version and Z being the patch version.
+Basically, that means that our version numbers follow a certain semantic -- namely X.Y.Z, X being the major version, Y being the minor version and Z being the patch version.
 
 There is obviously more to it. If you're interested, feel free to read the above mentioned website.
 
