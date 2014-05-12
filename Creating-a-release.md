@@ -34,3 +34,14 @@ git tag plugin-sftp/v0.1.0-alpha
 git push --tags
 git push
 ```
+
+## Reverting a release
+```
+git tag -d <releasetag>
+git checkout master
+git reset --hard HEAD^
+git checkout develop
+git reset --hard HEAD^
+git push --force
+git push origin :<releasetag>
+```
