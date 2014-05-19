@@ -30,11 +30,12 @@ There's not much here yet, except maybe this ...
 - [Daily snapshots](wiki/Daily-snapshots): Download and try daily snapshots
 
 **Development**
-- [Developer Documentation](wiki/Documentation): Diagrams, videos, data models, and so on ...
-  - [Application structure](wiki/Application-structure) (To do)
-  - [Repository and local dir structure](wiki/Repository-and-local-directory-structure)
-  - [Plugin development](wiki/Plugin-development)
-  - [Creating a release](wiki/Creating-a-release)
+- [Developer Documentation](wiki/Documentation): Blog posts, diagrams, data models, and so on ...
+- [Application structure](wiki/Application-structure) (To do)
+- [Repository and local dir structure](wiki/Repository-and-local-directory-structure)
+- [Plugin development](wiki/Plugin-development)
+- [Continuous integration](wiki/Continuous-integration): Travis-CI, tests, coverage, Docker-support, etc.
+- [Creating a release](wiki/Creating-a-release)
 - [Coding style](wiki/Coding-Style): Code conventions and formatting 
 - [Branching and versioning concepts](wiki/Branching-Model-and-Semantic-Versioning): Git conventions for branches, version number conventions
 - [How can I help?](wiki/How-can-I-help%3F): You are a developer and want to help? Check out what you can do!
