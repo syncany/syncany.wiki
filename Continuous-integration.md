@@ -20,3 +20,7 @@ After the Travis files arrive on the Syncany server via FTP in a landing directo
 
 The database registry is particularly important for plugins, because the plugin API (for `sy plugin list` and `sy plugin install`) uses this registry. See [api.syncany.org/v1/plugins/list](https://api.syncany.org/v1/plugins/list?appVersion=0.1.4-alpha&snapshots=true).
 
+Docker
+------
+For all `develop` (= snapshots) and `master` (= release) branch commit, Docker creates a Linux image with Syncany pre-installed, so you can easily test it. Check out the Syncany profile [in the Docker index](https://index.docker.io/u/syncany/)
+
