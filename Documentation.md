@@ -14,7 +14,7 @@ There is quite a bit of reading material on Syncany already. Check out the follo
 
 
 **Screencasts**
-- See [Videos](wiki/Videos)
+- See [Videos](Videos)
 
 **Generated JavaDoc and JUnit Reports**    
 The up-to-date JavaDoc of the master branch is always compiled to [syncany.org/docs/javadoc](http://syncany.org/docs/javadoc). It includes the JavaDoc of all Gradle
