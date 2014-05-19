@@ -2,7 +2,7 @@ this page show what automated systems are in place to support development
 
 Travis-CI
 ---------
-Whenever something is pushed on the `master` or the `develop` branch, [Travis](http://travis.ci.org) checks out the new code and starts building it. See details on the [Travis page for Syncany](https://travis-ci.org/syncany/syncany). Detailed steps by Travis:
+Whenever something is pushed on the `master` (= release) or the `develop` (= snapshot) branch, [Travis](http://travis.ci.org) checks out the new code and starts building it. See details on the [Travis page for Syncany](https://travis-ci.org/syncany/syncany). Detailed steps by Travis:
 
 - Build Syncany
 - Run unit tests 
