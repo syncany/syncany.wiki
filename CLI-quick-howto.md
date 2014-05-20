@@ -9,8 +9,8 @@ This is a **very short** howto. Check out the **[full example](CLI-full-example)
 
 #### 1. Download and install the CLI
 ```
-$ wget https://syncany.org/dist/releases/syncany_0.1.2-alpha_all.deb
-$ sudo dpkg -i syncany_0.1.2-alpha_all.deb
+$ wget -O syncany.deb https://syncany.org/r/latest.deb
+$ sudo dpkg -i syncany.deb
 $ sy --help
 ``` 
 
