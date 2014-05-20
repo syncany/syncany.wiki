@@ -14,6 +14,11 @@ $ sudo dpkg -i syncany.deb
 $ sy --help
 ``` 
 
+Or for Windows, Mac and other distros: 
+- Windows Installer: https://syncany.org/r/latest.exe
+- Debian/Ubuntu: https://syncany.org/r/latest.deb
+- Archives: https://syncany.org/r/latest.zip or https://syncany.org/r/latest.tar.gz
+
 #### 2. Create new repository and automatically sync a local folder
 The `sy init` command creates a remote repository and initializes the local folder "Syncany". This folder will be synced to other machines or users.
 ```
