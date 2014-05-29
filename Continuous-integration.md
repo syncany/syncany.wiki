@@ -1,6 +1,6 @@
 this page show what automated systems are in place to support development
 
-![](https://raw.githubusercontent.com/syncany/syncany/07dad8327ca79f222ec66f165643188e947cd209/syncany-assets/documentation/Diagram%20Continuous%20Integration.png)
+<a href="https://raw.githubusercontent.com/syncany/syncany/07dad8327ca79f222ec66f165643188e947cd209/syncany-assets/documentation/Diagram%20Continuous%20Integration.png"><img src="https://raw.githubusercontent.com/syncany/syncany/07dad8327ca79f222ec66f165643188e947cd209/syncany-assets/documentation/Diagram%20Continuous%20Integration.png" /></a>
 
 Travis-CI
 ---------
