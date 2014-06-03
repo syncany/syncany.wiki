@@ -7,17 +7,11 @@ Build and test Syncany
 
 **0. Requirements**: Syncany is based on Java 7 and we use Gradle for dependency management
 and as build tool. Gradle does all the dependency magic. All you need to build Syncany
-is a **JDK 7**. If you like to create a Debian package (optional), you also need
-[FPM](https://github.com/jordansissel/fpm) installed.
+is a **JDK 7**.
 
 On a Debian-based system that would be:
 
         $ sudo apt-get install openjdk-7-jdk
-   
-And optional for building Debian packages (*debian* task):
-
-        $ sudo apt-get install ruby ruby-dev build-essential rubygems
-        $ sudo gem install fpm
 
 **1. Checkout code and build**
 
@@ -42,7 +36,10 @@ following commands:
         
 *On Windows:*
   - Click *Start*, type `cmd`, and then press CTRL+SHIFT+ENTER. If a warning appears, click *Yes*.
-  - In the command box, `cd` to your checkout directory and run `gradlew fakeinstall`
+  - In the command box, `cd` to your checkout directory and run 
+
+        gradlew --stop              (stops Gradle daemon, if running)          
+        gradlew fakeinstall
         
 Please note: There is no easy way to permanently install Syncany on your system, 
 yet. We're working on an installer for Windows, and packages for Linux.
