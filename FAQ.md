@@ -11,6 +11,7 @@ We generally talk a lot about Syncany, and whenever we explain the idea, people 
   8. [Why is it written in Java?](#q8)
   9. [Can you write a plugin for X?](#q9)
   10. [What shouldn't I use Syncany for?](#q10)
+  11. [Can I use Syncany to sync two unencrypted folders? Can I mirror two folders?](#q11)
 
 ##### 1. What is Syncany? <a name="q1"></a>
 Syncany is open source Dropbox-like file sync tool. It syncs files between computers either manually or automatically. Users can define certain folders of their computers and keep this folder in sync with friends. 
@@ -65,3 +66,12 @@ Here are some things Syncany isn't good at, and things you shouldn't use Syncany
 
 - **Critical files**: At the moment, **do not use Syncany for critical files**. The software is still alpha software! 
 - **Low CPU environments**: Syncany uses up quite a bit of CPU power when it is indexing files. So in general, any situation where the client has little computation power.
+
+##### 11. Can I use Syncany to sync two unencrypted folders? Can I mirror two folders? <a name="q11"></a>
+No this is not possible. Syncany stores data in a packed repository form. While this might seem as a disadvantage at first, it makes great things possible:
+
+- Save space: Using the deduplication mechanisms in Syncany, you can save a lot of remote storage space (>90% space savings)
+- File versioning: Syncany versions files, so if you overwrite or lose a file, you can restore it very easily
+- Huge files: Syncany splits files into chunks, so it doesn't matter how large the original file is.
+
+To sync two folders directly, you can use rsync or Unison.
