@@ -1,6 +1,24 @@
 This is the news archive of the [Syncany website](https://www.syncany.org/). 
 
 ## 2014
+<b>12 Jun 2014</b>: As promised, we released bi-weekly: The releases 
+	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.3-alpha">v0.1.3-alpha</a>,
+	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.4-alpha">v0.1.4-alpha</a> and
+	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.5-alpha">v0.1.5-alpha</a>
+bring a nice daemon implementation (run in background), more security for the 
+	<a href="https://github.com/syncany/syncany-plugin-sftp">SFTP plugin</a> (host checking)
+	and the <a href="https://github.com/syncany/syncany-plugin-webdav">WebDAV plugin</a> (HTTPS), 
+<a href="https://github.com/syncany/syncany/issues/15">and</a> 
+<a href="https://github.com/syncany/syncany/issues/104">a</a> 
+<a href="https://github.com/syncany/syncany/issues/128">whole</a> 
+<a href="https://github.com/syncany/syncany/issues/135">lot</a> 
+<a href="https://github.com/syncany/syncany/issues/123">of</a> 
+<a href="https://github.com/syncany/syncany/issues/129">bugfixes</a> -- 
+<a href="https://github.com/syncany/syncany/issues/132">really</a> 
+<a href="https://github.com/syncany/syncany/issues/58">a</a> 
+<a href="https://github.com/syncany/syncany/issues/119">lot</a>! Also, we started working on a proof-of-concept
+<a href="https://www.youtube.com/watch?v=2NPVffywZVs">web interface</a> (YouTube preview).	
+
 <b>27 Apr 2014</b>: We decided to release bi-weekly and make development a little bit more agile. So here's the new version:	<b><a href="https://github.com/syncany/syncany/releases/tag/v0.1.2-alpha">Syncany v0.1.2-alpha</a></b> brings lots of bug fixes, behind-the-firewall support through proxy, and most importantly very dynamic storage plugin installation/removal. Supported plugins in this release are: <a href="https://github.com/syncany/syncany-plugin-ftp">FTP</a>, <a href="https://github.com/syncany/syncany-plugin-sftp">SFTP</a> (no host checking), <a href="https://github.com/syncany/syncany-plugin-webdav">WebDAV</a> (HTTP only), <a href="https://github.com/syncany/syncany-plugin-s3">Amazon S3</a>. Also check out the <a href="https://github.com/syncany/syncany/wiki/CLI-quick-howto">install instructions</a>.
 
 <b>14 Apr 2014</b>: <a href="https://plus.google.com/u/0/116322433395948356002/posts">Mathieu Velten</a>  is talking about Syncany <b>at EclipseCon</b> in France. The title of the talk is <a href="https://www.eclipsecon.org/france2014/session/syncany-secure-open-source-file-sync-tool-concepts-architecture-and-work-progress">Syncany, a secure open-source file sync tool: concepts, architecture and work in progress</a> . If you're interested, go spread the word about the talk to get it selected. <a href="https://twitter.com/eclipsecon/status/455738635401187328">Retweet it</a> or <a href="https://plus.google.com/117151669220976773787/posts/efyJasBHeuv">share a post on Google+</a>! And of course, if you live nearby, you are very welcome to drop by.
