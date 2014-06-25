@@ -1,6 +1,22 @@
 This is the news archive of the [Syncany website](https://www.syncany.org/). 
 
 ## 2014
+<b>25 Jun 2014</b>: Here are some updates: stability, an already implemented basic daemon, a preview of the REST/WebSocket-API-enabled daemon and a web interface. This is <a href="https://lists.launchpad.net/syncany-team/msg00724.html">from an e-mail</a> to the mailing list:
+
+> Hello everyone, long time no see! Before I go on my 3-week vacation, I wanted to let you all know about the state of the project. Since it's been a while, there are some updates.
+
+> **1. Stability:** Number one goal is still stability and we have done quite a bit of work to get there. We've made uploads/downloads a little more fault tolerant (connection retries, especially important with "wobbly" connections) and fixed a lot of integrity issues on the database layer. Once in a while there are some issues with the "cleanup" (throwing away too much metadata and such), but it's getting better.
+
+> **2. Basic daemon:** In 0.1.4ff we have added a user daemon that can handle many Syncany folders and run in the background. It can be started with `syd start` and is available in the default installation. Configuration via ~/.config/syncany/daemon.xml.
+
+> **3. Daemon with WebSocket and REST API:** In the feature/daemon branch, we started developing an extended daemon with a WebSocket and REST API that can be used by user frontends to retrieve the status of the application or asynchronously receive events. Via HTTP/REST, it can also deliver any file in any version (e.g. "get file 123 in version 2"). Currently implemented requests: "get file tree at specific date", "run CLI command", "get database versions", "get file", "get file history", "list watched folders", "restore file".
+
+> **4. Web interface plugins:** By default, the daemon only offers the REST and WebSocket API, but no web interface. However, web interfaces can be plugged in using the plugin API. we started implementing a JavaScript-based web interface in the "simpleweb" plugin. A first demo can be seen here: https://www.youtube.com/watch?v=2NPVffywZVs -- this demo is a bit older; as of today you can browse the tree at different times and restore now works. Also, you can click on files to view them in different versions.
+
+> That's the status as of today. We would love some help with the web interface stuff (as it's something that can be worked on individually) or all the other things. Also: If you look closely on GitHub, the "we" is currently just an "I", so please consider helping out if you like what we're doing.
+
+> Well then, I'm off to Canada-eh!
+
 <b>12 Jun 2014</b>: As promised, we released bi-weekly: The releases 
 	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.3-alpha">v0.1.3-alpha</a>,
 	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.4-alpha">v0.1.4-alpha</a> and
