@@ -31,7 +31,7 @@ The plugins include the main project tree in the `core/` folder. This folder is 
 
 Initially (for new plugins only), you need to create an empty `core/` folder and add the subtree for the core:
 ```
-git remote add coreorigin -f git@github.com:binwiederhier/syncany.git    (note the -f)
+git remote add coreorigin -f git@github.com:syncany/syncany.git    (note the -f)
 git subtree add --prefix=core coreorigin/develop --squash               (note the --squash)
 ```
 
