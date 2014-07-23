@@ -65,9 +65,9 @@ Original local was /home/pheckel/.config/syncany/plugins/syncany-plugin-sftp-0.1
 
 #### Help page <a name="help"></a>
 ```
-$ sy plugin --help
-Syncany, 0.1.2-alpha, rev. c6c816b, copyright (c) 2011-2014 Philipp C. Heckel
- 
+NAME
+  sy-plugin - list, install and remove Syncany plugins
+   
 SYNOPSIS
   sy plugin list [-R | --remote-only] [-L | --local-only] [-s | --snapshots]
                  [<plugin-id>]
@@ -80,25 +80,25 @@ DESCRIPTION
   This command performs three different actions:
  
   - It lists the locally installed and remotely available plugins, including
-    version information and whether plugins can be upgraded. The 'list' action
-    connects to the Syncany host to retrieve remote plugin information. By
-    default, only plugin releases will be listed in the result. If instead
-    daily snapshots are desired, the -s option can be used.
+  version information and whether plugins can be upgraded. The 'list' action
+  connects to the Syncany host to retrieve remote plugin information. By
+  default, only plugin releases will be listed in the result. If instead
+  daily snapshots are desired, the -s option can be used.
  
   - It installs new plugins from either a given URL or a local file. URL and
-    local file must point to a valid Syncany plugin JAR file to be installable.
-    If <plugin-id> is given, the command will connect to the Syncany host and
-    download the desired plugin from there. If instead of the release version
-    the daily snapshot shall be installed, the -s option can be used.
+  local file must point to a valid Syncany plugin JAR file to be installable.
+  If <plugin-id> is given, the command will connect to the Syncany host and
+  download the desired plugin from there. If instead of the release version
+  the daily snapshot shall be installed, the -s option can be used.
    
-    Plugins installed by the 'install' action will be copied to the Syncany
-    user directory. On Unix-based systems, this directory is located at
-    ~/.config/syncany/plugins, and on Windows at %AppData%\Syncany\plugins.
+  Plugins installed by the 'install' action will be copied to the Syncany
+  user directory. On Unix-based systems, this directory is located at
+  ~/.config/syncany/plugins, and on Windows at %AppData%\Syncany\plugins.
    
   - It removes locally installed plugins from the user's local plugin
-    directory. Only plugins installed by the 'install' action can be removed.
-    The plugins shipped with Syncany (e.g. the 'local' plugin) cannot be
-    removed.
+  directory. Only plugins installed by the 'install' action can be removed.
+  The plugins shipped with Syncany (e.g. the 'local' plugin) cannot be
+  removed.
    
 ACIONS
   The following actions are available within the 'plugin' command:
@@ -108,7 +108,6 @@ ACIONS
     on api.syncany.org. If <plugin-id> is given, the result list will
     be shortened to the selected plugin.
    
-    Options: 
     -R, --remote-only
       Turns off local plugin discovery. In particular, the result list will
       not include any information about the locally installed plugins.
@@ -129,7 +128,6 @@ ACIONS
     Installs a plugin from an arbitrary URL, local file or from the
     available plugins on api.syncany.org (with a plugin identifier)
    
-    Options:
     -s, --snapshot
       Installs the daily snapshot instead of the release version. Only if
       <plugin-id> is given. Not for <URL> or <file>.
@@ -137,5 +135,9 @@ ACIONS
   remove <plugin-id>
     Uninstalls a plugin entirely (removes the JAR file). This action can
     only be used for plugins that were installed by the user, and not for
-    system-wide plugins. 
+    system-wide plugins.   
+
+COPYRIGHT
+  Syncany 0.1.7-alpha+SNAPSHOT.1407211951.git4a2d264, Distributed under GPLv2,
+  Copyright (c) 2011-2014 Philipp C. Heckel
 ```
