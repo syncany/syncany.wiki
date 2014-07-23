@@ -19,10 +19,10 @@ There's not much here yet, except maybe this ...
   + [syncany status](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-status) -- Detect and display local changes
   + [syncany ls](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-ls) -- Display current and historic local database
   + [syncany ls-remote](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-ls-remote) -- Detect and display remote changes
-  + [syncany watch](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-watch) -- Automatically synchronize local and remote changes (up/down) (tbd.)
+  + [syncany watch](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-watch) -- Automatically synchronize local and remote changes (up/down) (**TODO!**)
   + [syncany plugin](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-plugin) -- Manage storage backend plugins
   + [syncany genlink](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-genlink) -- Create a syncany://-link from an existing local folder
-  + [syncany restore](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-restore) -- Restore older versions of files from the repository (tbd.)
+  + [syncany restore](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-restore) -- Restore older versions of files from the repository (**TODO!**)
 - Syncany Daemon
   + [syncanyd](https://github.com/binwiederhier/syncany/wiki/Usage:-syncanyd) -- Starting and stopping the Syncany background process (**TODO!**)
   + [daemon.xml](https://github.com/binwiederhier/syncany/wiki/daemon.xml) -- Configuring the daemon in daemon.xml (**TODO!**)
