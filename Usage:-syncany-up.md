@@ -34,11 +34,11 @@ Sync up finished.
 #### Help page <a name="help"></a>
 ```
 $ sy up --help
-Syncany, 0.1.2-alpha, rev. c6c816b, copyright (c) 2011-2014 Philipp C. Heckel
- 
+NAME
+  sy-up - uploads changes in local Syncany folder to remote repository
+  
 SYNOPSIS
-  sy up [-c | --no-cleanup]
-        [options of 'status' command]
+  sy up [<status-options>]
  
 DESCRIPTION
   This command detects changes in the local folder, indexes new files and
@@ -54,9 +54,9 @@ DESCRIPTION
   no multichunks and no metadata.
  
 OPTIONS
-  -c, --no-cleanup
-    Do not merge own databases in repo
+  All arguments of the 'status' command can be used.
 
-  In addition to these options, all arguments of the 'status' command can
-  be used.
+COPYRIGHT
+  Syncany 0.1.7-alpha+SNAPSHOT.1407211951.git4a2d264, Distributed under GPLv2,
+  Copyright (c) 2011-2014 Philipp C. Heckel
 ```
