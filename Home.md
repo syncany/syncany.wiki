@@ -10,7 +10,7 @@ There's not much here yet, except maybe this ...
 - [Quick How To](wiki/CLI-quick-howto): The very short howto; install/run/use the Syncany CLI
 - [Full example](wiki/CLI-full-example): Install, run and use the Syncany command line interface (CLI)
 - [Videos and Screencasts](wiki/Videos): Quick introduction videos to show the usage of the CLI
-- Command usage and examples:
+- Syncany Command Line Interface (CLI) -- **with examples**:
   + [syncany --help](wiki/CLI-help-page) -- Showing all of the currently implemented commands
   + [syncany init](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-init) -- Create new remote repo and initialize local directory
   + [syncany connect](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-connect) -- Connect to existing repository and initialize local directory
