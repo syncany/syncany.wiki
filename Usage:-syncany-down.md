@@ -41,10 +41,11 @@ testfile.txt
 #### Help page <a name="help"></a>
 ```
 $ sy down --help
-Syncany, 0.1.2-alpha, copyright (c) 2011-2014 Philipp C. Heckel
- 
+NAME
+  sy-down - fetch remote changes from Syncany repository and apply locally
+
 SYNOPSIS
-  sy down [-C | --conflict-strategy=<rename|ask>]
+  sy down [-C | --conflict-strategy=<rename|ask>] [-A | --no-apply]
  
 DESCRIPTION
   This command detects changes made by other clients and applies them
@@ -61,6 +62,11 @@ DESCRIPTION
   To determine the remote changes, the 'ls-remote' command is used.
  
 OPTIONS
+  -A, --no-apply
+    All local file system actions are skipped, i.e. the local folder will not
+    be changed. Only the new/unknown database versions will be downloaded and
+    persisted to the database.  
+   
   -C, --conflict-strategy=<rename|ask>
     Chooses the conflict resolve strategy if a local file does not match the
     expected local file (as per the local database). The conflict strategy
@@ -73,6 +79,9 @@ OPTIONS
       apply the remote file, or create a conflicting file (as above).
      
     The default strategy is 'rename'.
-    The 'ask' strategy is currently NOT implemented!           
-
+    The 'ask' strategy is currently NOT implemented! 
+   
+COPYRIGHT
+  Syncany 0.1.7-alpha+SNAPSHOT.1407211951.git4a2d264, Distributed under GPLv2,
+  Copyright (c) 2011-2014 Philipp C. Heckel
 ```
