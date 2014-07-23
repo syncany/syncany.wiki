@@ -1,10 +1,11 @@
 ```
 $ sy --help
-Syncany, 0.1.2-alpha, rev. 98bc55f, copyright (c) 2011-2014 Philipp C. Heckel
-
+NAME
+  sy - secure file sync software for arbitrary storage backends
+ 
 SYNOPSIS
-  sy [-l|--localdir=<path>] [--log=<path>]
-     [--loglevel=OFF|SEVERE|..] [--print]
+  sy [-l|--localdir=<path>] [--log=<path>] [-v]
+     [-vv] [--loglevel=<level>] [--print]
      [-d|--debug] [-h|--help] <command> [<args>]
  
 DESCRIPTION
@@ -22,8 +23,9 @@ DESCRIPTION
     watch      Automatically synchronizes the local folder with the repo.
     cleanup    Remove old versions from the local database and the repo.
     restore    Restore the given file paths from the remote repository.
-    genlink    Create a syncany://-link from an existing local folder.
+    genlink    Create a syncany:// link from an existing local folder.
     log        Print parts of the local database to STDOUT.
+    plugin     List, install and remove storage backend plugins.
 
   Short command descriptions and options can be found below. Detailed
   explanations can be queried with `sy <command> --help`.
@@ -39,7 +41,10 @@ GLOBAL OPTIONS
       Alias to: --loglevel=ALL --print
 
   -h, --help
-      Print this help screen
+      Print this help screen and exit.
+
+  -v, -vv
+      Print application version exit.
 
   --log=<path>
       Log output to the file given by <path>. If - is given, the
@@ -52,129 +57,14 @@ GLOBAL OPTIONS
   --print
       Print the log to the console (in addition to the log file).
 
-COMMANDS
-  init [<args>]
-    Initialize the current folder as a Syncany folder (interactive).
-    Currently loaded plugins: local, webdav
+AUTHORS
+  Written by Philipp C. Heckel and many others
 
-    Arguments:
-    -P, --plugin=<plugin>            Specify a plugin to use for storage
-    -o, --plugin-option=<key=value>  Set plugin settings (multi-option)
-    -E, --no-encryption              Don't encrypt new repo
-    -G, --no-compression             Don't use gzip-compression in new repo
-    -t, --create-target              Create target path (if not existent)
-    -a, --advanced                   Asks more questions about encryption
-    -I, --no-interaction             Non-interactive mode   
+REPORTING BUGS
+  Please report bugs to the GitHub issues page at
+     https://www.github.com/syncany/syncany/issues
 
-  connect [<args>] [<syncany link>]
-    Connect the current folder to an existing Syncany repository. To
-    initialize the connection a Syncany link (syncany://..) can be used.
-
-    Arguments:
-    -P, --plugin=<plugin>            Specify a plugin to use for storage
-    -o, --plugin-option=<key=value>  Set plugin settings (multi-option)
-    -I, --no-interaction             Non-interactive mode
-
-  up [<args>]
-    Detect local changes and upload to repository.
-
-    Arguments:
-    -c, --no-cleanup                 Do not merge own databases in repo
-
-    In addition to these arguments, all arguments of the 'status' command
-    can be used.
-
-  down
-    Detect remote changes and apply locally (update)
-
-  status [<args>]
-    Detect local changes and print to STDOUT.
-
-    Arguments:
-    -f, --force-checksum             Force checksum comparison, if not
-                                     enabled mod. date/size is used
-
-  ls-remote
-    Detect remote changes and print to STDOUT.
-
-  watch [<args>]
-    Automatically synchronizes the local folder with the repository. The
-    command performs the up and down command in an interval, watches the
-    file system for changes and subscribes to the Syncany pub/sub server.
-
-    Arguments:
-    -i, --interval=<sec>             Sync every <sec> seconds (default is 120)
-    -s, --delay=<sec>                Watcher: Wait for <sec> seconds for file
-                                     system watcher to settle before starting
-                                     to sync (default: 3)
-    -W, --no-watcher                 No file system watch (rely on interval)
-    -a, --announce=<host>:<port>     Hostname and port to fanout pub/sub
-                                     server (default: notify.syncany.org:8080)
-    -N, --no-announcements           Don't connect to fanout pub/sub server;
-                                     disables instant sync
-
-    In addition to these arguments, all arguments of the up, down, status,
-    ls-remote commands can be used.
-	
-  restore [<args>] <paths>
-    Restore the given file paths from the remote repository.
-    This command is EXPERIMENTAL!
-     
-    Arguments:
-    -D, --date=<unit(smhDMWY)>       Restore versions prior a relative date
-    -D, --date=<dd-mm-yy>            Restore versions prior an absolute date
-    -v, --version=<[-]version>       Restore <version> or go back <version>s
-
-  log [<args>] [<paths>]
-    Print to STDOUT information stored in the local database about the given
-    file paths or all paths known by the database if no path is given. The
-    output format is unstable and might change in future releases.
-
-    Arguments:
-    -f, --format=<format>            Specifies format to use for printing log.
-                                     Recognized formats: full, last
-                                    
-  genlink [<args>]
-    Create a Syncany link (syncany://..) from an existing local folder. This
-    link can then be sent to someone else to connect to the repository.
-   
-    Arguments:
-    -s, --short                      Don't display help text
-                                  
-  cleanup [<args>]
-    Remove old versions from the local database and the remote repository.
-    This command frees up remote storage space.
-   
-    Arguments:
-    -M, --no-database-merge          Don't merge databases (default: yes)
-    -V, --no-version-remove          Don't remove old versions (default: yes)
-    -k, --keep-versions=<count>      Number of versions to keep (if not -V)
-   
-  plugin (list | install | remove) [<args>]
-     Lists and manages available plugins. The following actions are
-     available:
-    
-     list [<args>] [<plugin-id>]
-       Lists locally installed plugins and/or remotely available plugins
-       on api.syncany.org. If <plugin-id> is given, the result list will
-       be shortened to the selected plugin.
-      
-       Arguments:
-       -R, --remote-only             List remotely available plugins
-       -L, --local-only              List locally available plugins
-       -s, --snapshots               List daily snapshots, not releases
-
-     install [<args>] (<URL> | <file> | <plugin-id>)
-       Installs a plugin from an arbitrary URL, local file or from the
-       available plugins on api.syncany.org (with a plugin identifier)
-      
-       Arguments:
-       -s, --snapshot                Installs the daily snapshot instead of
-                                     the release version. Only if <plugin-id>
-                                     is given. Not for <URL> or <file>.
-
-     remove <plugin-id>
-       Uninstalls a plugin entirely (removes the JAR file). This action can
-       only be used for plugins that were installed by the user, and not for
-       system-wide plugins.
+COPYRIGHT
+  Syncany 0.1.7-alpha+SNAPSHOT.1407211951.git4a2d264, Distributed under GPLv2,
+  Copyright (c) 2011-2014 Philipp C. Heckel
 ```
