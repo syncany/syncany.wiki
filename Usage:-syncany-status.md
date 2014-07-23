@@ -52,8 +52,9 @@ M one-thousand.txt
 #### Help page <a name="help"></a>
 ```
 $ sy status --help
-Syncany, 0.1.2-alpha, copyright (c) 2011-2014 Philipp C. Heckel
- 
+NAME
+  sy-status - list new and changed files in local Syncany folder
+   
 SYNOPSIS
   sy status [-f | --force-checksum]
  
@@ -77,4 +78,7 @@ OPTIONS
     do not change). For large local folders, this option can tremendously
     decrease the performance of this command and increase I/O significantly. 
 
+COPYRIGHT
+  Syncany 0.1.7-alpha+SNAPSHOT.1407211951.git4a2d264, Distributed under GPLv2,
+  Copyright (c) 2011-2014 Philipp C. Heckel
 ```
