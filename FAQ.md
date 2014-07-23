@@ -35,7 +35,10 @@ Let's pick the normal contenders: Dropbox, Wuala, SparkleShare, BitTorrent Sync,
 And here's how to filter them out: Dropbox, Wuala, and BitTorrent Sync are not open source, ownCloud, rsync and Ubuntu One don't support encryption and don't even get me started about versioning or the need for a central server ...
 
 ##### 3. Is there an App/Web-App/GUI for it? <a name="q3"></a>
-No. Of course there will be one in the future, but I have no plans to start development any time soon. Right now, we're focusing on the command line interface (CLI). The rest will follow later.
+While the focus is still on stability and the CLI, a web interface and GUI are in development. There
+are currently no efforts towards mobile apps.
+
+The web interface is being developed as a [plugin](https://github.com/syncany/syncany-plugin-simpleweb)
 
 People often ask about the GUI. [Vincent](https://github.com/vwiencek) is developing a GUI, which already looks pretty neat. You [can check out the code yourself](https://github.com/vwiencek/syncany/tree/gui) or [look at some screenshots](http://imgur.com/a/47idl#5). However, our focus in on the core and the CLI for now -- and it will be for a bit. Please contact Vincent if you'd like to help him!
 
@@ -45,6 +48,11 @@ I don't promise anything, because this is a spare time project. However, we try 
 ##### 5. How can I help? <a name="q5"></a>
 If you're a developer, try out the code, review it and contact us on GitHub if you want to help. Check out the [issues](https://github.com/syncany/syncany/issues?state=open) to find out more.
 
+If you like testing and breaking software, run a [release](https://github.com/syncany/syncany/releases),
+[daily snapshot](https://github.com/syncany/syncany/wiki/Daily-snapshots) or compile from source.
+Then try your best to break Syncany by using your weirdest characters, cross-platform setups or
+20 parallel clients.
+
 ##### 6. Does it support multiple users? <a name="q6"></a>
 You can connect to a single repo from many different machines, but there is no role concept or access control for users. All users have the same rights, meaning there is no administrator and once a user is connected he or she can easily delete all repo data if they want to.
 
@@ -52,14 +60,14 @@ You can connect to a single repo from many different machines, but there is no r
 I am mainly developing Syncany on Linux, but we are also testing it on Windows. We've done short cross-platform tests and it seems to work okay. We'll test that even more in the future.
 
 ##### 8. Why is it written in Java? <a name="q8"></a>
-That's easy: Because I speak Java!
+That's easy: Because we speak Java!
 
 ##### 9. Can you write a plugin for X? <a name="q9"></a>
 People often ask about plugins for other storage backend -- examples include Hazelcast, OpenStack Swift, Box.net, etc. 
 
 We're currently concentrating on the core functionality -- so plugins are not very high on the list. However, plugins are very easy to develop; just 200 lines of code or so... :-)﻿ If you want, you can of course develop the plugin yourself. 
 
-As soon as the plugins can be easily packaged and installed ([see related issue](https://github.com/syncany/syncany/issues/26)), they can be independently developed and deployed in other repos.
+Plugins can be independently developed and deployed in other repos.
 
 ##### 10. What shouldn't I use Syncany for? <a name="q10"></a>
 Here are some things Syncany isn't good at, and things you shouldn't use Syncany for:
