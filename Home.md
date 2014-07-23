@@ -23,7 +23,7 @@ There's not much here yet, except maybe this ...
   + [syncany plugin](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-plugin) -- Manage storage backend plugins
   + [syncany genlink](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-genlink) -- Create a syncany://-link from an existing local folder
   + [syncany restore](https://github.com/binwiederhier/syncany/wiki/Usage:-syncany-restore) -- Restore older versions of files from the repository (tbd.)
-- [Syncany Daemon](wiki/Daemon) (**TODO!**)
+- Syncany Daemon
   + [syncanyd](https://github.com/binwiederhier/syncany/wiki/Usage:-syncanyd) -- Starting and stopping the Syncany background process (**TODO!**)
   + [daemon.xml](https://github.com/binwiederhier/syncany/wiki/daemon.xml) -- Configuring the daemon in daemon.xml (**TODO!**)
 - [Other configuration options](wiki/Other-configuration-options) -- Proxy configuration, etc.
