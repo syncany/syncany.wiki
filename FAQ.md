@@ -38,7 +38,7 @@ And here's how to filter them out: Dropbox, Wuala, and BitTorrent Sync are not o
 While the focus is still on stability and the CLI, a web interface and GUI are in development. There
 are currently no efforts towards mobile apps.
 
-The web interface is being developed as a [plugin](https://github.com/syncany/syncany-plugin-simpleweb)
+The web interface is being developed as a [plugin](https://github.com/syncany/syncany-plugin-simpleweb).
 
 People often ask about the GUI. [Vincent](https://github.com/vwiencek) is developing a GUI, which already looks pretty neat. You [can check out the code yourself](https://github.com/vwiencek/syncany/tree/gui) or [look at some screenshots](http://imgur.com/a/47idl#5). However, our focus in on the core and the CLI for now -- and it will be for a bit. Please contact Vincent if you'd like to help him!
 
