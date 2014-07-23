@@ -52,8 +52,9 @@ $ sy init --plugin=s3 -o accessKey=AKIAJL7... -o secretKey=... -o bucket=syncany
 #### Help page <a name="help"></a>
 ```
 $ sy init --help
-Syncany, 0.1.2-alpha, rev. c6c816b, copyright (c) 2011-2014 Philipp C. Heckel
- 
+NAME
+  sy-init - intialize local directory and create remote Syncany repository
+
 SYNOPSIS
   sy init [-P | --plugin=<plugin>] [-o | --plugin-option=<key=value>]
           [-E | --no-encryption] [-G | --no-compression]
@@ -64,8 +65,6 @@ DESCRIPTION
   initializes the local directory. Unless -I is set, the command is
   interactive and queries the user for input. 
                 
-  Currently activated plugins: local, webdav
-
   Depending on the chosen plugin chosen (with -P or interactively), different
   plugin-specific options are required or optional.
 
@@ -78,7 +77,7 @@ OPTIONS
   -P, --plugin=<plugin>           
     Selects a plugin to use for the repository. Local files will be synced via
     the storage specified by this plugin. Any of the following available
-    plugins can be used: local, webdav
+    plugins can be used: %PLUGINS%
     
   -o, --plugin-option=<key=value> (multiple options possible)
     Sets a plugin-specific setting in the form of a key/value pair. Each
@@ -89,7 +88,7 @@ OPTIONS
   -E, --no-encryption             
     DO NOT USE THIS OPTION. Turns off the encryption for the newly created
     remote repository. All files are stored in plaintext. No password is
-    needed for either syncany://-link, multichunk or metadata.
+    needed for either syncany:// link, multichunk or metadata.
    
   -G, --no-compression            
     Turns off Gzip compression for the newly created remote repository. All
@@ -112,4 +111,8 @@ OPTIONS
     for any input. The command will fail if not all mandatory options are
     given on the command line. This option can be used to automate repository
     creation.
+                
+COPYRIGHT
+  Syncany 0.1.7-alpha+SNAPSHOT.1407211951.git4a2d264, Distributed under GPLv2,
+  Copyright (c) 2011-2014 Philipp C. Heckel
 ```
