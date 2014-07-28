@@ -17,6 +17,8 @@ git push --tags
 git push
 ```
 
+**Note:** Travis will build `master` AND `develop`, so the `develop` build should be cancelled manually.
+
 ## Plugin Release
 ```
 git flow release start plugin-sftp/v0.1.0-alpha
