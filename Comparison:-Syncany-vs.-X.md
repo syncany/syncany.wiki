@@ -2,7 +2,7 @@ When we started Syncany, there weren't many competitors. Dropbox was there, Jung
 
 Comparison Matrix
 -----------------
-Software Name | File Mgr. Integr. | Versioning | Client-Side Encr. | Provider Indep. | Clients | Backend | Lic.
+Software Name | File Mgr. Integr. | File Version. | Client Side Encr. | Provider Indep. | Clients | Backend | Lic.
 :---|:---|:---|:---|:---|:---|:---|:---
 Dropbox | yes | partially<sup>1</sup> | - | - | D/M/W/C | provider-owned | P
 Jungle Disk | - | partially<sup>2</sup> | yes | - | D/M/W/C | provider-owned | P
