@@ -2,18 +2,17 @@ When we started Syncany, there weren't many competitors. Dropbox was there, Jung
 
 Comparison Matrix
 -----------------
-
-Software Name | File Manager Integration | Versioning | Client-Side Encryption | Provider Indep. | Use any type of storage | Clients | Backend | Lic.
-:---|:---|:---|:---|:---|:---|:---|:---|:---
-Dropbox | yes | partially<sup>1</sup> | - | - | - | D/M/W/C | provider-owned | P
-Jungle Disk | - | partially<sup>2</sup> | yes | - | - | D/M/W/C | provider-owned | P
-Seafile | ? | ? | yes<sup>3</sup> | yes | - | ? | Seafile server | O
-SparkleShare | yes | yes | - | yes | - | D/M/-/C | Git server | O
-SpiderOak | - | partially<sup>3</sup> | yes | - | - | ? | provider-owned | P
-Syncany | - | yes | yes | yes | yes |  -/-/W<sup>4</sup>/C | S3, (S)FTP, WebDAV, etc.<sup>5</sup> | O
-Ubuntu One<sup>6</sup> | - | - | - | - | - | - | - | -
-Wuala | - | yes | yes | - | - |  D/?/?/? | P2P/Wuala-owned | P
-git-annex | - | yes | yes | yes | - | ?/?/?/C | Git server | O
+Software Name | File Mgr. Integr. | Versioning | Client-Side Encr. | Provider Indep. | Clients | Backend | Lic.
+:---|:---|:---|:---|:---|:---|:---|:---
+Dropbox | yes | partially<sup>1</sup> | - | - | D/M/W/C | provider-owned | P
+Jungle Disk | - | partially<sup>2</sup> | yes | - | D/M/W/C | provider-owned | P
+Seafile | ? | ? | yes<sup>3</sup> | yes | ? | Seafile server | O
+SparkleShare | yes | yes | - | yes | D/M/-/C | Git server | O
+SpiderOak | - | partially<sup>3</sup> | yes | - | ? | provider-owned | P
+Syncany | - | yes | yes | yes |  -/-/W<sup>4</sup>/C | S3, (S)FTP, WebDAV, etc.<sup>5</sup> | O
+Ubuntu One<sup>6</sup> | - | - | - | - | - | - | -
+Wuala | - | yes | yes | - |  D/?/?/? | P2P/Wuala-owned | P
+git-annex | - | yes | yes | yes | ?/?/?/C | Git server | O
 
 **D** = Desktop client, **M** = Mobile client, **W** = Web client, **C** = Command line client   
 **O** = Open source license, **P** = Proprietary
