@@ -3,25 +3,27 @@ When we started Syncany, there weren't many competitors. Dropbox was there, Jung
 Comparison Matrix
 -----------------
 
-Software Name | File Manager Integration | Versioning | Client-Side Encryption | Provider Independence | Use any type of storage | Clients | Backend | License
+Software Name | File Manager Integration | Versioning | Client-Side Encryption | Provider Independence | Use any type of storage | Clients | Backend | Lic.
 :---|:---|:---|:---|:---|:---|:---|:---|:---
-Dropbox | yes | partially<sup>1</sup> | - | - | - | D/M/W/C | provider-owned | propr.
-Jungle Disk | - | partially<sup>2</sup> | yes | - | - | D/M/W/C | provider-owned | propr.
-Seafile | ? | ? | yes<sup>3</sup> | yes | - | ? | Seafile server 
-SparkleShare | yes | yes | - | yes | - | D/M/-/C | Git server | open source
-SpiderOak | - | partially<sup>3</sup> | yes | - | - | ? | provider-owned | proprietary
-Syncany | - | yes | yes | yes | yes |  -/-/W<sup>4</sup>/C | S3, (S)FTP, WebDAV, etc.<sup>5</sup> | open source
-Ubuntu One | - | - | - | - | - | - | - | discontinued
-Wuala | - | yes | yes | - | - |  D/?/?/? | P2P/Wuala-owned | proprietary
-git-annex | - | yes | yes | yes | - | ?/?/?/C | Git server |open source
+Dropbox | yes | partially<sup>1</sup> | - | - | - | D/M/W/C | provider-owned | P
+Jungle Disk | - | partially<sup>2</sup> | yes | - | - | D/M/W/C | provider-owned | P
+Seafile | ? | ? | yes<sup>3</sup> | yes | - | ? | Seafile server | O
+SparkleShare | yes | yes | - | yes | - | D/M/-/C | Git server | O
+SpiderOak | - | partially<sup>3</sup> | yes | - | - | ? | provider-owned | P
+Syncany | - | yes | yes | yes | yes |  -/-/W<sup>4</sup>/C | S3, (S)FTP, WebDAV, etc.<sup>5</sup> | O
+Ubuntu One<sup>6</sup> | - | - | - | - | - | - | - | -
+Wuala | - | yes | yes | - | - |  D/?/?/? | P2P/Wuala-owned | P
+git-annex | - | yes | yes | yes | - | ?/?/?/C | Git server | O
 
-**D** = Desktop client, **M** = Mobile client, **W** = Web client, **C** = Command line client
+**D** = Desktop client, **M** = Mobile client, **W** = Web client, **C** = Command line client   
+**O** = Open source license, **P** = Proprietary
 
 <sup>1</sup> Basic filename-based versioning, i.e. new filename means new file history. If files are moved or renamed, the history is lost   
 <sup>2</sup> ...   
 <sup>3</sup> Security of Seafile is not great as *many* security issues prove (see below).
 <sup>4</sup> Syncany web interface in development    
 <sup>5</sup> Syncany storage backends are extensible
+<sup>6</sup> Ubuntu One has been discontinued
 
 Dropbox
 -------
