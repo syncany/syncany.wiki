@@ -11,7 +11,7 @@ SparkleShare | yes | yes | - | yes | D/M/-/C | Git server | O
 SpiderOak | - | partially<sup>3</sup> | yes | - | ? | provider-owned | P
 Syncany | - | yes | yes | yes |  -/-/W<sup>4</sup>/C | S3, (S)FTP, WebDAV, etc.<sup>5</sup> | O
 Ubuntu One<sup>6</sup> | - | - | - | - | - | - | -
-Wuala | - | yes | yes | - |  D/?/?/? | P2P/Wuala-owned | P
+Wuala | - | yes | yes | - |  D/?/?/? | provider-owned | P
 git-annex | - | yes | yes | yes | ?/?/?/C | Git server | O
 
 **D** = Desktop client, **M** = Mobile client, **W** = Web client, **C** = Command line client   
@@ -21,12 +21,19 @@ git-annex | - | yes | yes | yes | ?/?/?/C | Git server | O
 <sup>2</sup> ...   
 <sup>3</sup> Security of Seafile is not great as *many* security issues prove (see below).
 <sup>4</sup> Syncany web interface in development    
-<sup>5</sup> Syncany storage backends are extensible
+<sup>5</sup> Syncany storage backends are extensible   
 <sup>6</sup> Ubuntu One has been discontinued
 
 Dropbox
 -------
-Dropbox is mother of them all. Dropbox is a file sync tool with a proprietary server component. It provides various clients on different platforms 
+Dropbox is mother of them all. Dropbox is a file sync tool with a proprietary server component. It provides various clients on different platforms (mobile, web, desktop) as well as an API. Backend and clients are proprietary (exception: The Dropbox Nautilus extension is open source). Users can share links and folders among each other. User data is not encrypted before the upload.
+
+**Difference to Syncany**:
+- Syncany is open source
+- Syncany encrypts data before upload
+- Syncany doesn't rely on a single provider and storage backend (any storage backend possible)
+- Syncany does not allow sharing links with friends (as of now, in development)
+- Syncany has no web/desktop/mobile clients yet
 
 Seafile
 -------
