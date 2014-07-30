@@ -1,3 +1,6 @@
+# This is a work in progress. Feel free to contribute! // 30 Jul 2014 @binwiederhier
+
+
 When we started Syncany, there weren't many competitors. Dropbox was there, Jungle Disk was there and Wuala was there. Nowadays, there are so many sync tools that it's hard to keep track of what differentiates them. This is an attempt to compare the sync tool *as objectively as possible*. Given that we wrote Syncany, our views are certainly a bit subjective, but we try to keep that at a minimum :-)
 
 Comparison Matrix
