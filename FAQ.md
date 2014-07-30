@@ -46,12 +46,7 @@ People often ask about the GUI. [Vincent](https://github.com/vwiencek) is develo
 I don't promise anything, because this is a spare time project. However, we try to follow this [roadmap in the Wiki](https://github.com/syncany/syncany/wiki/Roadmap).
 
 ##### 5. How can I help? <a name="q5"></a>
-If you're a developer, try out the code, review it and contact us on GitHub if you want to help. Check out the [issues](https://github.com/syncany/syncany/issues?state=open) to find out more.
-
-If you like testing and breaking software, run a [release](https://github.com/syncany/syncany/releases),
-[daily snapshot](https://github.com/syncany/syncany/wiki/Daily-snapshots) or compile from source.
-Then try your best to break Syncany by using your weirdest characters, cross-platform setups or
-20 parallel clients.
+If you're a developer, try out the code, review it and contact us on GitHub if you want to help. Check out the [issues](https://github.com/syncany/syncany/issues?state=open) to find out more. Check out [the wiki page](https://github.com/syncany/syncany/wiki/How-can-I-help%3F) for more ways to help.
 
 ##### 6. Does it support multiple users? <a name="q6"></a>
 You can connect to a single repo from many different machines, but there is no role concept or access control for users. All users have the same rights, meaning there is no administrator and once a user is connected he or she can easily delete all repo data if they want to.
