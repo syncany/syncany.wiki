@@ -18,6 +18,6 @@ If you'd like to help developing Syncany, there are a few ways to do so.
 4. **Documentation**: While this wiki and the javadoc provide a reasonable view of all the workings
    of the software, there are likely areas in which it is lacking. Adding to documentation is much 
    appreciated. If you notice something is missing, but do not know what should be added,
-   please let us know in this issue: https://github.com/syncany/syncany/issues/151
+   please let us know in [this issue](https://github.com/syncany/syncany/issues/151)
 
 If you have questions, feel free to ask. There are maaaany ways to do so. Check out the section below!
