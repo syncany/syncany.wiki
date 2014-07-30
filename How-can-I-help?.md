@@ -9,7 +9,7 @@ If you'd like to help developing Syncany, there are a few ways to do so.
    *medium* and *low*. Using the *Tasks* tab in Eclipse, pick one or two and start coding. To get
    started, check out the *Setup Eclipse* section above.
 
-3. **Testing**: Install an alpha release and abuse it as much as possible. When you run into bugs, 
+3. **Testing**: Install an [alpha release](https://github.com/syncany/syncany/releases) and abuse it as much as possible. When you run into bugs, 
    report them on the **[issue tracker](https://github.com/binwiederhier/syncany/issues)** with as much 
    information as possible. Bugs can often only be found if you do a `sy down` on a new client, so
    be sure to do this frequently to catch a bug as soon as it occurs. (Existing clients often won't
