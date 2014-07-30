@@ -4,8 +4,8 @@ This is a page to remind us how to do a release.
 
 1. Run all tests on `develop`
 2. Update the CHANGELOG: 
-- References to issues
-- Date of the release
+ - References to issues
+ - Date of the release
 3. Then run these commands; the rest should be Travis magic
 
 ```
@@ -16,9 +16,10 @@ git flow release finish 0.1.1-alpha
 git push --tags
 git push
 ```
-4. Update the [releases page](https://github.com/syncany/syncany/releases) (binary upload, changelog info)
 
-**Note:** Travis will build `master` AND `develop`, so the `develop` build should be **cancelled manually**.
+After that:
+1. Update the [releases page](https://github.com/syncany/syncany/releases) (binary upload, changelog info)
+2. Travis will build `master` AND `develop`, so the `develop` build should be **cancelled manually**.
 
 ## Plugin Release
 ```
