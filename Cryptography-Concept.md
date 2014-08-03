@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/binwiederhier/syncany/a51fafbe736c304dd809a89af7e1144b20316642/syncany-assets/documentation/Diagram%20Crypto%20Concept.png)
