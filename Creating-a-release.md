@@ -39,6 +39,29 @@ git push --tags
 git push
 ```
 
+Full process:
+```
+vi build.gradle
+  > bump version
+  
+git add -u
+git commit -m"Bump version"
+git subtree pull --prefix=core coreorigin master --squash      (master!!)
+gradle clean pluginJar; sy plugin remove sftp; sy plugin install build/libs/*.jar
+sydev plugin list
+sydev init
+git flow release start plugin-ftp/v0.1.8-alpha
+git flow release finish plugin-ftp/v0.1.8-alpha
+   > Syncany FTP Plugin v0.1.8-alpha
+
+git tag -d vplugin-ftp/v0.1.8-alpha 
+git tag plugin-ftp/v0.1.8-alpha 
+git push --tags
+git push
+
+((Then stop Travis-CI for 'develop'))
+```
+
 ## Reverting a release
 ```
 git tag -d <releasetag>
