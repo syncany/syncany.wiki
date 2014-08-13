@@ -2,15 +2,17 @@ If you work in a group, it's important to follow a few shared concept and rules 
 
 #### Code conventions and formatting guidelines
 - Use tabs, not spaces
-- `else`/`else if`/`catch`/`finally` in a new line
+- `else`/`else if`/`try`/`catch`/`finally`-statements should be in their own line
+- Before and after `else`/`else if`/`try`/`catch`/`finally`-statements, add an empty line
+- Before and after curly brackets (`{` and `}`), add an empty line
 - Better more new lines than fewer new lines
 - Long lines are okay (150 chars)
 - Methods should be <= 20 lines 
 - All `if`/`for`/`while`-statements need curly brackets (no one-liners), so  instead of `if (hasConflict) return;`, write
   ```
-  if (hasConflict) { 
-    return;  
-  }
+  if (hasConflict) {\n
+    return;\n
+  }\n
   ```
 - Avoid `?:`-syntax unless the statement is really easy
 - Avoid dependencies to other packages
