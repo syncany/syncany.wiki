@@ -7,7 +7,7 @@ There's not much here yet, except maybe this ...
 - [Frequently Asked Questions](wiki/FAQ): People tend to ask the same questions, find some answers here
 - [Contact](wiki/Contact): How to get in touch, besides GitHub.
 
-**User Guide: Using the command line interface (CLI):**
+**User Guide:**
 - Check out the **[Syncany User Guide](http://syncany.readthedocs.org/en/latest/plugins.html)**! Brand new and awesome!
 - [Quick How To](wiki/CLI-quick-howto): The very short howto; install/run/use the Syncany CLI
 - [Full example](wiki/CLI-full-example): Install, run and use the Syncany command line interface (CLI)
