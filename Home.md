@@ -1,16 +1,20 @@
-Welcome to the Syncany Wiki!  
-There's not much here yet, except maybe this ...
-
 **General information:**
 - [News](wiki/News): Project news and news archive
-- [Frequently Asked Questions](wiki/FAQ): People tend to ask the same questions, find some answers here
+- [Frequently Asked Questions](wiki/FAQ): Find some answers here, hopefully!
 - [Contact](wiki/Contact): How to get in touch, besides GitHub.
 
 **User Guide:**
-- Check out the **[Syncany User Guide](http://syncany.readthedocs.org/en/latest/plugins.html)**! Brand new and awesome!
+- Check out the **[Syncany User Guide](http://syncany.readthedocs.org/)**! Brand new and awesome!
 - [Quick How To](wiki/CLI-quick-howto): The very short howto; install/run/use the Syncany CLI
 - [Full example](wiki/CLI-full-example): Install, run and use the Syncany command line interface (CLI)
 - [Videos and Screencasts](wiki/Videos): Quick introduction videos to show the usage of the CLI
+
+***
+
+> If you are a normal user, do not cross this line.   
+> You're probably looking for the **[Syncany User Guide](http://syncany.readthedocs.org/)**!
+
+***
 
 **Building**
 - [Building](wiki/Building): Checkout and build the code
