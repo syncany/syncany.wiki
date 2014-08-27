@@ -5,7 +5,6 @@
 
 **User Guide:**
 - Check out the **[Syncany User Guide](http://syncany.readthedocs.org/)**! Brand new and awesome!
-- [Quick How To](wiki/CLI-quick-howto): The very short howto; install/run/use the Syncany CLI
 - [Full example](wiki/CLI-full-example): Install, run and use the Syncany command line interface (CLI)
 - [Videos and Screencasts](wiki/Videos): Quick introduction videos to show the usage of the CLI
 
