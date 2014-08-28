@@ -9,7 +9,7 @@ This is a page to remind us how to do a release.
 3. Then run these commands; the rest should be Travis magic
 
 ```
-git checkout develop
+git checkout develop   (!!!!!)
 git flow release start 0.1.1-alpha
 // Do some last minute changes
 git flow release finish 0.1.1-alpha
@@ -41,6 +41,7 @@ git push
 
 Full process:
 ```
+git checkout develop   (!!!!!)
 vi build.gradle
   > bump version
   
