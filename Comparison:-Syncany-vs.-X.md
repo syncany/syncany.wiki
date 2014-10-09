@@ -14,6 +14,7 @@ SpiderOak | - | partially<sup>3</sup> | yes | - | ? | provider-owned | P
 Syncany | - | yes | yes | yes |  -/-/W<sup>4</sup>/C | S3, (S)FTP, WebDAV, etc.<sup>5</sup> | O
 Ubuntu One<sup>6</sup> | - | - | - | - | - | - | -
 git-annex | - | yes | yes | yes | ?/?/?/C | Git server | O
+camlistore | Fuse | yes | - | yes | W/C | S3,POSIX FS,G Storage,... | O
 
 **D** = Desktop client, **M** = Mobile client, **W** = Web client, **C** = Command line client   
 **O** = Open source license, **P** = Proprietary
