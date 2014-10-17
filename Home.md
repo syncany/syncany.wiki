@@ -29,6 +29,7 @@
 - [Branching and versioning concepts](wiki/Branching-Model-and-Semantic-Versioning): Git conventions for branches, version number conventions
 - [How can I help?](wiki/How-can-I-help%3F): You are a developer and want to help? Check out what you can do!
 - [Gui development](https://github.com/syncany/syncany/wiki/Syncany-GUI-thoughts) : syncany GUI development
+- [Debian-Archive]: Set up Debian archive (instead of PPA)
 
 **Random stuff:**
 - [Data model](wiki/Data-model) (drafting!)
