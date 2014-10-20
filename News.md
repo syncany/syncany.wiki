@@ -1,6 +1,23 @@
 This is the news archive of the [Syncany website](https://www.syncany.org/). 
 
 ## 2014
+<b>20 Oct 2014</b>: In releases 
+	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.6-alpha">v0.1.6-alpha</a>,
+	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.7-alpha">v0.1.7-alpha</a>,
+	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.8-alpha">v0.1.8-alpha</a>,
+	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.9-alpha">v0.1.9-alpha</a>,
+	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.10-alpha">v0.1.10-alpha</a>,
+	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.11-alpha">v0.1.11-alpha</a> and
+	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.12-alpha">v0.1.12-alpha</a>,
+we have added a <a href="https://github.com/syncany/syncany-plugin-samba">Samba plugin</a>,
+a working REST/WS-based daemon, 
+a <a href="https://github.com/syncany/syncany-plugin-gui">first version of the GUI</a> (<a href="https://www.youtube.com/watch?v=eHoA5_8gRBc">cross-platform demo on YouTube</a>),
+and written an awesome <a href="https://syncany.org/r/userguide">user guide</a>. 
+We've also created an <a href="http://archive.syncany.org/">APT archive</a> for Debian/Ubuntu users, 
+and made a <a href="https://get.syncany.org/windows/">Windows installer</a> includes the GUI plugin.
+And of course, we've fixed countless bugs, slowly approaching stability. Unfortunately, we're still not there
+yet -- we still have <a href="https://github.com/syncany/syncany/labels/prio:high">some nasty bugs</a> ...
+
 <b>25 Jun 2014</b>: Here are some updates: stability, an already implemented basic daemon, a preview of the REST/WebSocket-API-enabled daemon and a web interface. This is <a href="https://lists.launchpad.net/syncany-team/msg00724.html">from an e-mail</a> to the mailing list:
 
 > Hello everyone, long time no see! Before I go on my 3-week vacation, I wanted to let you all know about the state of the project. Since it's been a while, there are some updates.
