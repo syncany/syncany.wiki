@@ -41,6 +41,15 @@ git fetch coreorigin
 git subtree pull --prefix=core coreorigin develop --squash
 ```
 
+#### Committing changes in `core/` back to the core repository
+If the plugin needs to change things in the `core/` (aka the main project), just commit normally to the plugin, e.g. change code inside core/...; To commit/push back to the main project, do that:
+
+```
+git commit ...
+git subtree push --prefix=core coreorigin develop
+```
+
+
 #### Integrating the plugin in the Syncany plugin API
 To automatically build a plugin, upload it to the Syncany server and register it in the plugin API (`sy plugin list`). A few steps are necessary:
 
