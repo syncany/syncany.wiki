@@ -49,6 +49,7 @@ git commit ...
 git subtree push --prefix=core coreorigin develop
 ```
 
+Further `git subtree` resources: http://lostechies.com/johnteague/2014/04/04/using-git-subtrees-to-split-a-repository/
 
 #### Integrating the plugin in the Syncany plugin API
 To automatically build a plugin, upload it to the Syncany server and register it in the plugin API (`sy plugin list`). A few steps are necessary:
