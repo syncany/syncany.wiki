@@ -10,6 +10,8 @@ This is a page to remind us how to do a release.
 
 ```
 git checkout develop   (!!!!!)
+  // Update CHANGELOG.md (don't forget the date)
+  // Update build.gradle (version number)
 git pull
 git flow release start 0.1.1-alpha
 // Do some last minute changes
@@ -25,6 +27,8 @@ After that:
 ## Plugin Release
 ```
 git checkout develop
+  // Update CHANGELOG.md (don't forget the date)
+  // Update build.gradle (version number)
 git pull
 git subtree pull --prefix=core coreorigin develop --squash
 git flow release start plugin-sftp/v0.1.0-alpha
