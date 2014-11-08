@@ -10,6 +10,7 @@ This is a page to remind us how to do a release.
 
 ```
 git checkout develop   (!!!!!)
+git pull
 git flow release start 0.1.1-alpha
 // Do some last minute changes
 git flow release finish 0.1.1-alpha
@@ -23,6 +24,9 @@ After that:
 
 ## Plugin Release
 ```
+git checkout develop
+git pull
+git subtree pull --prefix=core coreorigin develop --squash
 git flow release start plugin-sftp/v0.1.0-alpha
 git flow release finish plugin-sftp/v0.1.0-alpha
 ```
