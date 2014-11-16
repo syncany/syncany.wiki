@@ -43,7 +43,8 @@ The web interface is being developed as a [plugin](https://github.com/syncany/sy
 People often ask about the GUI. [Vincent](https://github.com/vwiencek) is developing a GUI, which already looks pretty neat. You [can check out the code yourself](https://github.com/vwiencek/syncany/tree/gui) or [look at some screenshots](http://imgur.com/a/47idl#5). However, our focus in on the core and the CLI for now -- and it will be for a bit. Please contact Vincent if you'd like to help him!
 
 ##### 4. When will it be available? When is the release date? <a name="q4"></a>
-I don't promise anything, because this is a spare time project. However, we try to follow this [roadmap in the Wiki](https://github.com/syncany/syncany/wiki/Roadmap).
+We don't promise anything, because this is a spare time project. We are slowly moving towards beta and
+after that it will be a lot of testing before we can remove the beta label. 
 
 ##### 5. How can I help? <a name="q5"></a>
 If you're a developer, try out the code, review it and contact us on GitHub if you want to help. Check out the [issues](https://github.com/syncany/syncany/issues?state=open) to find out more. Check out [the wiki page](https://github.com/syncany/syncany/wiki/How-can-I-help%3F) for more ways to help.
@@ -52,7 +53,7 @@ If you're a developer, try out the code, review it and contact us on GitHub if y
 You can connect to a single repo from many different machines, but there is no role concept or access control for users. All users have the same rights, meaning there is no administrator and once a user is connected he or she can easily delete all repo data if they want to.
 
 ##### 7. Does it work on Windows/Linux/Mac? <a name="q7"></a>
-I am mainly developing Syncany on Linux, but we are also testing it on Windows. We've done short cross-platform tests and it seems to work okay. We'll test that even more in the future.
+The majority of Syncany developers work on Linux, but we are also testing it on Windows. We've done short cross-platform tests and it seems to work okay. We'll test that even more in the future.
 
 ##### 8. Why is it written in Java? <a name="q8"></a>
 That's easy: Because we speak Java!
