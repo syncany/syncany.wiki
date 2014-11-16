@@ -20,4 +20,4 @@ If you'd like to help developing Syncany, there are a few ways to do so.
    appreciated. If you notice something is missing, but do not know what should be added,
    please let us know in [this issue](https://github.com/syncany/syncany/issues/151).
 
-If you have questions, feel free to ask. Issues are always a good spot for that, IRC is a good communication channel to discuss more general things or ask for general advice and there are [even more](wiki/Contact) ways.
+If you have questions, feel free to ask. Issues are always a good spot for that, IRC is a good communication channel to discuss more general things or ask for general advice and there are [even more](https://github.com/syncany/syncany/wiki/Contact) ways.
