@@ -21,7 +21,7 @@ Every plugin has a `TransferManager` and `TransferSettings`. `TransferManager` i
 
 ###### Creating a `TransferSettings` object
 
-Syncany uses the [simpleframework](http://www.simpleframework.org) to persist `TransferSettings` objects.
+Syncany uses the [simpleframework](http://simple.sourceforge.net) to persist `TransferSettings` objects.
 ```java
 @Element(name = "accessToken", required = true)
 @Setup(order = 1, sensitive = true, singular = true, description = "Access token", callback = DropboxAuthPluginOptionCallback.class, converter = DropboxAuthPluginOptionConverter.class)
