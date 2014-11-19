@@ -11,15 +11,43 @@ This sets Eclipse and lets you import the plugin as an Eclipse project. See the 
 #### Creating a new plugin
 As of now, you need to create the following classes/files to create a new plugin. Note that this might change in future versions, but we try to keep it as stable as possible. **&lt;plugin-id&gt;** is a lower case identifier of your plugin, e.g. *sftp*, *s3*, *ftp*. **&lt;camel-plugin-id&gt;** is the same plugin identifier, but written as camel case with a starting upper case letter, e.g. *Sftp*, *S3* or *Ftp*.
 
-Java Code:
-- Package `org.syncany.connection.plugins.<plugin-id>` 
-- Class `org.syncany.connection.plugins.<plugin-id>.<camel-plugin-id>Plugin` extending `org.syncany.connection.plugins.Plugin`
-- Class `org.syncany.connection.plugins.<plugin-id>.<camel-plugin-id>Connection` extending `org.syncany.connection.plugins.Connection`
-- Class `org.syncany.connection.plugins.<plugin-id>.<camel-plugin-id>TransferManager` extending `org.syncany.connection.plugins.TransferManager`
+##### Java Code:
+- Package `org.syncany.plugins.<plugin-id>` 
+- Class `org.syncany.plugins.<plugin-id>.<camel-plugin-id>TransferPlugin` extending `org.syncany.plugins.transfer.TransferPlugin`
+- Class `org.syncany.plugins.<plugin-id>.<camel-plugin-id>TransferSettings` extending `org.syncany.plugins.transfer.TransferSettings`
+- Class `org.syncany.connection.plugins.<plugin-id>.<camel-plugin-id>TransferManager` extending `org.syncany.plugins.transfer.AbstractTransferManager`
 
-Resources:
+Every plugin has a `TransferManager` and `TransferSettings`. `TransferManager` is implementing the the communication with the intended storage backend. Some transfer plugins might need to store settings like credentials or file paths. This can be done by reflecting those settings in a `TransferSettings` object which is stored by Syncany in XML representation within a repository. Supported values to store are *String*, *Integer*, *Boolean*, *File* and `TransferSettings` again. One can either store a concrete `TransferSettings` object like `LocalTransferSettings` or use `TransferSettings` to provide a wildcard transfer settings object. In the later case Syncany will ask a user which transfer plugin (from all installed plugins except the current one) he wants to use while initializing your plugin.
+
+###### Creating a `TransferSettings` object
+
+Syncany uses the [simpleframework](http://www.simpleframework.org) to persist `TransferSettings` objects.
+```
+@Element(name = "accessToken", required = true)
+@Setup(order = 1, sensitive = true, singular = true, description = "Access token", callback = DropboxAuthPluginOptionCallback.class, converter = DropboxAuthPluginOptionConverter.class)
+@Encrypted
+public String accessToken;
+```
+All fields marked with the `org.simpleframework.xml.Element` annotation will be stored on disk, i.e. this are the persisted plugin values (username, passwords, ...).
+* `name`: `name` can be used to change the field's name within the persisted XML file.
+* `required`: `required` values cannot be skipped during initialization.
+
+The `org.syncany.plugins.transfer.Setup` annotation is used to change syncany's behaviour during plugin initialization. Fallback values will be used if the fully optional annotation is omitted.
+* `order`: Lower `order`ed values will be formerly asked during the query process. Please note that if an order value is assigned multiple times, ordering cannot be guaranteed.
+* `sensitive`: Fields marked `sensitive` will not be outputted when a user enters character (recommended for passwords or similar field types).
+* `singular`: If a user reviews values during initialization Syncany pre fills the fields with the previously entered value. This can be disabled by setting `singular` to true. This might be needed for some oauth based plugins if a token is only for one-time usage.
+* `description`: Usually, syncany uses the field's name during initialization which might be cryptic in some cases. Therefore `description` can overwrite this behaviour allowing to use a more meaningful instruction.
+* `callback`: A callback is a class implementing `org.syncany.plugins.transfer.TransferPluginOptionCallback`. `String preQueryCallback()` returns a string which is printed before before a user enters a value. `String postQueryCallback(String optionValue)` is called after a user has entered the setting with the entered setting being an argument. It also returns a string which is shown to a user.
+* `converter`: Sometimes it is needed that an entered setting value is converted. For instance, the dropbox plugin uses this method to extract the _access token_ from the received _authorisation token_. Such a converter has to implement `org.syncany.plugins.transfer.TransferPluginOptionConverter`. Its `String convert(String input)` method is then called before `org.syncany.plugins.transfer.TransferPluginOptionCallback#postQueryCallback`.
+
+`org.syncany.plugins.transfer.Encrypted` can be used to encrypt a field value when it's persisted to disk using a machine dependent key. Therefore repository configurations with `@Encrypted` cannot be copied between different computers.
+
+Finally, Syncany supports to mark different methods with the `org.simpleframework.xml.core.Validate` annotation. Such methods are called once all settings have been entered by user. They can be used to actually test the entered settings against different, developer defined constraints. If a constraint is breached, raising a `org.syncany.plugins.transfer.StorageException` with a significant error message can be used to trigger a restart of the query process.
+
+##### Resources:
 - Properties file at `org/syncany/connection/plugins/<plugin-id>/plugin.properties` containing `pluginId`, `pluginName`, `pluginVersion`, `pluginDate`, `pluginAppMinVersion` and `pluginRelease`
 - JAR Manifest (MANIFEST.MF) containing the same information: `Plugin-Id`, `Plugin-Name`, `Plugin-Version`, `Plugin-Date`, `Plugin-App-Min-Version` and `Plugin-Release`.
+
 
 #### Building plugin JARs
 ```
