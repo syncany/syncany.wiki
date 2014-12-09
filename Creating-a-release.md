@@ -18,11 +18,11 @@ git flow release start 0.1.1-alpha
 git flow release finish 0.1.1-alpha
 git push --tags
 git push
-```
 
-After that:
-1. Update the [releases page](https://github.com/syncany/syncany/releases) (binary upload, changelog info)
-2. Travis will build `master` AND `develop`, so the `develop` build should be **cancelled manually**.
+// After that:
+// 1. Update the [releases page](https://github.com/syncany/syncany/releases) (binary upload, changelog info)
+// 2. Travis will build `master` AND `develop`, so the `develop` build should be **cancelled manually**.
+```
 
 ## Plugin Release
 ```
