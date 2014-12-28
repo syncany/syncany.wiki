@@ -1,6 +1,20 @@
 This is the news archive of the [Syncany website](https://www.syncany.org/). 
 
 ## 2014
+
+<b>28 Dec 2014</b>: We've reached another milestone. The Syncany core feels more stable by the minute. We released 
+	<a href="https://github.com/syncany/syncany/releases/tag/v0.2.0-alpha">v0.2.0-alpha</a>,
+	<a href="https://github.com/syncany/syncany/releases/tag/v0.3.0-alpha">v0.3.0-alpha</a>,
+	<a href="https://github.com/syncany/syncany/releases/tag/v0.4.0-alpha">v0.4.0-alpha</a>, 
+with v0.4.0-alpha being the best release we have ever had. The GUI (tray icon and 'New folder' wizard) works quite well. 
+You can see it in action on our <a href="https://www.youtube.com/channel/UCzegH3dpTK5HHQx6jJ5yhdQ">YouTube channel</a>. 
+Screenshots are to come on this site. We also made a couple of new plugins for 
+	<a href="https://github.com/syncany/syncany-plugin-flickr">Flickr</a> (encode data in images, <a href="https://www.youtube.com/watch?v=zdUucWr3wKA">video here</a>),
+	<a href="https://github.com/syncany/syncany-plugin-flickr">Dropbox</a>,
+	<a href="https://github.com/syncany/syncany-plugin-swift">OpenStack Swift</a> and
+	<a href="https://github.com/syncany/syncany-plugin-raid0">RAID0</a>.
+Beta is just around the corner!
+
 <b>20 Oct 2014</b>: In releases 
 	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.6-alpha">v0.1.6-alpha</a>,
 	<a href="https://github.com/syncany/syncany/releases/tag/v0.1.7-alpha">v0.1.7-alpha</a>,
