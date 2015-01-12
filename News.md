@@ -10,7 +10,7 @@ with v0.4.0-alpha being the best release we have ever had. The GUI (tray icon an
 You can see it in action on our <a href="https://www.youtube.com/channel/UCzegH3dpTK5HHQx6jJ5yhdQ">YouTube channel</a>. 
 Screenshots are to come on this site. We also made a couple of new plugins for 
 	<a href="https://github.com/syncany/syncany-plugin-flickr">Flickr</a> (encode data in images, <a href="https://www.youtube.com/watch?v=zdUucWr3wKA">video here</a>),
-	<a href="https://github.com/syncany/syncany-plugin-flickr">Dropbox</a>,
+	<a href="https://github.com/syncany/syncany-plugin-dropbox">Dropbox</a>,
 	<a href="https://github.com/syncany/syncany-plugin-swift">OpenStack Swift</a> and
 	<a href="https://github.com/syncany/syncany-plugin-raid0">RAID0</a>.
 Beta is just around the corner!
