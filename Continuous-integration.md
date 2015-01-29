@@ -20,7 +20,7 @@ Post-processing on Syncany Server
 ---------------------------------
 After the Travis files arrive on the Syncany server via FTP in a landing directory, a little script verifies that the correct files were uploaded and moves them to the [syncany.org/dist](https://www.syncany.org/dist/) directory and registeres them in a database. 
 
-The database registry is particularly important for plugins, because the plugin API (for `sy plugin list` and `sy plugin install`) uses this registry. See [api.syncany.org/v1/plugins/list](https://api.syncany.org/v1/plugins/list?appVersion=0.1.4-alpha&snapshots=true).
+The database registry is particularly important for plugins, because the plugin API (for `sy plugin list` and `sy plugin install`) uses this registry. See [api.syncany.org/v1/plugins/list](https://api.syncany.org/v1/plugins/list?appVersion=0.4.2-alpha&snapshots=true).
 
 Docker
 ------
