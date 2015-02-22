@@ -6,24 +6,24 @@ When we started Syncany, there weren't many competitors. Dropbox was there, Jung
 Comparison Matrix
 -----------------
 Software Name | File Mgr. Integr. | File Version. | Client Side Encr. | Provider Indep. | Clients | Backend | Lic.
-:---|:---|:---|:---|:---|:---|:---|:---
-Dropbox | yes | partially<sup>1</sup> | - | - | D/M/W/C | provider-owned | P
-Seafile | ? | ? | yes<sup>3</sup> | yes | ? | Seafile server | O
-SparkleShare | yes | yes | - | yes | D/M/-/C | Git server | O
-SpiderOak | - | partially<sup>3</sup> | yes | - | ? | provider-owned | P
-Syncany | - | yes | yes | yes |  -/-/W<sup>4</sup>/C | S3, (S)FTP, WebDAV, etc.<sup>5</sup> | O
-Ubuntu One<sup>6</sup> | - | - | - | - | - | - | -
-git-annex | - | yes | yes | yes | ?/?/?/C | Git server | O
-camlistore | Fuse | yes | - | yes | W/C | S3,POSIX FS,G Storage,... | O
-
-**D** = Desktop client, **M** = Mobile client, **W** = Web client, **C** = Command line client   
-**O** = Open source license, **P** = Proprietary
-
-<sup>1</sup> Basic filename-based versioning, i.e. new filename means new file history. If files are moved or renamed, the history is lost   
-<sup>3</sup> Security of Seafile is not great as *many* security issues prove (see below).
-<sup>4</sup> Syncany web interface in development    
-<sup>5</sup> Syncany storage backends are extensible   
-<sup>6</sup> Ubuntu One has been discontinued
+:---|:---|:---|:---|:---|:---|:---|:---                                          
+Dropbox | yes | partially<sup>1</sup> | - | - | D/M/W/C | provider-owned | P     
+Seafile | ? | yes/partially? | yes<sup>2</sup> | yes | D/M/W/C | Seafile server | O
+SparkleShare | yes | yes | - | yes | D/M/-/C | Git server | O                    
+SpiderOak | - | partially | yes | - | ? | provider-owned | P                     
+Syncany | - | yes | yes | yes |  D/-/W<sup>3</sup>/C | S3, (S)FTP, WebDAV, etc.<sup>4</sup> | O
+Ubuntu One<sup>5</sup> | - | - | - | - | - | - | -                               
+git-annex | - | yes | yes | yes | ?/M/W/C | Git server | O                       
+camlistore | Fuse | yes | - | yes | W/C | S3,POSIX FS,G Storage,... | O          
+                                                                                 
+**D** = Desktop client, **M** = Mobile client, **W** = Web client, **C** = Command line client
+**O** = Open source license, **P** = Proprietary                                 
+                                                                                 
+<sup>1</sup> Basic filename-based versioning, i.e. new filename means new file history. If files are moved or renamed, the history is lost
+<sup>2</sup> Security of Seafile is not great as *many* security issues prove.   
+<sup>3</sup> Syncany web interface in development                                
+<sup>4</sup> Syncany storage backends are extensible                             
+<sup>5</sup> Ubuntu One has been discontinued   
 
 Dropbox
 -------
