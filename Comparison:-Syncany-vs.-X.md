@@ -19,11 +19,11 @@ camlistore | Fuse | yes | - | yes | W/C | S3,POSIX FS,G Storage,... | O
 **D** = Desktop client, **M** = Mobile client, **W** = Web client, **C** = Command line client
 **O** = Open source license, **P** = Proprietary                                 
                                                                                  
-<sup>1</sup> Basic filename-based versioning, i.e. new filename means new file history. If files are moved or renamed, the history is lost
-<sup>2</sup> Security of Seafile is not great as *many* security issues prove.   
-<sup>3</sup> Syncany web interface in development                                
-<sup>4</sup> Syncany storage backends are extensible                             
-<sup>5</sup> Ubuntu One has been discontinued   
+<sup>1</sup> Basic filename-based versioning, i.e. new filename means new file history. If files are moved or renamed, the history is lost. <br />
+<sup>2</sup> Security of Seafile is not great as *many* security issues prove. <br /> 
+<sup>3</sup> Syncany web interface in development <br />                               
+<sup>4</sup> Syncany storage backends are extensible <br />                            
+<sup>5</sup> Ubuntu One has been discontinued <br />  
 
 Dropbox
 -------
