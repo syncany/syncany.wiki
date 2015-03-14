@@ -92,14 +92,12 @@ To automatically build a plugin, upload it to the Syncany server and register it
 ##### a. Autobuild with Travis
 Copy .travis.yml from another plugin
 
-##### b. Adjust the credentials for the FTP server upload
-To automatically upload your plugin to the Syncany server, please contact [binwiederhier](https://github.com/binwiederhier) to give you FTP credentials. If you have them, do that:
+##### b. Adjust the API key for the plugin upload
+To automatically upload your plugin to the Syncany server, please contact [binwiederhier](https://github.com/binwiederhier) to give you an API key. If you have them, do that:
 
 1. Update the environment variables (`- secure: ...` in .travis.yml):
 ```
-travis encrypt "SYNCANY_FTP_HOST=..."
-travis encrypt "SYNCANY_FTP_USER=..."
-travis encrypt "SYNCANY_FTP_PASS=..."
+travis encrypt "SYNCANY_API_KEY=..."
 ```
 
 2. Create `src/main/resources/org/syncany/connection/plugins/<plugin>/plugin.properties`
