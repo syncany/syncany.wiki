@@ -1,12 +1,10 @@
 **General information:**
 - [News](wiki/News): Project news and news archive
-- [Frequently Asked Questions](wiki/FAQ): Find some answers here, hopefully!
 - [Contact](wiki/Contact): How to get in touch, besides GitHub.
 
 **User Guide:**
 - Check out the **[Syncany User Guide](http://syncany.readthedocs.org/)**! Brand new and awesome!
 - [Full example](wiki/CLI-full-example): Install, run and use the Syncany command line interface (CLI)
-- [Videos and Screencasts](wiki/Videos): Quick introduction videos to show the usage of the CLI
 
 ***
 
