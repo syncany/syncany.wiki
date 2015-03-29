@@ -18,7 +18,7 @@
 - [Daily snapshots](wiki/Daily-snapshots): Download and try daily snapshots
 
 **Development**
-- [Developer Documentation](wiki/Documentation): Blog posts, diagrams, data models, and so on ...
+- [Developer Documentation](http://syncany.readthedocs.org/en/latest/videos_and_links.html): Blog posts, diagrams, data models, and so on ...
 - [Repository and local dir structure](wiki/Repository-and-local-directory-structure)
 - [Plugin development](wiki/Plugin-development): How to develop and deploy a plugin
 - [Continuous integration](wiki/Continuous-integration): Travis-CI, tests, coverage, Docker-support, etc.
