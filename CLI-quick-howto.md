@@ -1,2 +1,0 @@
-*This page has moved.*     
-Check out the [Getting Started Guide](http://syncany.readthedocs.org/en/latest/getting_started.html) in the **[Syncany User Guide](http://syncany.readthedocs.org/en/latest/)**.
