@@ -1,1 +1,0 @@
-Moved to [user guide](http://syncany.readthedocs.org/en/latest/faq.html)
