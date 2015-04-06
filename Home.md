@@ -1,6 +1,5 @@
 **General information:**
 - [News](wiki/News): Project news and news archive
-- [Contact](wiki/Contact): How to get in touch, besides GitHub.
 
 **User Guide:**
 - Check out the **[Syncany User Guide](http://syncany.readthedocs.org/)**! Brand new and awesome!
