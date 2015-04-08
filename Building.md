@@ -1,6 +1,7 @@
 - [Build and test Syncany](#build-and-test-syncany)
 - [Setup Eclipse IDE for development](#setup-eclipse-ide-for-development)
 - [Continuous integration, code coverage and tests](#continuous-integration-code-coverage-and-tests)
+- [Dependencies for building from source (Linux Packages)](#dependencies-for-building-from-source-linux-packages)
 
 Build and test Syncany
 ----------------------
@@ -88,4 +89,28 @@ the [Cobertura coverage reports](http://syncany.org/reports/coverage/) are also 
 **Please note**: These builds are created from *unstable*, sometimes *erroneous* code. 
 Things might change very often and newer versions might not support older repositories.
 Please **do NOT** use these builds for important files.
+
+
+Dependencies for building from source (Linux packages)
+-----------------------------------------------
+
+Dependency | Version
+------------ | -------------
+[Gradle](https://gradle.org/) | >= 1.18
+[Apache Commons IO](http://commons.apache.org/proper/commons-io/) | 2.4
+[Bouncycastle](https://www.bouncycastle.org/) | 1.51 
+[Simple-XML](http://simple.sourceforge.net/) | 2.7.1 
+[Guava](https://github.com/google/guava) | 15.0 
+[Apache Commons Codec](https://commons.apache.org/proper/commons-codec/) | 1.8  
+[HSQLDB](http://hsqldb.org/) | 2.3.1 
+[Java SemVer](https://github.com/zafarkhaja/jsemver) | 0.7.2
+[Undertow](http://undertow.io/) | 1.1.0.CR3
+[jpathwatch](http://sourceforge.net/projects/jpathwatch/) | 0.95
+[JUnit](http://junit.org/) | 4.9
+[Apache HttpComponents HttpClient](https://hc.apache.org/httpcomponents-client-ga/index.html) | 4.3.4
+[google-gson](https://github.com/google-gson/google-gson) | 2.3
+
+
+
+
 
