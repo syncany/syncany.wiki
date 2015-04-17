@@ -16,7 +16,8 @@ cd core
 ```
 
 #### Creating a new plugin
-As of now, you need to create the following classes/files to create a new plugin. Note that this might change in future versions, but we try to keep it as stable as possible. **&lt;plugin-id&gt;** is a lower case identifier of your plugin, e.g. *sftp*, *s3*, *ftp*. **&lt;camel-plugin-id&gt;** is the same plugin identifier, but written as camel case with a starting upper case letter, e.g. *Sftp*, *S3* or *Ftp*.
+As of now, you need to create the following classes/files to create a new plugin. Note that this might change in future versions, but we try to keep it as stable as possible. **&lt;plugin-id&gt;** is a lower case identifier of your plugin, e.g. *sftp*, *s3*, *ftp*. **&lt;camel-plugin-id&gt;** is the same plugin identifier, but written as with a starting upper case letter, e.g. *Sftp*, *S3* or *Ftp*. No capitals
+other than the first letter are allowed.
 
 ##### Java Code:
 - Package `org.syncany.plugins.<plugin-id>` 
