@@ -1,5 +1,6 @@
 **General information:**
 - [News](wiki/News): Project news and news archive
+- [Plugin requests](wiki/Plugin-Overview): See all plugin requests and their progress
 
 **User Guide:**
 - Check out the **[Syncany User Guide](http://syncany.readthedocs.org/)**! Brand new and awesome!
