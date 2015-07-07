@@ -14,7 +14,8 @@ SpiderOak | - | partially | yes | - | ? | provider-owned | P
 Syncany | - | yes | yes | yes |  D/-/W<sup>3</sup>/C | S3, (S)FTP, WebDAV, etc.<sup>4</sup> | O
 Ubuntu One<sup>5</sup> | - | - | - | - | - | - | -                               
 git-annex | - | yes | yes | yes | ?/M/W/C | Git server | O                       
-camlistore | Fuse | yes | - | yes | W/C | S3,POSIX FS,G Storage,... | O          
+camlistore | Fuse | yes | - | yes | W/C | S3,POSIX FS,G Storage,... | O
+[Syncthing](https://syncthing.net/) | no? | yes<sup>6</sup> | yes | yes | M/W/C | P2P | O
                                                                                  
 **D** = Desktop client, **M** = Mobile client, **W** = Web client, **C** = Command line client
 **O** = Open source license, **P** = Proprietary                                 
@@ -24,6 +25,8 @@ camlistore | Fuse | yes | - | yes | W/C | S3,POSIX FS,G Storage,... | O
 <sup>3</sup> Syncany web interface in development <br />                               
 <sup>4</sup> Syncany storage backends are extensible <br />                            
 <sup>5</sup> Ubuntu One has been discontinued <br />  
+<sup>6</sup> Syncthing recommends to use other tools for versioning <br />
+
 
 Dropbox
 -------
