@@ -66,3 +66,7 @@ Of course the comparison is not complete. From the top of my head, the following
 * rsync
 * Unison
 
+Other comparisons
+-----------------
+
+* Pat Regan's [Self-Hosted Cloud-Storage Comparison – 2014 Edition](http://blog.patshead.com/2014/09/self-hosted-cloud-storage-comparison-2014-edition.html)
