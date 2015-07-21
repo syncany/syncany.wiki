@@ -16,7 +16,7 @@ On a Debian-based system that would be:
 
 **1. Checkout code and build**
 
-        git clone http://github.com/syncany/syncany
+        git clone https://github.com/syncany/syncany
         cd syncany        
         ./gradlew installApp         (on Linux / Mac OS)
         gradlew installApp           (on Windows)
