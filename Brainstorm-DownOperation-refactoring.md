@@ -1,1 +1,1 @@
-* Iterator for file system actions
+* Iterator for file system actions (ApplyChangesOperation)
