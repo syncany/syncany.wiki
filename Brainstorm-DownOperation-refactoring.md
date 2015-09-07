@@ -8,4 +8,4 @@ Pain points:
 SqlDatabase localDatabase = new SqlDatabase(config);
 Assembler assembler = new Assembler(config, localDatabase, winningDatabase);
 ```
-
+* Limit UpOperation dbv to 5k files
