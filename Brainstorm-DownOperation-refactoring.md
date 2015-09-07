@@ -16,3 +16,7 @@ Assembler assembler = new Assembler(config, localDatabase, winningDatabase);
 
 ## Potential pain points:
 * database-* files are not decrypted before writing to disk; reading it N times is inefficient
+
+```sql
+CREATE table temp2.multichunk AS (SELECT * FROM public.multichunk) with data;
+```
