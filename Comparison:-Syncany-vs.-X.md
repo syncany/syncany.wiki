@@ -41,7 +41,7 @@ Dropbox is mother of them all. Dropbox is a file sync tool with a proprietary se
 
 **Dropbox is superior because ...**:
 - Syncany does not allow sharing links with friends (as of now, in development)
-- Syncany has no web/desktop/mobile clients yet
+- Syncany has no web/mobile clients yet
 
 Seafile
 -------
