@@ -1,5 +1,12 @@
 This is the news archive of the [Syncany website](https://www.syncany.org/). 
 
+## 2016
+
+<b>13 Jun 2016</b>: The core team of Syncany is on hiatus for an indefinite amount of time. 
+Feel free to do with the code what the license allows and encourages, but please don't expect any maintenance. 
+The team thanks everyone who has contributed to Syncany in one way or another. We might pick up development again,
+or we might not. Feel free to contact us via e-mail or IRC.
+
 ## 2015
 
 <b>20 Jun 2015</b>: We had a couple of releases since December. In version
