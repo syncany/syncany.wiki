@@ -6,13 +6,13 @@
 Build and test Syncany
 ----------------------
 
-**0. Requirements**: Syncany is based on Java 7 and we use Gradle for dependency management
+**0. Requirements**: Syncany is based on Java 8 and we use Gradle for dependency management
 and as build tool. Gradle does all the dependency magic. All you need to build Syncany
-is a **JDK 7**.
+is a **JDK 8**.
 
 On a Debian-based system that would be:
 
-        $ sudo apt-get install openjdk-7-jdk
+        $ sudo apt-get install openjdk-8-jdk
 
 **1. Checkout code and build**
 
