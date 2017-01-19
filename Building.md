@@ -55,7 +55,7 @@ Setup Eclipse IDE for development
 
 1. Checkout Syncany on the command line: 
 
-        cd /home/user/workplace
+        cd /home/user/workspace
         git clone http://github.com/binwiederhier/syncany
         cd syncany
         
@@ -64,12 +64,12 @@ Setup Eclipse IDE for development
         ./gradlew eclipse      (on Linux / Mac OS)
         gradlew eclipse        (on Windows)   
 
-3. Open Eclipse and create a new workplace, e.g. at "/home/user/workplace"
+3. Open Eclipse and create a new workspace, e.g. at "/home/user/workspace"
    
-4. In Eclipse: File -> Import -> Existing Projects Into Workplace
+4. In Eclipse: File -> Import -> Existing Projects Into Workspace
    -> Select Root Directory --> Browse
    
-   - Select "/home/user/workplace/syncany"
+   - Select "/home/user/workspace/syncany"
    - [x] Tick the *Search nested projects* checkbox (only available in *Eclipse Kepler*)
    
 5. Click "Finish"
