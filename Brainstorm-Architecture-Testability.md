@@ -8,7 +8,7 @@ I also got introduced to the concept of the Spring Framework, which has lead me 
 
 - Use spring-tx to do transaction management of local transactions during Operations. Not sure if possible: Also use it for transaction management on the remote.
 
-- Pim
+Pim
 
 To anyone who reads this, feel free to edit in feedback, or contact me about this plan.
 
