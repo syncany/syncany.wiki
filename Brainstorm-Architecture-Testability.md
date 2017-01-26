@@ -38,3 +38,7 @@ Some comments through other channels:
 Pim
 
 --
+
+Have you considered using another persistence mechanism like jooq? It is not as heavy weight as an ORM. Further, you could use an EventStore to store the state of the application. But this could be a major rebuilt.
+
+Gregor 
