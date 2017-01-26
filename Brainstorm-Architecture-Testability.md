@@ -12,3 +12,18 @@ Pim
 
 To anyone who reads this, feel free to edit in feedback, or contact me about this plan.
 
+--
+Hi Pim,
+
+I am just here to add my 2 cents.
+
+- Write down the goal of your refactoring effort and commit often.
+
+- Just introducing the Spring Framework does not help you. While Spring emphasizes some good concepts like DI and others, it also comes with the burden of an additional dependency and code which you don't own. Introducing Spring for the sake of making your code more testable is not a good reason.
+
+- Have a look at some legacy code refactoring techniques like Golden Master, Seams, Mocking, etc. A good resource for this is the book from Robert C. Martin "Working Effectively with Legacy Code".
+
+Hope this helps a bit.
+
+Best regards
+Gregor
