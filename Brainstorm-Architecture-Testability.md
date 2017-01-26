@@ -27,3 +27,14 @@ Hope this helps a bit.
 
 Best regards
 Gregor
+
+--
+
+Some comments through other channels:
+
+- It's better to fix the actual problem, for which Spring is not necessarily a solution itself.
+- Spring might be quite heavy. Alternative for DI: Google Juice, ORM: Hibernate
+
+Pim
+
+--
