@@ -50,6 +50,13 @@ yet. We're working on an installer for Windows, and packages for Linux.
         syncany --help        
  
 
+Setup IntelliJ for development
+------------------------------
+
+1. File->Open... build.gradle in root project.
+2. Choose "Use gradle wrapper task configuration"
+3. Enjoy!
+
 Setup Eclipse IDE for development
 ---------------------------------
 
