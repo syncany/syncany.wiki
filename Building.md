@@ -18,8 +18,8 @@ On a Debian-based system that would be:
 
         git clone https://github.com/syncany/syncany
         cd syncany        
-        ./gradlew installApp         (on Linux / Mac OS)
-        gradlew installApp           (on Windows)
+        ./gradlew installDist         (on Linux / Mac OS)
+        gradlew installDist           (on Windows)
 
 This compiles and installs the Syncany command line client to 
 `syncany-cli/build/install/syncany/bin/syncany`. You can run it from there.
